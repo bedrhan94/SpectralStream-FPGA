@@ -1,0 +1,263 @@
+{
+ "case": "hyrank_K6",
+ "experiment": "replay",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T15:49:46Z",
+ "tag": "r1_250MHz_s1",
+ "source": "val",
+ "session_seconds": 9.51,
+ "rc": 0,
+ "repeats": 200,
+ "frames": 200,
+ "all_done": true,
+ "cls_crc_equal_all": true,
+ "full_logits_checked": [
+  {
+   "r": 0,
+   "equal": true
+  },
+  {
+   "r": 50,
+   "equal": true
+  },
+  {
+   "r": 100,
+   "equal": true
+  },
+  {
+   "r": 150,
+   "equal": true
+  }
+ ],
+ "cyc_frame": [
+  69115
+ ],
+ "run_cyc": [
+  69117
+ ],
+ "cyc_stream": [
+  11633
+ ],
+ "cyc_core": [
+  56574
+ ],
+ "cyc_fc": [
+  902
+ ],
+ "starve": [
+  0
+ ],
+ "in_words": [
+  5632
+ ],
+ "stem_words": [
+  512
+ ],
+ "rtl_cycles_clean": [
+  69115,
+  69115
+ ],
+ "sim_replay_cyc_frame": 69115,
+ "host_frame_us": {
+  "n": 200,
+  "min": 662.0,
+  "median": 862.0,
+  "mean": 904.745,
+  "std": 163.72255602622013,
+  "p95": 1194.3,
+  "max": 1834.0
+ },
+ "regions": {
+  "0": {
+   "words": 512,
+   "equal_rtl_sim": true
+  },
+  "1": {
+   "words": 512,
+   "equal_rtl_sim": true
+  },
+  "2": {
+   "words": 512,
+   "equal_rtl_sim": true
+  },
+  "3": {
+   "words": 512,
+   "equal_rtl_sim": true,
+   "stem_vs_int_forward": {
+    "words": 512,
+    "mismatches": 0
+   }
+  }
+ },
+ "patches": [
+  {
+   "i": 0,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 1,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 2,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 3,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 4,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 5,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 6,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 7,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 8,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 9,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 10,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 11,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 12,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 13,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 14,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 15,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 16,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 17,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 18,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  },
+  {
+   "i": 19,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 69115
+  }
+ ],
+ "patches_all_exact": true,
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pass": true
+}

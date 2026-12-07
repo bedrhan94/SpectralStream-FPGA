@@ -1,0 +1,56 @@
+{
+ "case": "eurosat_cf1",
+ "experiment": "pattern",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:15:16Z",
+ "tag": "r1_250MHz_s1",
+ "session_seconds": 8.33,
+ "rc": 0,
+ "frames": [
+  {
+   "key": "0000000000000000",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 757233,
+   "run_cyc": 757235,
+   "starve": 0
+  },
+  {
+   "key": "5a5aa5a50f0ff0f0",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 757233,
+   "run_cyc": 757235,
+   "starve": 0
+  },
+  {
+   "key": "123456789abcdef0",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 757233,
+   "run_cyc": 757235,
+   "starve": 0
+  },
+  {
+   "key": "ffffffffffffffff",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 757233,
+   "run_cyc": 757235,
+   "starve": 0
+  }
+ ],
+ "stem_region_vs_int_forward": {
+  "words": 3569,
+  "mismatches": 0
+ },
+ "pass": true
+}

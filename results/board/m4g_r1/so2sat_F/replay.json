@@ -1,0 +1,259 @@
+{
+ "case": "so2sat_F",
+ "experiment": "replay",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:00:59Z",
+ "tag": "r1_250MHz_s1",
+ "source": "val",
+ "session_seconds": 9.22,
+ "rc": 0,
+ "repeats": 200,
+ "frames": 200,
+ "all_done": true,
+ "cls_crc_equal_all": true,
+ "full_logits_checked": [
+  {
+   "r": 0,
+   "equal": true
+  },
+  {
+   "r": 50,
+   "equal": true
+  },
+  {
+   "r": 100,
+   "equal": true
+  },
+  {
+   "r": 150,
+   "equal": true
+  }
+ ],
+ "cyc_frame": [
+  226751
+ ],
+ "run_cyc": [
+  226753
+ ],
+ "cyc_stream": [
+  37009
+ ],
+ "cyc_core": [
+  188642
+ ],
+ "cyc_fc": [
+  1094
+ ],
+ "starve": [
+  0
+ ],
+ "in_words": [
+  2048
+ ],
+ "stem_words": [
+  2048
+ ],
+ "rtl_cycles_clean": [
+  226751,
+  226751
+ ],
+ "sim_replay_cyc_frame": 226751,
+ "host_frame_us": {
+  "n": 200,
+  "min": 1219.0,
+  "median": 1382.5,
+  "mean": 1419.7,
+  "std": 152.40556842330977,
+  "p95": 1710.6999999999998,
+  "max": 1995.0
+ },
+ "regions": {
+  "0": {
+   "words": 2048,
+   "equal_rtl_sim": true
+  },
+  "1": {
+   "words": 2048,
+   "equal_rtl_sim": true
+  },
+  "3": {
+   "words": 2048,
+   "equal_rtl_sim": true,
+   "stem_vs_int_forward": {
+    "words": 2048,
+    "mismatches": 0
+   }
+  }
+ },
+ "patches": [
+  {
+   "i": 0,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 1,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 2,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 3,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 4,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 5,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 6,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 7,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 8,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 9,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 10,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 11,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 12,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 13,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 14,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 15,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 16,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 17,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 18,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  },
+  {
+   "i": 19,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 226751
+  }
+ ],
+ "patches_all_exact": true,
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pass": true
+}

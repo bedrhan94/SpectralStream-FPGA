@@ -1,0 +1,32 @@
+{
+ "case": "syn202",
+ "experiment": "sustain",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:16:51Z",
+ "tag": "r1_225MHz_s1",
+ "seconds_per_loop": 30.0,
+ "session_seconds": 39.56,
+ "rc": 0,
+ "loops": [
+  {
+   "source": "PATTERN",
+   "frames_in_window": 278,
+   "window_s_host": 30.004086,
+   "window_s_fpga": 30.004086,
+   "frames_per_s": 9.265404718544001,
+   "cycles_per_frame_incl_capture": 24283655.5,
+   "cyc_frame": 24268415,
+   "run_cyc": 24268417,
+   "frames_started": 283,
+   "frames_done": 283,
+   "restarts": 0,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "clock_mhz_measured": 224.99789625319698,
+   "pass": true
+  }
+ ],
+ "pass": true
+}

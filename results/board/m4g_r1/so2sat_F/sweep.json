@@ -1,0 +1,120 @@
+{
+ "case": "so2sat_F",
+ "experiment": "sweep",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:02:10Z",
+ "tag": "r1_250MHz_s1",
+ "source": "val",
+ "n_requested": 5000,
+ "chunk": 500,
+ "session_seconds": 58.89,
+ "rc": 0,
+ "host_prep_s": 0.5,
+ "chunks": [
+  {
+   "c0": 0,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 4.985231,
+   "total_s": 4.986569
+  },
+  {
+   "c0": 500,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 4.988856,
+   "total_s": 4.989667
+  },
+  {
+   "c0": 1000,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 4.982362,
+   "total_s": 4.983167
+  },
+  {
+   "c0": 1500,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 4.991814,
+   "total_s": 4.992887
+  },
+  {
+   "c0": 2000,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 5.011527,
+   "total_s": 5.012472
+  },
+  {
+   "c0": 2500,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 5.007368,
+   "total_s": 5.00829
+  },
+  {
+   "c0": 3000,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 4.987088,
+   "total_s": 4.987943
+  },
+  {
+   "c0": 3500,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 5.005236,
+   "total_s": 5.006063
+  },
+  {
+   "c0": 4000,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 5.003731,
+   "total_s": 5.004482
+  },
+  {
+   "c0": 4500,
+   "frames": 500,
+   "done": true,
+   "frames_done": 500,
+   "err_ovf": 0,
+   "write_s": 5.009005,
+   "total_s": 5.009842
+  }
+ ],
+ "frames_checked": 5000,
+ "mismatches": 0,
+ "mismatch_list": [],
+ "all_exact": true,
+ "stream_seconds": 49.981381999999996,
+ "frames_per_s_end_to_end": 100.03724987036173,
+ "link_MBps": 1.6390103018760067,
+ "link_bytes": 81920000,
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}

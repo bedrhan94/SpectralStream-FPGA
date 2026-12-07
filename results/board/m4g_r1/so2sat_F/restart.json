@@ -1,0 +1,40 @@
+{
+ "case": "so2sat_F",
+ "experiment": "restart",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:04:05Z",
+ "tag": "r1_250MHz_s1",
+ "session_seconds": 9.67,
+ "rc": 0,
+ "loops": [
+  {
+   "source": "PATTERN",
+   "host_starts": 200,
+   "host_resets": 20,
+   "frames_started": 930,
+   "frames_done": 710,
+   "restarts_counted": 200,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "core_resets_total": 20,
+   "pass": true
+  },
+  {
+   "source": "REPLAY",
+   "host_starts": 200,
+   "host_resets": 0,
+   "frames_started": 833,
+   "frames_done": 633,
+   "restarts_counted": 200,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "core_resets_total": 20,
+   "pass": true
+  }
+ ],
+ "pass": true
+}

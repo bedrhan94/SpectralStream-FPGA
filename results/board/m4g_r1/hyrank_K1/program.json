@@ -1,0 +1,14 @@
+{
+ "case": "hyrank_K1",
+ "experiment": "program",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T15:54:53Z",
+ "tag": "r1_250MHz_s1",
+ "sof_sha256": "086762086edb8c1c74619a87c928220068db13588224ee81e72647d529e85801",
+ "rc": 0,
+ "program_seconds": 5.69,
+ "jtagconfig_before": "1) DE23-Lite [USB-1]\n  436DB0DD   A3CY135BB18A(.|R0)/..\n    Design hash    65AF3C86966DF04F2FD7\n    + Node 0C206E00  JTAG PHY #0",
+ "jtagconfig_after": "1) DE23-Lite [USB-1]\n  436DB0DD   A3CY135BB18A(.|R0)/..\n    Design hash    65AF3C86966DF04F2FD7\n    + Node 0C206E00  JTAG PHY #0",
+ "pgm_tail": "amming or simulation files), and any \n    Info: associated documentation or information are expressly subject \n    Info: to the terms and conditions of the Altera Program License \n    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,\n    Info: the Altera IP License Agreement, or other applicable license\n    Info: agreement, including, without limitation, that your use is for\n    Info: the sole purpose of programming logic devices manufactured by\n    Info: Altera and sold by Altera or its authorized distributors.  Please\n    Info: refer to the Altera Software License Subscription Agreements \n    Info: on the Quartus Prime software download page.\n    Info: Processing started: Wed Dec  2 18:54:48 2026\n    Info: System process ID: 12988\nInfo: Command: quartus_pgm -m JTAG -o p;board.sof\nInfo (213045): Using programming cable \"DE23-Lite [USB-1]\"\nInfo (213011): Using programming file board.sof with checksum 0x06F1F6D3 for device A3CZ135BB18A@1\nInfo (209060): Started Programmer operation at Wed Dec  2 18:54:51 2026\nInfo (18942): Configuring device index 1\nInfo (18943): Configuration succeeded at device index 1\nInfo (209011): Successfully performed operation(s)\nInfo (209061): Ended Programmer operation at Wed Dec  2 18:54:53 2026\nInfo: Quartus Prime Programmer was successful. 0 errors, 0 warnings\n    Info: Peak virtual memory: 1599 megabytes\n    Info: Processing ended: Wed Dec  2 18:54:53 2026\n    Info: Elapsed time: 00:00:05\n    Info: System process ID: 12988\n",
+ "mode": "volatile SRAM configuration through JTAG (quartus_pgm -m JTAG -o p;sof)"
+}

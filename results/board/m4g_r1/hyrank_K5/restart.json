@@ -1,0 +1,40 @@
+{
+ "case": "hyrank_K5",
+ "experiment": "restart",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T15:48:26Z",
+ "tag": "r1_250MHz_s1",
+ "session_seconds": 10.48,
+ "rc": 0,
+ "loops": [
+  {
+   "source": "PATTERN",
+   "host_starts": 200,
+   "host_resets": 20,
+   "frames_started": 3463,
+   "frames_done": 3243,
+   "restarts_counted": 200,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "core_resets_total": 20,
+   "pass": true
+  },
+  {
+   "source": "REPLAY",
+   "host_starts": 200,
+   "host_resets": 0,
+   "frames_started": 1863,
+   "frames_done": 1663,
+   "restarts_counted": 200,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "core_resets_total": 20,
+   "pass": true
+  }
+ ],
+ "pass": true
+}

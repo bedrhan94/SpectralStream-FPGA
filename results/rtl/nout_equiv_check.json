@@ -1,0 +1,446 @@
+{
+ "provenance": {
+  "nout_bits": 20,
+  "netgen_cd": "CD/03_RTL/netgen_cd.py",
+  "netgen_cd_sha256": "c824c610e8937e946953703c40b73a663a3fd1d3de7c5b6ab2589f5f9e6c64b2",
+  "nout_patch_sha256": "0e1057d9de05cd12ea0a9b0290906d02fa81019ba8e316b15ee97d60aac35739",
+  "m4g_netgen_m4_sha256": "8e287e6d34cedae3cf5b23a5d5a30f93910390c57e744d5354b593d321a2fe73",
+  "m4g_run_m4_sha256": "7bf4266bb89b79a9bc8b73cfeced634d15c85038247bc5e12fd29ea6d1fca01d"
+ },
+ "cases": [
+  {
+   "case": "f24_Ls8.s16.s16.s16.f24.s16_s0_w4a6_qat_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "f24_Ls8.s16.s16.s16.f24.s16_s0_w4a6_qat_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf5",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f16_s0_w4a6_qat_full_tf4",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f16_s0_w4a6_qat_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f16_s0_w4a6_qat_tile_tf3",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f16_s0_w6a6_hq0.80_qat_tile_tf3",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f16_s0_w8a8_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f24e_s0_w4a6_qat_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f24t_s0_w4a6_qat_tile_tf4",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_F_f24u_s0_w4a6_qat_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_P8_f16_s0_w4a6_qat_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_P8_f24e_s0_w4a6_qat_tile_tf4",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_X_f16_s0_w6a6_hq0.80_qat_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_X_f24e_s0_w4a6_qat_full_tf4",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_X_f24e_s0_w4a6_qat_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_X_f24e_s0_w4a6_qat_tile_tf3",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_X_f24e_s0_w4a6_qat_tile_tf4",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "s1_Xp_f24u_s0_w4a6_qat_tile_tf3",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_13x128_fsvd8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_13x128_fsvd8_tile_tf12",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_13x128_fsvd8_tile_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_13x128_fsvd8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_dense_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_fsvd16_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_fsvd24_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_fsvd8_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_pw16_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_pw16_tile_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_pw16_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_pw24_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x128_pw8_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x32_pw8_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x32_pw8_tile_tf4",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_dense_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_dense_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd16_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd16_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd16_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd16_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd16_tile_tf6",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd16_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd24_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd24_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd32_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd32_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd8_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_fsvd8_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw16_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw16_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw24_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw24_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw32_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw32_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw8_b8_full_tf16",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_202x64_pw8_b8_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_37x64_dense_tile_tf5",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_37x64_dense_tile_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  },
+  {
+   "case": "syn_3x32_full_tf8",
+   "files": 18,
+   "patched_equals_plain": true,
+   "differing": [],
+   "plain_equals_campaign_pack": true
+  }
+ ]
+}

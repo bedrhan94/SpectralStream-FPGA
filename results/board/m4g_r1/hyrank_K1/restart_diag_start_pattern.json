@@ -1,0 +1,27 @@
+{
+ "case": "hyrank_K1",
+ "experiment": "restart_diag_start_pattern",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:00:02Z",
+ "tag": "r1_250MHz_s1",
+ "kind": "start",
+ "source": "PATTERN",
+ "events": 1000,
+ "base_delay_ms": 0,
+ "session_seconds": 11.83,
+ "rc": 0,
+ "frames_recorded": 4927,
+ "frames_done": 4954,
+ "loop_mismatch_counter": 0,
+ "ref_crc_equal": true,
+ "mismatching_frames": [],
+ "n_mismatching_recorded": 0,
+ "cyc_frame_values": [
+  150335
+ ],
+ "n_distinct_cyc_frame": 1,
+ "gaps_in_record": 6,
+ "interrupted_m4_frames": 1000,
+ "restarts_outside_m4_frame": 0,
+ "pass": true
+}

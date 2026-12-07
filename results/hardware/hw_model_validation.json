@@ -1,0 +1,3275 @@
+{
+ "mlab_bits_fitted": 20480,
+ "m20k_t2_calibration": {
+  "n": 93,
+  "mae": 4.451612903225806,
+  "max_abs": 13,
+  "mape_pct": 6.748593775474284
+ },
+ "m20k_m4_heldout": {
+  "n": 309,
+  "mae": 4.6957928802588995,
+  "max_abs": 20,
+  "mape_pct": 5.331396145849944
+ },
+ "schedule": {
+  "overheads": {
+   "pass": 209.25,
+   "tile": 0.0,
+   "layer": 25.191666666666666,
+   "fc": 1027,
+   "frame": 0.0
+  },
+  "rows": [
+   {
+    "case": "f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf8",
+    "measured": 802068,
+    "predicted": 802059,
+    "err_pct": -0.001153268800151608,
+    "set": "cal"
+   },
+   {
+    "case": "s1_F_f16_s0_w4a6_qat_full_tf8",
+    "measured": 226722,
+    "predicted": 226718,
+    "err_pct": -0.0018598400978618872,
+    "set": "val"
+   },
+   {
+    "case": "s1_F_f16_s0_w4a6_qat_tile_tf4",
+    "measured": 361557,
+    "predicted": 361570,
+    "err_pct": 0.0037015832450652307,
+    "set": "cal"
+   },
+   {
+    "case": "s1_Xp_f16_s0_w4a6_qat_full_tf8",
+    "measured": 226722,
+    "predicted": 226718,
+    "err_pct": -0.0018598400978618872,
+    "set": "val"
+   }
+  ],
+  "val_mape_pct": 0.0018598400978618872,
+  "val_max_abs_pct": 0.0018598400978618872
+ },
+ "packs": [
+  {
+   "name": "m3t/s1_F_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_F_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_F_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_F_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_F_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_F_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_X_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_X_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/s1_X_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 267.09
+  },
+  {
+   "name": "m3t/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tf16",
+   "kind": "t2",
+   "m20k": 162,
+   "pred": 162,
+   "largest_mem_blocks": 39,
+   "fmax": 201.53
+  },
+  {
+   "name": "m3t/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tf16",
+   "kind": "t2",
+   "m20k": 162,
+   "pred": 162,
+   "largest_mem_blocks": 39,
+   "fmax": 201.53
+  },
+  {
+   "name": "m3t/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tf16",
+   "kind": "t2",
+   "m20k": 162,
+   "pred": 162,
+   "largest_mem_blocks": 39,
+   "fmax": 201.53
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 323.5198964736331
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 325.62683165092807
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 305.34
+  },
+  {
+   "name": "m3t2/s1_X_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 328.8391976323578
+  },
+  {
+   "name": "m3t2/s1_X_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 325.30904359141186
+  },
+  {
+   "name": "m3t2/s1_X_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 320.7184092366902
+  },
+  {
+   "name": "m3t2/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tf16",
+   "kind": "t2",
+   "m20k": 162,
+   "pred": 162,
+   "largest_mem_blocks": 39,
+   "fmax": 296.91
+  },
+  {
+   "name": "m3t2/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tf16",
+   "kind": "t2",
+   "m20k": 162,
+   "pred": 162,
+   "largest_mem_blocks": 39,
+   "fmax": 277.16
+  },
+  {
+   "name": "m3t2/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tf16",
+   "kind": "t2",
+   "m20k": 162,
+   "pred": 162,
+   "largest_mem_blocks": 39,
+   "fmax": 299.85
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_F_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/syn_13x128_fsvd8_tf16",
+   "kind": "t2",
+   "m20k": 219,
+   "pred": 217,
+   "largest_mem_blocks": 52,
+   "fmax": 263.2271650434325
+  },
+  {
+   "name": "m3t2/syn_13x128_fsvd8_tf16",
+   "kind": "t2",
+   "m20k": 219,
+   "pred": 217,
+   "largest_mem_blocks": 52,
+   "fmax": 244.67824810374358
+  },
+  {
+   "name": "m3t2/syn_13x128_fsvd8_tf16",
+   "kind": "t2",
+   "m20k": 219,
+   "pred": 217,
+   "largest_mem_blocks": 52,
+   "fmax": 282.00789622109414
+  },
+  {
+   "name": "m3t2/syn_202x128_pw16_tf8",
+   "kind": "t2",
+   "m20k": 279,
+   "pred": 280,
+   "largest_mem_blocks": 160,
+   "fmax": 219.2
+  },
+  {
+   "name": "m3t2/syn_202x128_pw16_tf8",
+   "kind": "t2",
+   "m20k": 279,
+   "pred": 280,
+   "largest_mem_blocks": 160,
+   "fmax": 214.5462347135808
+  },
+  {
+   "name": "m3t2/syn_202x128_pw16_tf8",
+   "kind": "t2",
+   "m20k": 279,
+   "pred": 280,
+   "largest_mem_blocks": 160,
+   "fmax": 207.0393374741201
+  },
+  {
+   "name": "m3t2/s1_F_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 319.8976327575176
+  },
+  {
+   "name": "m3t2/s1_F_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 324.78
+  },
+  {
+   "name": "m3t2/s1_F_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 329.38
+  },
+  {
+   "name": "m3t2/s1_F_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 328.19
+  },
+  {
+   "name": "m3t2/s1_F_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 335.00837520938023
+  },
+  {
+   "name": "m3t2/s1_F_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 328.9473684210526
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_F_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 335.00837520938023
+  },
+  {
+   "name": "m3t2/s1_F_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 333.7783711615487
+  },
+  {
+   "name": "m3t2/s1_F_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 333.11
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 315.7562361856647
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 325.73
+  },
+  {
+   "name": "m3t2/s1_P8_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 320.0
+  },
+  {
+   "name": "m3t2/s1_P8_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 337.4957813027337
+  },
+  {
+   "name": "m3t2/s1_P8_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 323.31
+  },
+  {
+   "name": "m3t2/s1_P8_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 320.82
+  },
+  {
+   "name": "m3t2/s1_P8_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 316.3555836760519
+  },
+  {
+   "name": "m3t2/s1_P8_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 333.11
+  },
+  {
+   "name": "m3t2/s1_P8_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 328.515111695138
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 345.0655624568668
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 51,
+   "pred": 46,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_P8_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 331.01621979476994
+  },
+  {
+   "name": "m3t2/s1_P8_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 330.4692663582287
+  },
+  {
+   "name": "m3t2/s1_P8_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 58,
+   "pred": 57,
+   "largest_mem_blocks": 13,
+   "fmax": 329.38
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 84,
+   "pred": 71,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 84,
+   "pred": 71,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 84,
+   "pred": 71,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 303.12
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 328.08
+  },
+  {
+   "name": "m3t2/s1_X_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 64,
+   "pred": 55,
+   "largest_mem_blocks": 30,
+   "fmax": 332.88948069241013
+  },
+  {
+   "name": "m3t2/s1_X_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 317.1582619727244
+  },
+  {
+   "name": "m3t2/s1_X_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 336.13
+  },
+  {
+   "name": "m3t2/s1_X_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 331.3452617627568
+  },
+  {
+   "name": "m3t2/s1_X_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 317.76
+  },
+  {
+   "name": "m3t2/s1_X_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 329.7065611605671
+  },
+  {
+   "name": "m3t2/s1_X_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 329.16
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 61,
+   "pred": 52,
+   "largest_mem_blocks": 30,
+   "fmax": 341.646737273659
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 61,
+   "pred": 52,
+   "largest_mem_blocks": 30,
+   "fmax": 337.72
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w6a6_hq0.80_qat_tf8",
+   "kind": "t2",
+   "m20k": 61,
+   "pred": 52,
+   "largest_mem_blocks": 30,
+   "fmax": 336.13
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 48,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 48,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 348.7966515521451
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 48,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m3t2/s1_Xp_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 332.1155762205247
+  },
+  {
+   "name": "m3t2/s1_Xp_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 339.21
+  },
+  {
+   "name": "m3t2/s1_Xp_f24e_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 315.35793125197097
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_Xp_f16_s0_w8a8_tf8",
+   "kind": "t2",
+   "m20k": 80,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m3t2/s1_Xp_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 316.25553447185325
+  },
+  {
+   "name": "m3t2/s1_Xp_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 326.58
+  },
+  {
+   "name": "m3t2/s1_Xp_f24u_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 331.4550878355983
+  },
+  {
+   "name": "m3t2/s1_Xp_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 329.48929159802304
+  },
+  {
+   "name": "m3t2/s1_Xp_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 329.48929159802304
+  },
+  {
+   "name": "m3t2/s1_Xp_f24t_s0_w4a6_qat_tf8",
+   "kind": "t2",
+   "m20k": 55,
+   "pred": 54,
+   "largest_mem_blocks": 13,
+   "fmax": 317.76
+  },
+  {
+   "name": "dev/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 55,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 201.53
+  },
+  {
+   "name": "dev2/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 55,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 197.35543714229325
+  },
+  {
+   "name": "dev3/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 235.84905660377356
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 255.42784163473817
+  },
+  {
+   "name": "m4b/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 225.47914317925589
+  },
+  {
+   "name": "m4b/s1_X_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 56,
+   "pred": 49,
+   "largest_mem_blocks": 13,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_X_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 56,
+   "pred": 49,
+   "largest_mem_blocks": 13,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/s1_X_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 56,
+   "pred": 49,
+   "largest_mem_blocks": 13,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf16",
+   "kind": "m4",
+   "m20k": 147,
+   "pred": 144,
+   "largest_mem_blocks": 39,
+   "fmax": 294.9852507374631
+  },
+  {
+   "name": "m4b/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf16",
+   "kind": "m4",
+   "m20k": 147,
+   "pred": 144,
+   "largest_mem_blocks": 39,
+   "fmax": 287.27
+  },
+  {
+   "name": "m4b/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf16",
+   "kind": "m4",
+   "m20k": 147,
+   "pred": 144,
+   "largest_mem_blocks": 39,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8",
+   "kind": "m4",
+   "m20k": 85,
+   "pred": 83,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8",
+   "kind": "m4",
+   "m20k": 85,
+   "pred": 83,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8",
+   "kind": "m4",
+   "m20k": 85,
+   "pred": 83,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4b/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 274.42
+  },
+  {
+   "name": "m4b/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 263.3658151171978
+  },
+  {
+   "name": "m4b/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 251.63563160543532
+  },
+  {
+   "name": "m4b/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 278.6291446085261
+  },
+  {
+   "name": "m4b/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 280.97780275358247
+  },
+  {
+   "name": "m4b/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 291.5451895043732
+  },
+  {
+   "name": "m4b/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 250.31
+  },
+  {
+   "name": "m4b/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 255.49
+  },
+  {
+   "name": "m4b/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 253.35697998479858
+  },
+  {
+   "name": "m4s/syn_202x64_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 117,
+   "pred": 119,
+   "largest_mem_blocks": 20,
+   "fmax": 283.7684449489217
+  },
+  {
+   "name": "m4s/syn_202x64_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 117,
+   "pred": 119,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 117,
+   "pred": 119,
+   "largest_mem_blocks": 20,
+   "fmax": 294.29
+  },
+  {
+   "name": "m4s/syn_202x64_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 171,
+   "pred": 171,
+   "largest_mem_blocks": 39,
+   "fmax": 270.85590465872156
+  },
+  {
+   "name": "m4s/syn_202x64_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 171,
+   "pred": 171,
+   "largest_mem_blocks": 39,
+   "fmax": 283.4467120181406
+  },
+  {
+   "name": "m4s/syn_202x64_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 171,
+   "pred": 171,
+   "largest_mem_blocks": 39,
+   "fmax": 281.29
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 106,
+   "pred": 108,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 106,
+   "pred": 108,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 106,
+   "pred": 108,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 175,
+   "largest_mem_blocks": 39,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 175,
+   "largest_mem_blocks": 39,
+   "fmax": 287.93550244745177
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 175,
+   "largest_mem_blocks": 39,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 116,
+   "pred": 118,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 116,
+   "pred": 118,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 116,
+   "pred": 118,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 278.6291446085261
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 280.97780275358247
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 291.5451895043732
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 132,
+   "pred": 134,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 132,
+   "pred": 134,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 132,
+   "pred": 134,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 201,
+   "pred": 201,
+   "largest_mem_blocks": 39,
+   "fmax": 279.0957298353335
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 201,
+   "pred": 201,
+   "largest_mem_blocks": 39,
+   "fmax": 266.02819898909286
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 201,
+   "pred": 201,
+   "largest_mem_blocks": 39,
+   "fmax": 288.7669650591972
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 142,
+   "pred": 144,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 142,
+   "pred": 144,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 142,
+   "pred": 144,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 211,
+   "pred": 211,
+   "largest_mem_blocks": 40,
+   "fmax": 278.6291446085261
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 211,
+   "pred": 211,
+   "largest_mem_blocks": 40,
+   "fmax": 274.72527472527474
+  },
+  {
+   "name": "m4s/syn_202x64_fsvd32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 211,
+   "pred": 211,
+   "largest_mem_blocks": 40,
+   "fmax": 274.8763056624519
+  },
+  {
+   "name": "m4s/syn_202x64_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 99,
+   "pred": 101,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 99,
+   "pred": 101,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 99,
+   "pred": 101,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 168,
+   "largest_mem_blocks": 39,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 168,
+   "largest_mem_blocks": 39,
+   "fmax": 266.73779674579885
+  },
+  {
+   "name": "m4s/syn_202x64_pw8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 168,
+   "largest_mem_blocks": 39,
+   "fmax": 282.7254735651682
+  },
+  {
+   "name": "m4s/syn_202x64_pw16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 109,
+   "pred": 111,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 109,
+   "pred": 111,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 109,
+   "pred": 111,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 178,
+   "pred": 178,
+   "largest_mem_blocks": 39,
+   "fmax": 271.66530834012497
+  },
+  {
+   "name": "m4s/syn_202x64_pw16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 178,
+   "pred": 178,
+   "largest_mem_blocks": 39,
+   "fmax": 273.07
+  },
+  {
+   "name": "m4s/syn_202x64_pw16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 178,
+   "pred": 178,
+   "largest_mem_blocks": 39,
+   "fmax": 275.48
+  },
+  {
+   "name": "m4s/syn_202x64_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 119,
+   "pred": 121,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 119,
+   "pred": 121,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 119,
+   "pred": 121,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 188,
+   "largest_mem_blocks": 39,
+   "fmax": 277.77777777777777
+  },
+  {
+   "name": "m4s/syn_202x64_pw24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 188,
+   "largest_mem_blocks": 39,
+   "fmax": 263.64
+  },
+  {
+   "name": "m4s/syn_202x64_pw24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 188,
+   "largest_mem_blocks": 39,
+   "fmax": 261.98585276395073
+  },
+  {
+   "name": "m4s/syn_202x64_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 129,
+   "pred": 138,
+   "largest_mem_blocks": 20,
+   "fmax": 295.07
+  },
+  {
+   "name": "m4s/syn_202x64_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 129,
+   "pred": 138,
+   "largest_mem_blocks": 20,
+   "fmax": 295.25
+  },
+  {
+   "name": "m4s/syn_202x64_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 129,
+   "pred": 138,
+   "largest_mem_blocks": 20,
+   "fmax": 285.30670470756064
+  },
+  {
+   "name": "m4s/syn_202x64_pw32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 198,
+   "pred": 205,
+   "largest_mem_blocks": 40,
+   "fmax": 290.69767441860466
+  },
+  {
+   "name": "m4s/syn_202x64_pw32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 198,
+   "pred": 205,
+   "largest_mem_blocks": 40,
+   "fmax": 262.74
+  },
+  {
+   "name": "m4s/syn_202x64_pw32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 198,
+   "pred": 205,
+   "largest_mem_blocks": 40,
+   "fmax": 263.99
+  },
+  {
+   "name": "m4s/syn_202x128_dense_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 264,
+   "pred": 259,
+   "largest_mem_blocks": 80,
+   "fmax": 238.49
+  },
+  {
+   "name": "m4s/syn_202x128_dense_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 264,
+   "pred": 259,
+   "largest_mem_blocks": 80,
+   "fmax": 239.46
+  },
+  {
+   "name": "m4s/syn_202x128_dense_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 264,
+   "pred": 259,
+   "largest_mem_blocks": 80,
+   "fmax": 239.17723032767282
+  },
+  {
+   "name": "m4c/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4c/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4c/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4s/syn_202x128_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 319,
+   "pred": 317,
+   "largest_mem_blocks": 80,
+   "fmax": 249.0
+  },
+  {
+   "name": "m4s/syn_202x128_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 319,
+   "pred": 317,
+   "largest_mem_blocks": 80,
+   "fmax": 226.75736961451247
+  },
+  {
+   "name": "m4s/syn_202x128_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 319,
+   "pred": 317,
+   "largest_mem_blocks": 80,
+   "fmax": 218.67
+  },
+  {
+   "name": "m4c/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 241.42926122646068
+  },
+  {
+   "name": "m4c/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 250.1876407305479
+  },
+  {
+   "name": "m4c/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 242.6
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd8_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 247,
+   "pred": 242,
+   "largest_mem_blocks": 52,
+   "fmax": 262.60504201680675
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd8_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 247,
+   "pred": 242,
+   "largest_mem_blocks": 52,
+   "fmax": 245.51927326295112
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd8_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 247,
+   "pred": 242,
+   "largest_mem_blocks": 52,
+   "fmax": 250.06
+  },
+  {
+   "name": "m4c/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 258.06
+  },
+  {
+   "name": "m4c/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 259.0673575129533
+  },
+  {
+   "name": "m4c/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 245.76
+  },
+  {
+   "name": "m4c/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 336.81
+  },
+  {
+   "name": "m4c/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 313.97
+  },
+  {
+   "name": "m4c/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 337.4957813027337
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 275,
+   "pred": 273,
+   "largest_mem_blocks": 52,
+   "fmax": 245.4590083456063
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 275,
+   "pred": 273,
+   "largest_mem_blocks": 52,
+   "fmax": 246.54832347140038
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 275,
+   "pred": 273,
+   "largest_mem_blocks": 52,
+   "fmax": 261.3695765812859
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd16_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 277,
+   "pred": 272,
+   "largest_mem_blocks": 52,
+   "fmax": 255.36
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd16_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 277,
+   "pred": 272,
+   "largest_mem_blocks": 52,
+   "fmax": 250.0
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd16_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 277,
+   "pred": 272,
+   "largest_mem_blocks": 52,
+   "fmax": 248.13895781637714
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 306,
+   "pred": 313,
+   "largest_mem_blocks": 80,
+   "fmax": 249.75
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 306,
+   "pred": 313,
+   "largest_mem_blocks": 80,
+   "fmax": 246.0
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 306,
+   "pred": 313,
+   "largest_mem_blocks": 80,
+   "fmax": 240.78979051288223
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd24_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 306,
+   "pred": 301,
+   "largest_mem_blocks": 80,
+   "fmax": 242.77737314882253
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd24_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 306,
+   "pred": 301,
+   "largest_mem_blocks": 80,
+   "fmax": 252.01612903225808
+  },
+  {
+   "name": "m4s/syn_202x128_fsvd24_b8_tile_tf16",
+   "kind": "m4",
+   "m20k": 306,
+   "pred": 301,
+   "largest_mem_blocks": 80,
+   "fmax": 236.96682464454977
+  },
+  {
+   "name": "m4d/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4d/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4d/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4d/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 254.19
+  },
+  {
+   "name": "m4d/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 246.3661000246366
+  },
+  {
+   "name": "m4d/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 247.03557312252966
+  },
+  {
+   "name": "m4d/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 253.5496957403651
+  },
+  {
+   "name": "m4d/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 248.69
+  },
+  {
+   "name": "m4d/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 264.48
+  },
+  {
+   "name": "m4d/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 341.88
+  },
+  {
+   "name": "m4d/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 327.8688524590164
+  },
+  {
+   "name": "m4d/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 340.02
+  },
+  {
+   "name": "m4d/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 268.5284640171858
+  },
+  {
+   "name": "m4d/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 279.17
+  },
+  {
+   "name": "m4d/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 271.1496746203905
+  },
+  {
+   "name": "m4d/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 231.42791020597085
+  },
+  {
+   "name": "m4d/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 231.535077564251
+  },
+  {
+   "name": "m4d/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 238.15
+  },
+  {
+   "name": "m4d/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 226.34676324128563
+  },
+  {
+   "name": "m4d/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 242.83632831471587
+  },
+  {
+   "name": "m4d/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 232.88
+  },
+  {
+   "name": "m4e/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 267.59
+  },
+  {
+   "name": "m4e/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 251.57
+  },
+  {
+   "name": "m4e/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 266.52
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 261.3695765812859
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 258.33
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 255.81990278843696
+  },
+  {
+   "name": "m4e/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 252.46
+  },
+  {
+   "name": "m4e/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 258.39793281653743
+  },
+  {
+   "name": "m4e/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 256.60764690787784
+  },
+  {
+   "name": "m4e/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4e/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4e/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4e/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 240.90580582992052
+  },
+  {
+   "name": "m4e/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 258.46
+  },
+  {
+   "name": "m4e/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 250.43826696719256
+  },
+  {
+   "name": "m4e/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 337.26812816188874
+  },
+  {
+   "name": "m4e/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 328.29940906106367
+  },
+  {
+   "name": "m4e/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 345.42
+  },
+  {
+   "name": "m4e/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 288.68
+  },
+  {
+   "name": "m4e/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 278.00945232137894
+  },
+  {
+   "name": "m4e/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 276.7
+  },
+  {
+   "name": "m4e/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 271.07617240444563
+  },
+  {
+   "name": "m4e/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 279.17
+  },
+  {
+   "name": "m4e/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 264.06
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 152,
+   "pred": 150,
+   "largest_mem_blocks": 21,
+   "fmax": 260.0780234070221
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 152,
+   "pred": 150,
+   "largest_mem_blocks": 21,
+   "fmax": 266.6666666666667
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 152,
+   "pred": 150,
+   "largest_mem_blocks": 21,
+   "fmax": 268.02
+  },
+  {
+   "name": "m4e/syn_202x128_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 148,
+   "pred": 146,
+   "largest_mem_blocks": 21,
+   "fmax": 276.62517289073304
+  },
+  {
+   "name": "m4e/syn_202x128_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 148,
+   "pred": 146,
+   "largest_mem_blocks": 21,
+   "fmax": 272.7768685215494
+  },
+  {
+   "name": "m4e/syn_202x128_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 148,
+   "pred": 146,
+   "largest_mem_blocks": 21,
+   "fmax": 261.64
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 166,
+   "largest_mem_blocks": 21,
+   "fmax": 249.81
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 166,
+   "largest_mem_blocks": 21,
+   "fmax": 228.99
+  },
+  {
+   "name": "m4e/syn_202x128_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 166,
+   "largest_mem_blocks": 21,
+   "fmax": 252.07965717166624
+  },
+  {
+   "name": "m4f/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 267.59
+  },
+  {
+   "name": "m4f/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 261.84865147944487
+  },
+  {
+   "name": "m4f/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 242.6
+  },
+  {
+   "name": "m4f/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 282.00789622109414
+  },
+  {
+   "name": "m4f/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 273.07
+  },
+  {
+   "name": "m4f/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 264.83
+  },
+  {
+   "name": "m4f/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 266.02819898909286
+  },
+  {
+   "name": "m4f/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 282.00789622109414
+  },
+  {
+   "name": "m4f/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 279.9552071668533
+  },
+  {
+   "name": "m4f/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 267.8093197643278
+  },
+  {
+   "name": "m4f/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 247.83
+  },
+  {
+   "name": "m4f/syn_202x128_pw16_tile_tf16",
+   "kind": "m4",
+   "m20k": 262,
+   "pred": 257,
+   "largest_mem_blocks": 52,
+   "fmax": 255.23
+  },
+  {
+   "name": "m4f/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 278.39643652561244
+  },
+  {
+   "name": "m4f/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 270.78
+  },
+  {
+   "name": "m4f/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 265.53
+  },
+  {
+   "name": "m4f/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4f/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4f/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4f/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 319.7953309881676
+  },
+  {
+   "name": "m4f/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 337.83783783783787
+  },
+  {
+   "name": "m4f/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 342.4657534246575
+  },
+  {
+   "name": "m4f/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 283.2058906825262
+  },
+  {
+   "name": "m4f/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 292.5687536571094
+  },
+  {
+   "name": "m4f/syn_202x64_fsvd16_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 272.7768685215494
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 166,
+   "largest_mem_blocks": 21,
+   "fmax": 254.64731347084287
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 166,
+   "largest_mem_blocks": 21,
+   "fmax": 260.7561929595828
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 166,
+   "largest_mem_blocks": 21,
+   "fmax": 271.2967986977754
+  },
+  {
+   "name": "m4g/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 277.7
+  },
+  {
+   "name": "m4g/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 273.67
+  },
+  {
+   "name": "m4g/syn_202x128_pw16_tile_tf8",
+   "kind": "m4",
+   "m20k": 139,
+   "pred": 137,
+   "largest_mem_blocks": 21,
+   "fmax": 269.39655172413796
+  },
+  {
+   "name": "m4g/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 268.38
+  },
+  {
+   "name": "m4g/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 254.97
+  },
+  {
+   "name": "m4g/syn_13x128_fsvd8_tile_tf16",
+   "kind": "m4",
+   "m20k": 215,
+   "pred": 210,
+   "largest_mem_blocks": 52,
+   "fmax": 254.32
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w8a8_full_tf8",
+   "kind": "m4",
+   "m20k": 87,
+   "pred": 67,
+   "largest_mem_blocks": 39,
+   "fmax": 266.6
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 332.77870216306155
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w4a6_qat_tile_tf4",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 41,
+   "largest_mem_blocks": 21,
+   "fmax": 350.14
+  },
+  {
+   "name": "m4g/syn_202x128_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 148,
+   "pred": 146,
+   "largest_mem_blocks": 21,
+   "fmax": 271.81
+  },
+  {
+   "name": "m4g/syn_202x128_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 148,
+   "pred": 146,
+   "largest_mem_blocks": 21,
+   "fmax": 278.94
+  },
+  {
+   "name": "m4g/syn_202x128_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 148,
+   "pred": 146,
+   "largest_mem_blocks": 21,
+   "fmax": 279.56
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 266.6666666666667
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 260.82
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 137,
+   "pred": 135,
+   "largest_mem_blocks": 21,
+   "fmax": 272.92576419213975
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 152,
+   "pred": 150,
+   "largest_mem_blocks": 21,
+   "fmax": 265.32
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 152,
+   "pred": 150,
+   "largest_mem_blocks": 21,
+   "fmax": 273.82
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 152,
+   "pred": 150,
+   "largest_mem_blocks": 21,
+   "fmax": 257.73
+  },
+  {
+   "name": "m4g/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 279.9552071668533
+  },
+  {
+   "name": "m4g/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 283.9295854628052
+  },
+  {
+   "name": "m4g/syn_13x128_fsvd8_tile_tf8",
+   "kind": "m4",
+   "m20k": 111,
+   "pred": 107,
+   "largest_mem_blocks": 21,
+   "fmax": 268.02
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 341.646737273659
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 336.2474781439139
+  },
+  {
+   "name": "m4g/s1_F_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 346.98
+  },
+  {
+   "name": "m4g/s1_X_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 56,
+   "pred": 49,
+   "largest_mem_blocks": 13,
+   "fmax": 319.38677738741615
+  },
+  {
+   "name": "m4g/s1_X_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 56,
+   "pred": 49,
+   "largest_mem_blocks": 13,
+   "fmax": 318.06615776081424
+  },
+  {
+   "name": "m4g/s1_X_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 56,
+   "pred": 49,
+   "largest_mem_blocks": 13,
+   "fmax": 318.57
+  },
+  {
+   "name": "m4g/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf16",
+   "kind": "m4",
+   "m20k": 147,
+   "pred": 144,
+   "largest_mem_blocks": 39,
+   "fmax": 263.57
+  },
+  {
+   "name": "m4g/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf16",
+   "kind": "m4",
+   "m20k": 147,
+   "pred": 144,
+   "largest_mem_blocks": 39,
+   "fmax": 302.9385034837928
+  },
+  {
+   "name": "m4g/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_full_tf16",
+   "kind": "m4",
+   "m20k": 147,
+   "pred": 144,
+   "largest_mem_blocks": 39,
+   "fmax": 306.94
+  },
+  {
+   "name": "m4g/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8",
+   "kind": "m4",
+   "m20k": 85,
+   "pred": 83,
+   "largest_mem_blocks": 20,
+   "fmax": 299.13
+  },
+  {
+   "name": "m4g/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8",
+   "kind": "m4",
+   "m20k": 85,
+   "pred": 83,
+   "largest_mem_blocks": 20,
+   "fmax": 322.2687721559781
+  },
+  {
+   "name": "m4g/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8",
+   "kind": "m4",
+   "m20k": 85,
+   "pred": 83,
+   "largest_mem_blocks": 20,
+   "fmax": 326.47730982696703
+  },
+  {
+   "name": "m4g/syn_202x64_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 117,
+   "pred": 119,
+   "largest_mem_blocks": 20,
+   "fmax": 293.51
+  },
+  {
+   "name": "m4g/syn_202x64_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 117,
+   "pred": 119,
+   "largest_mem_blocks": 20,
+   "fmax": 284.9
+  },
+  {
+   "name": "m4g/syn_202x64_dense_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 117,
+   "pred": 119,
+   "largest_mem_blocks": 20,
+   "fmax": 306.94
+  },
+  {
+   "name": "m4g/syn_202x64_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 171,
+   "pred": 171,
+   "largest_mem_blocks": 39,
+   "fmax": 276.7
+  },
+  {
+   "name": "m4g/syn_202x64_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 171,
+   "pred": 171,
+   "largest_mem_blocks": 39,
+   "fmax": 264.06
+  },
+  {
+   "name": "m4g/syn_202x64_dense_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 171,
+   "pred": 171,
+   "largest_mem_blocks": 39,
+   "fmax": 273.97
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 106,
+   "pred": 108,
+   "largest_mem_blocks": 20,
+   "fmax": 306.37
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 106,
+   "pred": 108,
+   "largest_mem_blocks": 20,
+   "fmax": 306.65
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 106,
+   "pred": 108,
+   "largest_mem_blocks": 20,
+   "fmax": 328.8391976323578
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 175,
+   "largest_mem_blocks": 39,
+   "fmax": 284.01
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 175,
+   "largest_mem_blocks": 39,
+   "fmax": 290.95
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 175,
+   "largest_mem_blocks": 39,
+   "fmax": 282.88543140028287
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 116,
+   "pred": 118,
+   "largest_mem_blocks": 20,
+   "fmax": 322.99741602067184
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 116,
+   "pred": 118,
+   "largest_mem_blocks": 20,
+   "fmax": 320.82
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 116,
+   "pred": 118,
+   "largest_mem_blocks": 20,
+   "fmax": 318.47
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 255.49
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 274.95
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 185,
+   "pred": 185,
+   "largest_mem_blocks": 39,
+   "fmax": 291.63
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 132,
+   "pred": 134,
+   "largest_mem_blocks": 20,
+   "fmax": 297.70765108663295
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 132,
+   "pred": 134,
+   "largest_mem_blocks": 20,
+   "fmax": 306.94
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 132,
+   "pred": 134,
+   "largest_mem_blocks": 20,
+   "fmax": 304.50669914738125
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 201,
+   "pred": 201,
+   "largest_mem_blocks": 39,
+   "fmax": 265.8160552897395
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 201,
+   "pred": 201,
+   "largest_mem_blocks": 39,
+   "fmax": 272.108843537415
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 201,
+   "pred": 201,
+   "largest_mem_blocks": 39,
+   "fmax": 264.55
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 142,
+   "pred": 144,
+   "largest_mem_blocks": 20,
+   "fmax": 294.9852507374631
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 142,
+   "pred": 144,
+   "largest_mem_blocks": 20,
+   "fmax": 306.94
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 142,
+   "pred": 144,
+   "largest_mem_blocks": 20,
+   "fmax": 306.94
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 211,
+   "pred": 211,
+   "largest_mem_blocks": 40,
+   "fmax": 269.54
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 211,
+   "pred": 211,
+   "largest_mem_blocks": 40,
+   "fmax": 288.85
+  },
+  {
+   "name": "m4g/syn_202x64_fsvd32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 211,
+   "pred": 211,
+   "largest_mem_blocks": 40,
+   "fmax": 267.3082063619353
+  },
+  {
+   "name": "m4g/syn_202x64_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 99,
+   "pred": 101,
+   "largest_mem_blocks": 20,
+   "fmax": 306.56
+  },
+  {
+   "name": "m4g/syn_202x64_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 99,
+   "pred": 101,
+   "largest_mem_blocks": 20,
+   "fmax": 312.6954346466542
+  },
+  {
+   "name": "m4g/syn_202x64_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 99,
+   "pred": 101,
+   "largest_mem_blocks": 20,
+   "fmax": 310.36623215394167
+  },
+  {
+   "name": "m4g/syn_202x64_pw8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 168,
+   "largest_mem_blocks": 39,
+   "fmax": 273.59781121751024
+  },
+  {
+   "name": "m4g/syn_202x64_pw8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 168,
+   "largest_mem_blocks": 39,
+   "fmax": 275.25
+  },
+  {
+   "name": "m4g/syn_202x64_pw8_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 168,
+   "pred": 168,
+   "largest_mem_blocks": 39,
+   "fmax": 294.55
+  },
+  {
+   "name": "m4g/syn_202x64_pw16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 109,
+   "pred": 111,
+   "largest_mem_blocks": 20,
+   "fmax": 308.73726458783574
+  },
+  {
+   "name": "m4g/syn_202x64_pw16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 109,
+   "pred": 111,
+   "largest_mem_blocks": 20,
+   "fmax": 319.69
+  },
+  {
+   "name": "m4g/syn_202x64_pw16_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 109,
+   "pred": 111,
+   "largest_mem_blocks": 20,
+   "fmax": 305.06
+  },
+  {
+   "name": "m4g/syn_202x64_pw16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 178,
+   "pred": 178,
+   "largest_mem_blocks": 39,
+   "fmax": 282.16704288939053
+  },
+  {
+   "name": "m4g/syn_202x64_pw16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 178,
+   "pred": 178,
+   "largest_mem_blocks": 39,
+   "fmax": 287.68699654775605
+  },
+  {
+   "name": "m4g/syn_202x64_pw16_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 178,
+   "pred": 178,
+   "largest_mem_blocks": 39,
+   "fmax": 270.34
+  },
+  {
+   "name": "m4g/syn_202x64_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 119,
+   "pred": 121,
+   "largest_mem_blocks": 20,
+   "fmax": 306.94
+  },
+  {
+   "name": "m4g/syn_202x64_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 119,
+   "pred": 121,
+   "largest_mem_blocks": 20,
+   "fmax": 288.43
+  },
+  {
+   "name": "m4g/syn_202x64_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 119,
+   "pred": 121,
+   "largest_mem_blocks": 20,
+   "fmax": 302.9385034837928
+  },
+  {
+   "name": "m4g/syn_202x64_pw24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 188,
+   "largest_mem_blocks": 39,
+   "fmax": 297.08853238265004
+  },
+  {
+   "name": "m4g/syn_202x64_pw24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 188,
+   "largest_mem_blocks": 39,
+   "fmax": 269.32
+  },
+  {
+   "name": "m4g/syn_202x64_pw24_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 188,
+   "largest_mem_blocks": 39,
+   "fmax": 266.52
+  },
+  {
+   "name": "m4g/syn_202x64_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 129,
+   "pred": 138,
+   "largest_mem_blocks": 20,
+   "fmax": 304.7851264858275
+  },
+  {
+   "name": "m4g/syn_202x64_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 129,
+   "pred": 138,
+   "largest_mem_blocks": 20,
+   "fmax": 306.94
+  },
+  {
+   "name": "m4g/syn_202x64_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 129,
+   "pred": 138,
+   "largest_mem_blocks": 20,
+   "fmax": 303.03
+  },
+  {
+   "name": "m4g/syn_202x64_pw32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 198,
+   "pred": 205,
+   "largest_mem_blocks": 40,
+   "fmax": 295.5082742316785
+  },
+  {
+   "name": "m4g/syn_202x64_pw32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 198,
+   "pred": 205,
+   "largest_mem_blocks": 40,
+   "fmax": 276.7
+  },
+  {
+   "name": "m4g/syn_202x64_pw32_b8_full_tf16",
+   "kind": "m4",
+   "m20k": 198,
+   "pred": 205,
+   "largest_mem_blocks": 40,
+   "fmax": 276.7
+  },
+  {
+   "name": "m4g/s1_F_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 53,
+   "pred": 46,
+   "largest_mem_blocks": 13,
+   "fmax": 324.25
+  },
+  {
+   "name": "m4g/s1_F_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 53,
+   "pred": 46,
+   "largest_mem_blocks": 13,
+   "fmax": 321.75
+  },
+  {
+   "name": "m4g/s1_F_f24e_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 53,
+   "pred": 46,
+   "largest_mem_blocks": 13,
+   "fmax": 316.4556962025316
+  },
+  {
+   "name": "m4g/s1_F_f24u_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 51,
+   "pred": 44,
+   "largest_mem_blocks": 13,
+   "fmax": 314.66
+  },
+  {
+   "name": "m4g/s1_F_f24u_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 51,
+   "pred": 44,
+   "largest_mem_blocks": 13,
+   "fmax": 316.5558721114277
+  },
+  {
+   "name": "m4g/s1_F_f24u_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 51,
+   "pred": 44,
+   "largest_mem_blocks": 13,
+   "fmax": 316.25553447185325
+  },
+  {
+   "name": "m4g/s1_P8_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 339.097999321804
+  },
+  {
+   "name": "m4g/s1_P8_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 338.06626098715344
+  },
+  {
+   "name": "m4g/s1_P8_f16_s0_w4a6_qat_full_tf8",
+   "kind": "m4",
+   "m20k": 54,
+   "pred": 43,
+   "largest_mem_blocks": 21,
+   "fmax": 345.9
+  },
+  {
+   "name": "m4g/syn_202x128_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 130,
+   "pred": 128,
+   "largest_mem_blocks": 21,
+   "fmax": 273.8975623116954
+  },
+  {
+   "name": "m4g/syn_202x128_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 130,
+   "pred": 128,
+   "largest_mem_blocks": 21,
+   "fmax": 294.3773918163085
+  },
+  {
+   "name": "m4g/syn_202x128_pw8_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 130,
+   "pred": 128,
+   "largest_mem_blocks": 21,
+   "fmax": 267.02
+  },
+  {
+   "name": "m4g/syn_202x128_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 157,
+   "pred": 155,
+   "largest_mem_blocks": 40,
+   "fmax": 274.0476842970677
+  },
+  {
+   "name": "m4g/syn_202x128_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 157,
+   "pred": 155,
+   "largest_mem_blocks": 40,
+   "fmax": 276.7
+  },
+  {
+   "name": "m4g/syn_202x128_pw24_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 157,
+   "pred": 155,
+   "largest_mem_blocks": 40,
+   "fmax": 274.8763056624519
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 186,
+   "largest_mem_blocks": 40,
+   "fmax": 258.19777949909627
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 186,
+   "largest_mem_blocks": 40,
+   "fmax": 263.0886608787161
+  },
+  {
+   "name": "m4g/syn_202x128_fsvd32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 188,
+   "pred": 186,
+   "largest_mem_blocks": 40,
+   "fmax": 254.90695895997962
+  },
+  {
+   "name": "m4g/syn_202x128_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 180,
+   "largest_mem_blocks": 40,
+   "fmax": 278.55
+  },
+  {
+   "name": "m4g/syn_202x128_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 180,
+   "largest_mem_blocks": 40,
+   "fmax": 279.64
+  },
+  {
+   "name": "m4g/syn_202x128_pw32_b8_tile_tf8",
+   "kind": "m4",
+   "m20k": 175,
+   "pred": 180,
+   "largest_mem_blocks": 40,
+   "fmax": 263.0886608787161
+  }
+ ],
+ "fit_class_errors": 0
+}

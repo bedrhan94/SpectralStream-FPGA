@@ -1,0 +1,39 @@
+{
+ "case": "syn202",
+ "experiment": "sweep",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:16:11Z",
+ "tag": "r1_225MHz_s1",
+ "source": "export",
+ "n_requested": 2,
+ "chunk": 500,
+ "session_seconds": 16.79,
+ "rc": 0,
+ "host_prep_s": 0.08,
+ "chunks": [
+  {
+   "c0": 0,
+   "frames": 2,
+   "done": true,
+   "frames_done": 2,
+   "err_ovf": 0,
+   "write_s": 9.346762,
+   "total_s": 9.348301
+  }
+ ],
+ "frames_checked": 2,
+ "mismatches": 0,
+ "mismatch_list": [],
+ "all_exact": true,
+ "stream_seconds": 9.348301,
+ "frames_per_s_end_to_end": 0.21394261909196122,
+ "link_MBps": 1.6234068629155183,
+ "link_bytes": 15176096,
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}

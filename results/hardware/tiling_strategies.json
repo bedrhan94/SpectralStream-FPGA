@@ -1,0 +1,312 @@
+{
+ "13x64 E (CF1 X)": {
+  "input": [
+   13,
+   64,
+   64
+  ],
+  "macs": 38535168,
+  "image_words": 8192,
+  "rows": {
+   "S0 untiled": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 45056,
+    "m20k_est": 110,
+    "offchip_words": 8192,
+    "control": "low (frozen)"
+   },
+   "S2 layer-wise, off-chip maps": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": null,
+    "m20k_est": null,
+    "offchip_words": 209408,
+    "control": "medium (DMA per layer)"
+   },
+   "S3 network line buffers": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 9632,
+    "m20k_est": null,
+    "offchip_words": 8192,
+    "control": "high (per-layer row scheduler, stride, residual delay)"
+   },
+   "S4 M2 stem + untiled body": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 37248,
+    "m20k_est": 94,
+    "offchip_words": 8192,
+    "control": "low-medium (implemented front-end)"
+   },
+   "S1 fused tiles T=8": {
+    "mac_overhead_pct": 523.2,
+    "onchip_words": 2187,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=16": {
+    "mac_overhead_pct": 169.2,
+    "onchip_words": 3675,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=24": {
+    "mac_overhead_pct": 103.0,
+    "onchip_words": 5547,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=32": {
+    "mac_overhead_pct": 46.6,
+    "onchip_words": 5676,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=48": {
+    "mac_overhead_pct": 46.6,
+    "onchip_words": 9576,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   }
+  }
+ },
+ "13x128 E fsvd8 (syn)": {
+  "input": [
+   13,
+   128,
+   128
+  ],
+  "macs": 154140672,
+  "image_words": 32768,
+  "rows": {
+   "S0 untiled": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 180224,
+    "m20k_est": 440,
+    "offchip_words": 32768,
+    "control": "low (frozen)"
+   },
+   "S2 layer-wise, off-chip maps": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": null,
+    "m20k_est": null,
+    "offchip_words": 837632,
+    "control": "medium (DMA per layer)"
+   },
+   "S3 network line buffers": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 19264,
+    "m20k_est": null,
+    "offchip_words": 32768,
+    "control": "high (per-layer row scheduler, stride, residual delay)"
+   },
+   "S4 M2 stem + untiled body": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 148224,
+    "m20k_est": 364,
+    "offchip_words": 32768,
+    "control": "low-medium (implemented front-end)"
+   },
+   "S1 fused tiles T=8": {
+    "mac_overhead_pct": 584.0,
+    "onchip_words": 2187,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=16": {
+    "mac_overhead_pct": 206.0,
+    "onchip_words": 3675,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=24": {
+    "mac_overhead_pct": 134.8,
+    "onchip_words": 5547,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=32": {
+    "mac_overhead_pct": 73.5,
+    "onchip_words": 7803,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=48": {
+    "mac_overhead_pct": 46.6,
+    "onchip_words": 13467,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=64": {
+    "mac_overhead_pct": 22.1,
+    "onchip_words": 17100,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   }
+  }
+ },
+ "202x64 E fsvd16 (syn)": {
+  "input": [
+   202,
+   64,
+   64
+  ],
+  "macs": 154632192,
+  "image_words": 106496,
+  "rows": {
+   "S0 untiled": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 143360,
+    "m20k_est": 410,
+    "offchip_words": 106496,
+    "control": "low (frozen)"
+   },
+   "S2 layer-wise, off-chip maps": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": null,
+    "m20k_est": null,
+    "offchip_words": 315904,
+    "control": "medium (DMA per layer)"
+   },
+   "S3 network line buffers": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 15904,
+    "m20k_est": null,
+    "offchip_words": 106496,
+    "control": "high (per-layer row scheduler, stride, residual delay)"
+   },
+   "S4 M2 stem + untiled body": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 41856,
+    "m20k_est": 103,
+    "offchip_words": 106496,
+    "control": "low-medium (implemented front-end)"
+   },
+   "S1 fused tiles T=8": {
+    "mac_overhead_pct": 745.2,
+    "onchip_words": 21866,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=16": {
+    "mac_overhead_pct": 235.4,
+    "onchip_words": 35594,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=24": {
+    "mac_overhead_pct": 141.3,
+    "onchip_words": 52650,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=32": {
+    "mac_overhead_pct": 62.8,
+    "onchip_words": 52650,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=48": {
+    "mac_overhead_pct": 62.8,
+    "onchip_words": 87464,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   }
+  }
+ },
+ "202x128 E pw16 (syn)": {
+  "input": [
+   202,
+   128,
+   128
+  ],
+  "macs": 245235712,
+  "image_words": 425984,
+  "rows": {
+   "S0 untiled": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 573440,
+    "m20k_est": 1640,
+    "offchip_words": 425984,
+    "control": "low (frozen)"
+   },
+   "S2 layer-wise, off-chip maps": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": null,
+    "m20k_est": null,
+    "offchip_words": 1263616,
+    "control": "medium (DMA per layer)"
+   },
+   "S3 network line buffers": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 25664,
+    "m20k_est": null,
+    "offchip_words": 425984,
+    "control": "high (per-layer row scheduler, stride, residual delay)"
+   },
+   "S4 M2 stem + untiled body": {
+    "mac_overhead_pct": 0.0,
+    "onchip_words": 157440,
+    "m20k_est": 385,
+    "offchip_words": 425984,
+    "control": "low-medium (implemented front-end)"
+   },
+   "S1 fused tiles T=8": {
+    "mac_overhead_pct": 742.3,
+    "onchip_words": 21866,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=16": {
+    "mac_overhead_pct": 256.7,
+    "onchip_words": 35594,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=24": {
+    "mac_overhead_pct": 165.8,
+    "onchip_words": 52650,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=32": {
+    "mac_overhead_pct": 89.6,
+    "onchip_words": 73034,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=48": {
+    "mac_overhead_pct": 56.4,
+    "onchip_words": 123786,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   },
+   "S1 fused tiles T=64": {
+    "mac_overhead_pct": 26.5,
+    "onchip_words": 150176,
+    "m20k_est": null,
+    "offchip_words": null,
+    "control": "medium (tile loop, halo crop)"
+   }
+  }
+ }
+}

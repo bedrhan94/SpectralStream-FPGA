@@ -1,0 +1,13 @@
+# DE23-Lite pin assignments for rtl/harness/board_top.sv / board_top_pll.sv (appended to the board project's .qsf
+# by tools/board/build.py). From the Terasic DE23-Lite User Manual (August 20, 2025):
+#   Table 3-5  CLOCK1_50  PIN_A8   50 MHz clock input   3.3-V LVCMOS   (CLOCK0_50 is PIN_K43, 1.2 V)
+#   Table 3-8  LEDR[0]    PIN_B39  Red LED [0]          (manual says 3.3 V, but these are 1.2 V HSIO pins: the
+#              LEDR[1]    PIN_B42  Red LED [1]           fitter rejects 3.3-V LVCMOS there; the switches next to
+#                                                          them, A37/B37, are listed as 1.2 V)
+# The LEDs are active low (a low level turns them on). FPGA: A3CZ135BB18AE7S.
+set_location_assignment PIN_A8 -to CLOCK_50
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to CLOCK_50
+set_location_assignment PIN_B39 -to LED[0]
+set_location_assignment PIN_B42 -to LED[1]
+set_instance_assignment -name IO_STANDARD "1.2 V" -to LED[0]
+set_instance_assignment -name IO_STANDARD "1.2 V" -to LED[1]

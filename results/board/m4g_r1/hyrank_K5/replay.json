@@ -1,0 +1,263 @@
+{
+ "case": "hyrank_K5",
+ "experiment": "replay",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T15:44:06Z",
+ "tag": "r1_250MHz_s1",
+ "source": "val",
+ "session_seconds": 9.36,
+ "rc": 0,
+ "repeats": 200,
+ "frames": 200,
+ "all_done": true,
+ "cls_crc_equal_all": true,
+ "full_logits_checked": [
+  {
+   "r": 0,
+   "equal": true
+  },
+  {
+   "r": 50,
+   "equal": true
+  },
+  {
+   "r": 100,
+   "equal": true
+  },
+  {
+   "r": 150,
+   "equal": true
+  }
+ ],
+ "cyc_frame": [
+  100187
+ ],
+ "run_cyc": [
+  100189
+ ],
+ "cyc_stream": [
+  51409
+ ],
+ "cyc_core": [
+  47870
+ ],
+ "cyc_fc": [
+  902
+ ],
+ "starve": [
+  0
+ ],
+ "in_words": [
+  5632
+ ],
+ "stem_words": [
+  256
+ ],
+ "rtl_cycles_clean": [
+  100187,
+  100187
+ ],
+ "sim_replay_cyc_frame": 100187,
+ "host_frame_us": {
+  "n": 200,
+  "min": 772.0,
+  "median": 1085.0,
+  "mean": 1052.67,
+  "std": 132.28836744326398,
+  "p95": 1265.05,
+  "max": 1410.0
+ },
+ "regions": {
+  "0": {
+   "words": 512,
+   "equal_rtl_sim": true
+  },
+  "1": {
+   "words": 512,
+   "equal_rtl_sim": true
+  },
+  "2": {
+   "words": 512,
+   "equal_rtl_sim": true
+  },
+  "3": {
+   "words": 256,
+   "equal_rtl_sim": true,
+   "stem_vs_int_forward": {
+    "words": 256,
+    "mismatches": 0
+   }
+  }
+ },
+ "patches": [
+  {
+   "i": 0,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 1,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 2,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 3,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 4,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 5,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 6,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 7,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 8,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 9,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 10,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 11,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 12,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 13,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 14,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 15,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 16,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 17,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 18,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  },
+  {
+   "i": 19,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 100187
+  }
+ ],
+ "patches_all_exact": true,
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pass": true
+}

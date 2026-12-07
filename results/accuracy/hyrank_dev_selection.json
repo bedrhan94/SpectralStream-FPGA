@@ -1,0 +1,30 @@
+{
+ "rule": "best mean integer val OA (seeds 0, 1) under X', ties within 0.25 points -> smaller rank",
+ "r_fsvd": 8,
+ "fsvd_candidates": [
+  [
+   4,
+   0.822775098640947
+  ],
+  [
+   8,
+   0.8549978079789566
+  ]
+ ],
+ "r_pw": 16,
+ "pw_candidates": [
+  [
+   8,
+   0.8060061376589216
+  ],
+  [
+   16,
+   0.8451337132836475
+  ],
+  [
+   32,
+   0.8279263480929417
+  ]
+ ],
+ "applied_utc": "2026-12-01T09:38:06Z"
+}

@@ -1,0 +1,7 @@
+# Versions used for the recorded experiments (Python 3.12.3). Install the PyTorch build that matches your CUDA
+# version for GPU training; the CPU build is enough for packing, RTL simulation and the smoke test.
+torch==2.7.1
+numpy==2.2.6
+cocotb==2.1.0
+h5py==3.16.0
+tifffile==2025.10.16

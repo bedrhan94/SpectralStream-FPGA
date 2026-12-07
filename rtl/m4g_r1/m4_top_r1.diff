@@ -1,0 +1,19 @@
+--- ../00_Freeze_M4G/rtl/m4g/m4_top.sv	2026-12-01 05:18:17.252445419 +0300
++++ m4g_r1/m4_top.sv	2026-12-02 18:13:14.686179843 +0300
+@@ -1,3 +1,5 @@
++// m4g_r1 (2026-12-02, owner-authorized maintenance revision of m4g): one change, s_out_ready gated by !s_start
++// (restart defect, 06_Results/audit/M4G_RESTART_DEFECT_20261202.md). Everything else is byte-identical to m4g.
+ // m4_top.sv: derived by V3/03_RTL/m4g/make_sync_reset.py from V3/03_RTL/m4f/m4_top.sv (sha256 deb47ed107cfe3cc): 3 async-reset blocks -> synchronous reset (M4g)
+ // m4_top.sv - V3 M4: integrated streaming stem + tiled network body + on-FPGA head (one frame = one image).
+ //
+@@ -167,7 +169,9 @@
+       end
+     end
+   end
+-  assign s_out_ready = !dbg_stall && ps == PS_RUN;
++  // m4g_r1: gated by !s_start like in_ready. In the s_start cycle the stream unit may still show a word of an aborted
++  // pass (its output queue is cleared only at the start edge); accepting it made it word 0 of the new pass.
++  assign s_out_ready = !dbg_stall && ps == PS_RUN && !s_start;
+   assign in_ready = s_in_ready && ps == PS_RUN && !s_start;
+ 
+   stream_conv_v4 #(

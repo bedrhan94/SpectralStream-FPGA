@@ -1,0 +1,26 @@
+# work tree (datasets, runs, checkpoints, exports, simulations, Quartus projects)
+work/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# simulation and synthesis outputs
+sim_build/
+results.xml
+*.vcd
+*.fst
+qdb/
+db/
+incremental_db/
+output_files/
+*.sof
+*.pof
+*.jic
+*.rpd
+# flow/ drivers write here when run outside the pipeline driver
+runs/
+# editors
+.vscode/
+.idea/

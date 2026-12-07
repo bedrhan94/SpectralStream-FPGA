@@ -1,0 +1,9 @@
+{
+ "case": "eurosat_cf1",
+ "s_words": 3698,
+ "written_in_frame": 3569,
+ "never_written": 129,
+ "differ_total": 129,
+ "differ_in_written": 0,
+ "differ_in_never_written": 129
+}

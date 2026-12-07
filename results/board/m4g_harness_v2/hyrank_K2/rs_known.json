@@ -1,0 +1,73 @@
+{
+ "case": "hyrank_K2",
+ "experiment": "rs_known",
+ "rev": "m4g",
+ "utc": "2026-12-02T15:41:49Z",
+ "tag": "m4gv2_250MHz_s1",
+ "source": "REPLAY val 0",
+ "offsets": [
+  2104,
+  2105,
+  2106,
+  2302,
+  2303,
+  2304
+ ],
+ "reps": 50,
+ "session_seconds": 9.83,
+ "rc": 0,
+ "events": 300,
+ "interrupted": 300,
+ "full_logit_mismatches": 300,
+ "per_offset": {
+  "2104": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 50,
+   "m4_cyc_at_restart": [
+    2103
+   ]
+  },
+  "2105": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 50,
+   "m4_cyc_at_restart": [
+    2104
+   ]
+  },
+  "2106": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 50,
+   "m4_cyc_at_restart": [
+    2105
+   ]
+  },
+  "2302": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 50,
+   "m4_cyc_at_restart": [
+    2301
+   ]
+  },
+  "2303": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 50,
+   "m4_cyc_at_restart": [
+    2302
+   ]
+  },
+  "2304": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 50,
+   "m4_cyc_at_restart": [
+    2303
+   ]
+  }
+ },
+ "pass": false
+}

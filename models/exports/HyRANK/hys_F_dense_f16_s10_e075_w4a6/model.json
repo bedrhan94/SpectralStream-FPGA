@@ -1,0 +1,295 @@
+{
+  "run": "hys_F_dense_f16_s10_e075",
+  "config": "w4a6",
+  "qat": "hys_F_dense_f16_s10_e075_w4a6",
+  "split": "val",
+  "val_acc_int": 0.8252959228408593,
+  "mbits": 16,
+  "wide_bits": 16,
+  "a_bits": {
+    "conv0": 6,
+    "stack1.conv1": 6,
+    "stack1": 6,
+    "stack2.conv1": 6,
+    "stack2": 6,
+    "stack3.conv1": 6,
+    "stack3": 6
+  },
+  "scales": {
+    "input": 1.0,
+    "conv0": 0.05069545656442642,
+    "stack1.conv1": 0.054099030792713165,
+    "stack1": 0.08402926474809647,
+    "stack2.conv1": 0.06432068347930908,
+    "stack2": 0.12094089388847351,
+    "stack3.conv1": 0.07538400590419769,
+    "stack3": 0.19112594425678253
+  },
+  "layers": [
+    {
+      "name": "conv0",
+      "c_out": 16,
+      "c_in": 176,
+      "kh": 3,
+      "kw": 3,
+      "stride": [
+        1,
+        1
+      ],
+      "pad": [
+        1,
+        1
+      ],
+      "in_bits": 8,
+      "in_signed": false,
+      "out_bits": 6,
+      "out_signed": false,
+      "w_bits": 4,
+      "acc_bits": 21,
+      "mbits": 16,
+      "s_in": 1.0,
+      "s_out": 0.05069545656442642,
+      "h_in": 16,
+      "w_in": 16
+    },
+    {
+      "name": "stack1.conv1",
+      "c_out": 16,
+      "c_in": 16,
+      "kh": 3,
+      "kw": 3,
+      "stride": [
+        1,
+        1
+      ],
+      "pad": [
+        1,
+        1
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 6,
+      "out_signed": false,
+      "w_bits": 4,
+      "acc_bits": 16,
+      "mbits": 16,
+      "s_in": 0.05069545656442642,
+      "s_out": 0.054099030792713165,
+      "h_in": 16,
+      "w_in": 16
+    },
+    {
+      "name": "stack1.conv2",
+      "c_out": 16,
+      "c_in": 16,
+      "kh": 3,
+      "kw": 3,
+      "stride": [
+        1,
+        1
+      ],
+      "pad": [
+        1,
+        1
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 16,
+      "out_signed": true,
+      "w_bits": 4,
+      "acc_bits": 16,
+      "mbits": 16,
+      "s_in": 0.054099030792713165,
+      "s_out": 0.08402926474809647,
+      "h_in": 16,
+      "w_in": 16
+    },
+    {
+      "name": "stack1.shortcut",
+      "c_out": 16,
+      "c_in": 16,
+      "kh": 1,
+      "kw": 1,
+      "stride": [
+        1,
+        1
+      ],
+      "pad": [
+        0,
+        0
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 16,
+      "out_signed": true,
+      "w_bits": 2,
+      "acc_bits": 7,
+      "mbits": 16,
+      "s_in": 0.05069545656442642,
+      "s_out": 0.08402926474809647,
+      "h_in": 16,
+      "w_in": 16
+    },
+    {
+      "name": "stack2.conv1",
+      "c_out": 32,
+      "c_in": 16,
+      "kh": 3,
+      "kw": 3,
+      "stride": [
+        2,
+        2
+      ],
+      "pad": [
+        1,
+        1
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 6,
+      "out_signed": false,
+      "w_bits": 4,
+      "acc_bits": 16,
+      "mbits": 16,
+      "s_in": 0.08402926474809647,
+      "s_out": 0.06432068347930908,
+      "h_in": 16,
+      "w_in": 16
+    },
+    {
+      "name": "stack2.conv2",
+      "c_out": 32,
+      "c_in": 32,
+      "kh": 3,
+      "kw": 3,
+      "stride": [
+        1,
+        1
+      ],
+      "pad": [
+        1,
+        1
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 16,
+      "out_signed": true,
+      "w_bits": 4,
+      "acc_bits": 17,
+      "mbits": 16,
+      "s_in": 0.06432068347930908,
+      "s_out": 0.12094089388847351,
+      "h_in": 8,
+      "w_in": 8
+    },
+    {
+      "name": "stack2.shortcut",
+      "c_out": 32,
+      "c_in": 16,
+      "kh": 1,
+      "kw": 1,
+      "stride": [
+        2,
+        2
+      ],
+      "pad": [
+        0,
+        0
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 16,
+      "out_signed": true,
+      "w_bits": 4,
+      "acc_bits": 13,
+      "mbits": 16,
+      "s_in": 0.08402926474809647,
+      "s_out": 0.12094089388847351,
+      "h_in": 16,
+      "w_in": 16
+    },
+    {
+      "name": "stack3.conv1",
+      "c_out": 64,
+      "c_in": 32,
+      "kh": 3,
+      "kw": 3,
+      "stride": [
+        2,
+        2
+      ],
+      "pad": [
+        1,
+        1
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 6,
+      "out_signed": false,
+      "w_bits": 4,
+      "acc_bits": 17,
+      "mbits": 16,
+      "s_in": 0.12094089388847351,
+      "s_out": 0.07538400590419769,
+      "h_in": 8,
+      "w_in": 8
+    },
+    {
+      "name": "stack3.conv2",
+      "c_out": 64,
+      "c_in": 64,
+      "kh": 3,
+      "kw": 3,
+      "stride": [
+        1,
+        1
+      ],
+      "pad": [
+        1,
+        1
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 16,
+      "out_signed": true,
+      "w_bits": 4,
+      "acc_bits": 18,
+      "mbits": 16,
+      "s_in": 0.07538400590419769,
+      "s_out": 0.19112594425678253,
+      "h_in": 4,
+      "w_in": 4
+    },
+    {
+      "name": "stack3.shortcut",
+      "c_out": 64,
+      "c_in": 32,
+      "kh": 1,
+      "kw": 1,
+      "stride": [
+        2,
+        2
+      ],
+      "pad": [
+        0,
+        0
+      ],
+      "in_bits": 6,
+      "in_signed": false,
+      "out_bits": 16,
+      "out_signed": true,
+      "w_bits": 4,
+      "acc_bits": 14,
+      "mbits": 16,
+      "s_in": 0.12094089388847351,
+      "s_out": 0.19112594425678253,
+      "h_in": 8,
+      "w_in": 8
+    }
+  ],
+  "fc": {
+    "w_bits": 4,
+    "acc_bits": 18
+  },
+  "n_vectors": 8
+}

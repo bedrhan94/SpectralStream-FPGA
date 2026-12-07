@@ -1,0 +1,1912 @@
+{
+ "source": "experiment queue record (as executed)",
+ "n_jobs": 78,
+ "jobs": [
+  {
+   "id": "cf1.float.resnet8_f16_stfsvd8_mse6b6_s5",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stfsvd8_mse6b6_s5",
+    "--seed",
+    "5",
+    "--filters",
+    "16",
+    "--stem",
+    "fsvd8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stfsvd8_mse6b6_s5",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s5",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s5_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stfsvd8_mse6b6_s5",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s5",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s5_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s5",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s5",
+    "--seed",
+    "5",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--kind",
+    "spatial",
+    "--mults_ratio",
+    "0.305",
+    "--rank_multiple",
+    "8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatD.f24_spatial0.305_m8_stfsvd8_mse6b6_s5",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s5",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_spatial0.305_m8_stfsvd8_mse6b6_s5_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s5",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s5",
+    "--seed",
+    "5",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s8.f16.s16.s40.s32"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatEt.f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s5",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s5",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s5_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5",
+    "--seed",
+    "5",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stfsvd8_mse6b6_s6",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stfsvd8_mse6b6_s6",
+    "--seed",
+    "6",
+    "--filters",
+    "16",
+    "--stem",
+    "fsvd8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stfsvd8_mse6b6_s6",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s6",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s6_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stfsvd8_mse6b6_s6",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s6",
+    "cf1.ptqA.f16_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s6",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s6_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s6",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s6",
+    "--seed",
+    "6",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--kind",
+    "spatial",
+    "--mults_ratio",
+    "0.305",
+    "--rank_multiple",
+    "8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatD.f24_spatial0.305_m8_stfsvd8_mse6b6_s6",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s6",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_spatial0.305_m8_stfsvd8_mse6b6_s6_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s6",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s6",
+    "--seed",
+    "6",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s8.f16.s16.s40.s32"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatEt.f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s6",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s6",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s6_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s6",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s6",
+    "--seed",
+    "6",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s6",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s6",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s6_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stfsvd8_mse6b6_s7",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stfsvd8_mse6b6_s7",
+    "--seed",
+    "7",
+    "--filters",
+    "16",
+    "--stem",
+    "fsvd8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stfsvd8_mse6b6_s7",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s7",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s7_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stfsvd8_mse6b6_s7",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s7",
+    "cf1.ptqA.f16_stfsvd8_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s7",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s7_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s7",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s7",
+    "--seed",
+    "7",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--kind",
+    "spatial",
+    "--mults_ratio",
+    "0.305",
+    "--rank_multiple",
+    "8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatD.f24_spatial0.305_m8_stfsvd8_mse6b6_s7",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s7",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_spatial0.305_m8_stfsvd8_mse6b6_s7_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s7",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s7",
+    "--seed",
+    "7",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s8.f16.s16.s40.s32"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatEt.f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s7",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s7",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s7_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s7",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s7",
+    "--seed",
+    "7",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s7",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s7",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s7_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stfsvd8_mse6b6_s8",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stfsvd8_mse6b6_s8",
+    "--seed",
+    "8",
+    "--filters",
+    "16",
+    "--stem",
+    "fsvd8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stfsvd8_mse6b6_s8",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s8",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s8_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stfsvd8_mse6b6_s8",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s8",
+    "cf1.ptqA.f16_stfsvd8_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s8",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s8_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s8",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s8",
+    "--seed",
+    "8",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--kind",
+    "spatial",
+    "--mults_ratio",
+    "0.305",
+    "--rank_multiple",
+    "8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatD.f24_spatial0.305_m8_stfsvd8_mse6b6_s8",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s8",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_spatial0.305_m8_stfsvd8_mse6b6_s8_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s8",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s8",
+    "--seed",
+    "8",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s8.f16.s16.s40.s32"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatEt.f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s8",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s8",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s8_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s8",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s8",
+    "--seed",
+    "8",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s8",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s8",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s8_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stfsvd8_mse6b6_s9",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stfsvd8_mse6b6_s9",
+    "--seed",
+    "9",
+    "--filters",
+    "16",
+    "--stem",
+    "fsvd8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stfsvd8_mse6b6_s9",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s9",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s9_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stfsvd8_mse6b6_s9",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s9",
+    "cf1.ptqA.f16_stfsvd8_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s9",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s9_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s9",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s9",
+    "--seed",
+    "9",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--kind",
+    "spatial",
+    "--mults_ratio",
+    "0.305",
+    "--rank_multiple",
+    "8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatD.f24_spatial0.305_m8_stfsvd8_mse6b6_s9",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_spatial0.305_m8_stfsvd8_mse6b6_s9",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_spatial0.305_m8_stfsvd8_mse6b6_s9_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s9",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s9",
+    "--seed",
+    "9",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s8.f16.s16.s40.s32"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatEt.f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s9",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s9",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s8.f16.s16.s40.s32_stfsvd8_mse6b6_s9_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s9",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s9",
+    "--seed",
+    "9",
+    "--filters",
+    "24",
+    "--stem",
+    "fsvd8",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s9",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s9",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s9_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stdense_mse6b6_s5",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stdense_mse6b6_s5",
+    "--seed",
+    "5",
+    "--filters",
+    "16",
+    "--stem",
+    "dense"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stdense_mse6b6_s5",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stdense_mse6b6_s5",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s5_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stdense_mse6b6_s5",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s5",
+    "cf1.ptqA.f16_stfsvd8_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stdense_mse6b6_s5",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s5_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s5",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s5",
+    "--seed",
+    "5",
+    "--filters",
+    "24",
+    "--stem",
+    "dense",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s5",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s5",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s5_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stdense_mse6b6_s6",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stdense_mse6b6_s6",
+    "--seed",
+    "6",
+    "--filters",
+    "16",
+    "--stem",
+    "dense"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stdense_mse6b6_s6",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stdense_mse6b6_s6",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s6_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stdense_mse6b6_s6",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s6",
+    "cf1.ptqA.f16_stdense_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stdense_mse6b6_s6",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s6_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s6",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s6",
+    "--seed",
+    "6",
+    "--filters",
+    "24",
+    "--stem",
+    "dense",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s6",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s6",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s6_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stdense_mse6b6_s7",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stdense_mse6b6_s7",
+    "--seed",
+    "7",
+    "--filters",
+    "16",
+    "--stem",
+    "dense"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stdense_mse6b6_s7",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stdense_mse6b6_s7",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s7_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stdense_mse6b6_s7",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s7",
+    "cf1.ptqA.f16_stdense_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stdense_mse6b6_s7",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s7_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s7",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s7",
+    "--seed",
+    "7",
+    "--filters",
+    "24",
+    "--stem",
+    "dense",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s7",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s7",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s7_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stdense_mse6b6_s8",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stdense_mse6b6_s8",
+    "--seed",
+    "8",
+    "--filters",
+    "16",
+    "--stem",
+    "dense"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stdense_mse6b6_s8",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stdense_mse6b6_s8",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s8_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stdense_mse6b6_s8",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s8",
+    "cf1.ptqA.f16_stdense_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stdense_mse6b6_s8",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s8_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s8",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s8",
+    "--seed",
+    "8",
+    "--filters",
+    "24",
+    "--stem",
+    "dense",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s8",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s8",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s8_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f16_stdense_mse6b6_s9",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f16_stdense_mse6b6_s9",
+    "--seed",
+    "9",
+    "--filters",
+    "16",
+    "--stem",
+    "dense"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatB.f16_stdense_mse6b6_s9",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stdense_mse6b6_s9",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s9_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.ptqA.f16_stdense_mse6b6_s9",
+   "group": "cf1.ptq",
+   "deps": [
+    "cf1.float.resnet8_f16_stdense_mse6b6_s9",
+    "cf1.ptqA.f16_stdense_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "quant",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stdense_mse6b6_s9",
+    "--configs",
+    "w8a8",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stdense_mse6b6_s9_w8a8"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s9",
+   "group": "cf1.float",
+   "deps": [],
+   "gpu": true,
+   "cmd": [
+    "train",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--group",
+    "pipeline/runs",
+    "--exp_id",
+    "resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s9",
+    "--seed",
+    "9",
+    "--filters",
+    "24",
+    "--stem",
+    "dense",
+    "--layers",
+    "s8.s16.s16.s16.f24.s16"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatE.f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s9",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s9",
+    "--config",
+    "w4a6",
+    "--epochs",
+    "30",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stdense_mse6b6_s9_w4a6_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.armC.hawq",
+   "group": "cf1.c",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "hawq",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--runs",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s5"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.armC.mixed",
+   "group": "cf1.c",
+   "deps": [
+    "cf1.armC.hawq"
+   ],
+   "gpu": false,
+   "cmd": [
+    "pipe",
+    "mixed",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s5",
+    "--budgets",
+    "0.8",
+    "--sens_kind",
+    "hawq"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.armC.enqueue",
+   "group": "cf1.c",
+   "deps": [
+    "cf1.armC.mixed"
+   ],
+   "gpu": false,
+   "cmd": [
+    "cd",
+    "py",
+    "CD/scripts/enqueue_confirm.py",
+    "--stage",
+    "c"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatC.f16_stfsvd8_mse6b6_s5",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s5"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s5",
+    "--config",
+    "w6a6",
+    "--epochs",
+    "30",
+    "--wbits",
+    "stack3.conv2=4",
+    "--abits",
+    "stack2.conv1=4,stack3.conv1=4,stack1.conv1=4",
+    "--tag",
+    "hq0.80",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s5_w6a6_hq0.80_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatC.f16_stfsvd8_mse6b6_s6",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s6"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s6",
+    "--config",
+    "w6a6",
+    "--epochs",
+    "30",
+    "--wbits",
+    "stack3.conv2=4",
+    "--abits",
+    "stack2.conv1=4,stack3.conv1=4,stack1.conv1=4",
+    "--tag",
+    "hq0.80",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s6_w6a6_hq0.80_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatC.f16_stfsvd8_mse6b6_s7",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s7"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s7",
+    "--config",
+    "w6a6",
+    "--epochs",
+    "30",
+    "--wbits",
+    "stack3.conv2=4",
+    "--abits",
+    "stack2.conv1=4,stack3.conv1=4,stack1.conv1=4",
+    "--tag",
+    "hq0.80",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s7_w6a6_hq0.80_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatC.f16_stfsvd8_mse6b6_s8",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s8"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s8",
+    "--config",
+    "w6a6",
+    "--epochs",
+    "30",
+    "--wbits",
+    "stack3.conv2=4",
+    "--abits",
+    "stack2.conv1=4,stack3.conv1=4,stack1.conv1=4",
+    "--tag",
+    "hq0.80",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s8_w6a6_hq0.80_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  },
+  {
+   "id": "cf1.qatC.f16_stfsvd8_mse6b6_s9",
+   "group": "cf1.qat",
+   "deps": [
+    "cf1.float.resnet8_f16_stfsvd8_mse6b6_s9"
+   ],
+   "gpu": true,
+   "cmd": [
+    "pipe",
+    "qat",
+    "--dataset",
+    "eurosat_ms_perband_mse6_b6",
+    "--run",
+    "runs/resnet8_f16_stfsvd8_mse6b6_s9",
+    "--config",
+    "w6a6",
+    "--epochs",
+    "30",
+    "--wbits",
+    "stack3.conv2=4",
+    "--abits",
+    "stack2.conv1=4,stack3.conv1=4,stack1.conv1=4",
+    "--tag",
+    "hq0.80",
+    "--export",
+    "CD/06_Exports/EuroSAT_Multispectral/f16_stfsvd8_mse6b6_s9_w6a6_hq0.80_qat"
+   ],
+   "state": "COMPLETED",
+   "rc": 0
+  }
+ ]
+}

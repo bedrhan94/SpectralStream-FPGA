@@ -1,0 +1,70 @@
+{
+ "started_utc": "2026-11-29T08:45:19Z",
+ "bands": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "B8A",
+  "B11",
+  "B12"
+ ],
+ "test": {
+  "n": 24188,
+  "max_reconstruction_error_reflectance": 0.0,
+  "clipped_values": 0,
+  "non_onehot_labels": 0,
+  "labels_sha256": "08488d759135709ad25709e5a38f85f05b7c045f718b3690c03646034950df94",
+  "labels": "SEALED (not summarized)"
+ },
+ "all_train": {
+  "n": 352366,
+  "max_reconstruction_error_reflectance": 0.0,
+  "clipped_values": 0,
+  "non_onehot_labels": 0
+ },
+ "duplicates": {
+  "exact_within": {
+   "train": 0,
+   "val": 0,
+   "test": 48
+  },
+  "exact_cross": {
+   "train-val": 0,
+   "train-test": 0,
+   "val-test": 0
+  },
+  "radiometric_cross": {
+   "train-val": 4,
+   "train-test": 2,
+   "val-test": 0
+  },
+  "geometric": {
+   "within_train_pairs": 4096220,
+   "within_val_pairs": 727002,
+   "within_test_pairs": 164550,
+   "train-val": 0,
+   "train-test": 0,
+   "val-test": 0
+  }
+ },
+ "work_files_removed": true,
+ "seconds": 211,
+ "outputs_sha256": {
+  "all_train_city.npy": "8d73928912dc6244e4bf5c4f261e10120e8e471a338fb5843bda6cdfb395a0a7",
+  "all_train_epsg.npy": "627b5dbc22dd35690d005d28a01e37903db3e47eca6399e38eff9e74358e4864",
+  "all_train_is_val.npy": "05c87df0ba2720f44a911cde7cbf1dc8d0c4c762bd39f5b06c666881bdf8dc85",
+  "all_train_tfw.npy": "ba40e865610d1606b96d79bb5c1f342fb63d99c56f06d52b111d98e3a0137481",
+  "all_train_x.npy": "18fbd669fbe88b410c934d3e242a8da0ada8a53cd5729fc889b1c6d3d3a9e074",
+  "all_train_y.npy": "f53e572a71f8c0f294cce5fe4250e86ee3fc265beab2ccf40991a55e4ca3059f",
+  "input_params.json": "efde7c0bade14e7f6202375ed0f83112fb731e9e25637c6bcc11a32b58544086",
+  "split.json": "5770654ec4d013e78d656f8ebf0d8ad50cc2fc5673bb0de77956fc100bf1a61f",
+  "test_city.npy": "e481c6ad2372977470a26ebbe745e3bafa3ba3ae52918e3c97a63d1220e29938",
+  "test_epsg.npy": "a2692319079ca9cff06bcaebaf7fa6923135314e79f1ce9cca75454eaca7c78f",
+  "test_tfw.npy": "49844e1c1b341c98abfa8225e2dc9cd03f4b94668849d00ae86781b182064d38",
+  "test_x.npy": "4416f62a246253d1d902c8f56a676548539f9404c26a0f0f27b0ef6394466df6"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "case": "syn202",
+ "experiment": "rs_sweep",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:19:41Z",
+ "tag": "r1_225MHz_s1",
+ "source": "PATTERN key 2",
+ "n_events": 1000,
+ "session_seconds": 169.99,
+ "rc": 0,
+ "range": 24268417,
+ "step": 14998707,
+ "base": 2,
+ "ref_crc_equal": true,
+ "ref_cls_equal": true,
+ "clean_cyc_frame": 24268415,
+ "chunks": [
+  {
+   "chunk": 0,
+   "events": 1000,
+   "frames_done": 1001,
+   "loop_mismatch": 0,
+   "rs_count": 1000,
+   "rs_missed": 0,
+   "rs_busy": 1000,
+   "rs_idle": 0,
+   "seconds": 161.803931
+  }
+ ],
+ "events_recorded": 1000,
+ "mismatching_events": 0,
+ "mismatch_list": [],
+ "loop_mismatch": 0,
+ "restarts_issued": 1000,
+ "restarts_missed": 0,
+ "interrupted_m4_frames": 1000,
+ "restarts_not_in_m4_frame": 0,
+ "cyc_frame_of_restarted_frames": {
+  "24268415": 1000
+ },
+ "n_distinct_cyc": 1,
+ "seconds": 161.804664,
+ "offsets_hist_10bins": [
+  100,
+  100,
+  100,
+  99,
+  101,
+  100,
+  99,
+  101,
+  100,
+  100
+ ],
+ "pass": true
+}

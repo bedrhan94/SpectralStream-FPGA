@@ -1,0 +1,73 @@
+{
+ "case": "eurosat_cf1",
+ "experiment": "rs_known",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:13:29Z",
+ "tag": "r1_250MHz_s1",
+ "source": "REPLAY val 0",
+ "offsets": [
+  2014,
+  2015,
+  2016,
+  2032,
+  2033,
+  2034
+ ],
+ "reps": 50,
+ "session_seconds": 10.06,
+ "rc": 0,
+ "events": 300,
+ "interrupted": 300,
+ "full_logit_mismatches": 0,
+ "per_offset": {
+  "2014": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 0,
+   "m4_cyc_at_restart": [
+    2013
+   ]
+  },
+  "2015": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 0,
+   "m4_cyc_at_restart": [
+    2014
+   ]
+  },
+  "2016": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 0,
+   "m4_cyc_at_restart": [
+    2015
+   ]
+  },
+  "2032": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 0,
+   "m4_cyc_at_restart": [
+    2031
+   ]
+  },
+  "2033": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 0,
+   "m4_cyc_at_restart": [
+    2032
+   ]
+  },
+  "2034": {
+   "events": 50,
+   "interrupted": 50,
+   "full_logit_mismatches": 0,
+   "m4_cyc_at_restart": [
+    2033
+   ]
+  }
+ },
+ "pass": true
+}

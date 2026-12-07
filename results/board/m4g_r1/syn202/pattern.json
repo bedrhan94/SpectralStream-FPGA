@@ -1,0 +1,56 @@
+{
+ "case": "syn202",
+ "experiment": "pattern",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:20:33Z",
+ "tag": "r1_225MHz_s1",
+ "session_seconds": 9.02,
+ "rc": 0,
+ "frames": [
+  {
+   "key": "0000000000000000",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 24268415,
+   "run_cyc": 24268417,
+   "starve": 0
+  },
+  {
+   "key": "5a5aa5a50f0ff0f0",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 24268415,
+   "run_cyc": 24268417,
+   "starve": 0
+  },
+  {
+   "key": "123456789abcdef0",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 24268415,
+   "run_cyc": 24268417,
+   "starve": 0
+  },
+  {
+   "key": "ffffffffffffffff",
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 24268415,
+   "run_cyc": 24268417,
+   "starve": 0
+  }
+ ],
+ "stem_region_vs_int_forward": {
+  "words": 12126,
+  "mismatches": 0
+ },
+ "pass": true
+}

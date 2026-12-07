@@ -1,0 +1,51 @@
+{
+ "case": "hyrank_K5",
+ "experiment": "sustain",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T15:47:50Z",
+ "tag": "r1_250MHz_s1",
+ "seconds_per_loop": 30.0,
+ "session_seconds": 70.0,
+ "rc": 0,
+ "loops": [
+  {
+   "source": "PATTERN",
+   "frames_in_window": 74738,
+   "window_s_host": 30.002761,
+   "window_s_fpga": 30.002761,
+   "frames_per_s": 2491.037408190533,
+   "cycles_per_frame_incl_capture": 100358.48429179266,
+   "cyc_frame": 100187,
+   "run_cyc": 100189,
+   "frames_started": 76013,
+   "frames_done": 76013,
+   "restarts": 0,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "clock_mhz_measured": 249.9967386001575,
+   "pass": true
+  },
+  {
+   "source": "REPLAY",
+   "frames_in_window": 74743,
+   "window_s_host": 30.004105,
+   "window_s_fpga": 30.004105,
+   "frames_per_s": 2491.0924688471796,
+   "cycles_per_frame_incl_capture": 100357.98949734423,
+   "cyc_frame": 100187,
+   "run_cyc": 100189,
+   "frames_started": 75997,
+   "frames_done": 75997,
+   "restarts": 0,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "clock_mhz_measured": 250.00103182547855,
+   "pass": true
+  }
+ ],
+ "pass": true
+}

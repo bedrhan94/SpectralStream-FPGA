@@ -1,0 +1,63 @@
+{
+ "case": "eurosat_cf1",
+ "experiment": "faults",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:15:07Z",
+ "tag": "r1_250MHz_s1",
+ "session_seconds": 8.93,
+ "rc": 0,
+ "checks": {
+  "high_word_without_low": true,
+  "low_word_twice": true,
+  "overflow_watchdog": {
+   "ok": true,
+   "err_ovf": 3,
+   "level": 16383,
+   "seconds": 0.892218,
+   "expected_drop_wait_s": 0.805306368
+  },
+  "unmapped_and_read_only": {
+   "ok": true,
+   "err_badaddr": 4
+  },
+  "busy_region_read_and_mode_write": {
+   "ok": true,
+   "err_busyread": 1,
+   "mode_after": 2
+  },
+  "replay_underrun_detected": {
+   "ok": true,
+   "err_underrun": 1
+  },
+  "gap_stall_injection": {
+   "ok": true,
+   "frames": 20,
+   "cyc_frame": {
+    "n": 20,
+    "min": 757270.0,
+    "median": 757284.5,
+    "mean": 757286.1,
+    "std": 8.045266669879481,
+    "p95": 757298.15,
+    "max": 757301.0
+   },
+   "starve": {
+    "n": 20,
+    "min": 4700.0,
+    "median": 4825.0,
+    "mean": 4828.45,
+    "std": 76.0411765184876,
+    "p95": 4936.05,
+    "max": 4994.0
+   }
+  }
+ },
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pass": true
+}

@@ -1,0 +1,63 @@
+{
+ "case": "hyrank_K1",
+ "experiment": "faults",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:00:22Z",
+ "tag": "r1_250MHz_s1",
+ "session_seconds": 8.57,
+ "rc": 0,
+ "checks": {
+  "high_word_without_low": true,
+  "low_word_twice": true,
+  "overflow_watchdog": {
+   "ok": true,
+   "err_ovf": 3,
+   "level": 8191,
+   "seconds": 0.853815,
+   "expected_drop_wait_s": 0.805306368
+  },
+  "unmapped_and_read_only": {
+   "ok": true,
+   "err_badaddr": 4
+  },
+  "busy_region_read_and_mode_write": {
+   "ok": true,
+   "err_busyread": 1,
+   "mode_after": 2
+  },
+  "replay_underrun_detected": {
+   "ok": true,
+   "err_underrun": 1
+  },
+  "gap_stall_injection": {
+   "ok": true,
+   "frames": 20,
+   "cyc_frame": {
+    "n": 20,
+    "min": 150534.0,
+    "median": 150575.0,
+    "mean": 150574.3,
+    "std": 21.69186119504878,
+    "p95": 150602.95,
+    "max": 150621.0
+   },
+   "starve": {
+    "n": 20,
+    "min": 1747.0,
+    "median": 1874.5,
+    "mean": 1869.8,
+    "std": 57.179863956687264,
+    "p95": 1933.65,
+    "max": 1965.0
+   }
+  }
+ },
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pass": true
+}

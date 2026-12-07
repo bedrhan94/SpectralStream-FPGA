@@ -1,0 +1,37 @@
+{
+ "case": "syn202",
+ "experiment": "faults",
+ "rev": "m4g_r1",
+ "utc": "2026-12-02T16:20:23Z",
+ "tag": "r1_225MHz_s1",
+ "session_seconds": 9.02,
+ "rc": 0,
+ "checks": {
+  "high_word_without_low": true,
+  "low_word_twice": true,
+  "overflow_watchdog": {
+   "ok": true,
+   "err_ovf": 3,
+   "level": 2047,
+   "seconds": 0.911576,
+   "expected_drop_wait_s": 0.805306368
+  },
+  "unmapped_and_read_only": {
+   "ok": true,
+   "err_badaddr": 4
+  },
+  "busy_region_read_and_mode_write": {
+   "ok": true,
+   "err_busyread": 1,
+   "mode_after": 2
+  }
+ },
+ "errors_end": [
+  2,
+  3,
+  4,
+  1,
+  0
+ ],
+ "pass": true
+}

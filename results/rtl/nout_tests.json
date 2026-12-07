@@ -1,0 +1,82 @@
+{
+ "T2_m4_descriptor_boundaries": {
+  "bits": 16,
+  "65535": true,
+  "65536": "rejected"
+ },
+ "T3_widened_base_field": {
+  "bits": 20,
+  "65536": true,
+  "1048575": true,
+  "1048576": "rejected"
+ },
+ "T1_field_widths": {
+  "cf1_n_out_bits": 16,
+  "base_packing_n_out_bits": 20,
+  "m4_descriptor_n_out_bits": 16,
+  "restored_after_call": true,
+  "netgen_tile_binds_cf1_function": true
+ },
+ "T4_real_overflow": {
+  "syn_202x128_fsvd32_b8": {
+   "plain": {
+    "ok": false,
+    "assertion": [
+     "conv0.0",
+     "n_out",
+     65536,
+     16
+    ]
+   },
+   "patched": {
+    "ok": true
+   },
+   "patched_base_n_out_bits": 20,
+   "stem_n_out": 65536
+  },
+  "syn_202x128_pw32_b8": {
+   "plain": {
+    "ok": false,
+    "assertion": [
+     "conv0.0",
+     "n_out",
+     65536,
+     16
+    ]
+   },
+   "patched": {
+    "ok": true
+   },
+   "patched_base_n_out_bits": 20,
+   "stem_n_out": 65536
+  }
+ },
+ "T5_m4_descriptors_all_packs": {
+  "packs": 76,
+  "n_out_bits": [
+   16
+  ],
+  "max_n_out": 16875,
+  "max_case": "m4g/syn_13x128_fsvd8_full_tf16",
+  "violations": []
+ },
+ "T6_wrapped_packs": {
+  "syn_202x128_fsvd32_b8_tile_tf8": {
+   "wrapper_exit": 0,
+   "nout_bits": 20,
+   "pass": true,
+   "images": 2,
+   "restart": true,
+   "n_tiles": 16
+  },
+  "syn_202x128_pw32_b8_tile_tf8": {
+   "wrapper_exit": 0,
+   "nout_bits": 20,
+   "pass": true,
+   "images": 2,
+   "restart": true,
+   "n_tiles": 16
+  }
+ },
+ "status": "PASS"
+}
