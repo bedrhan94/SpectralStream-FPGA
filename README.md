@@ -55,8 +55,8 @@ Stem variants: dense 3x3, filter-SVD (`fsvd<r>`: 3x3 to `r` channels, then 1x1) 
 | `hardware/board/` | DE23-Lite top level, board harness RTL, pin assignments, build / programming / System Console scripts |
 | `flow/` | Integer quantization flow: PTQ, QAT, HAWQ sensitivity, mixed precision, `int_forward`, export |
 | `software/` | Data loaders, `ResNet8Geo` model, training driver, pipeline driver, EuroSAT-MS preprocessing |
-| `spectral/` | So2Sat and HyRANK preparation and loaders, HyRANK design, budget training, tiled reference model, cost model |
-| `scripts/` | Synthetic network generator, dataset download, evaluation and statistics scripts, helpers |
+| `spectral/` | So2Sat and HyRANK preparation and loaders, HyRANK design, budget training, tiled reference model, block-memory and cycle models (`hw_memory_model.py`, `cycle_model.py`; `hw_cost_model.py` is the earlier cost model) |
+| `scripts/` | Synthetic network generator, dataset download, evaluation and statistics scripts, helpers; `scripts/analysis/`: checks of the memory and cycle models, reproduction of the test statistics |
 | `configs/` | Executed job definitions (`jobs_*.json`) and input-calibration parameters |
 | `models/exports/` | Integer exports (weights and layer metadata) of the six board-validated configurations |
 | `results/` | Result records (JSON) of accuracy, RTL, synthesis and board experiments |
@@ -77,7 +77,8 @@ verification/smoke_test.sh
 The smoke test needs no dataset and no training. It regenerates a synthetic 3-band network, checks it against a
 recorded digest, packs it and simulates the `m4g_r1` RTL against the integer reference in two configurations (full
 stem map, and tile-aware streaming with nine tiles), with random input gaps, backpressure and a mid-frame restart.
-It also compares the frame cycle counts with the recorded verification matrix. See
+It also compares the frame cycle counts with the recorded verification matrix, and it checks the tiled
+software reference for image sizes that are not multiples of 4. See
 [docs/VERIFICATION.md](docs/VERIFICATION.md).
 
 Simulating one of the shipped real-data models:
@@ -121,6 +122,8 @@ cat "$SATX_V3_ROOT/03_RTL/sim/m4/demo/hys_F_dense_f16_s10_e075_w4a6_full_tf4_ran
   core-only, but not built as board designs.
 - **Retraining.** GPU training is not expected to reproduce the weights bit for bit. The shipped exports let the
   hardware steps be repeated with the exact models used on the board.
+- **Corrections after the first release.** A size error of the tiled software reference was fixed, and a
+  complete block-memory model replaces the memory part of the earlier cost model ([docs/RELEASE_CHANGES.md](docs/RELEASE_CHANGES.md)).
 
 ## Development notes
 

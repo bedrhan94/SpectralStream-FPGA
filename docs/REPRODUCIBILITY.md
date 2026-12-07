@@ -93,7 +93,8 @@ those models.
 ## Differences from the code as it was run
 
 The code was copied from the research workspace. The only edits are path settings that point to the release layout
-instead of the workspace; they are listed line by line in [RELEASE_CHANGES.md](RELEASE_CHANGES.md). RTL files are
+instead of the workspace, and the corrections made after the first release; both are listed in
+[RELEASE_CHANGES.md](RELEASE_CHANGES.md). RTL files are
 byte-identical to the verified revision. Module docstrings still use the workspace names; the mapping is:
 
 | Workspace path | Release path |

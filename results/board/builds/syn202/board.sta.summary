@@ -1,0 +1,65 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Setup 'u_pll|core_pll_outclk0'
+Slack : 0.229
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Setup 'altera_reserved_tck'
+Slack : 12.042
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Hold 'u_pll|core_pll_outclk0'
+Slack : 0.013
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Hold 'altera_reserved_tck'
+Slack : 0.092
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Recovery 'u_pll|core_pll_outclk0'
+Slack : 2.479
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Recovery 'altera_reserved_tck'
+Slack : 38.220
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Removal 'altera_reserved_tck'
+Slack : 0.158
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Removal 'u_pll|core_pll_outclk0'
+Slack : 0.160
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Minimum Pulse Width 'u_pll|core_pll_outclk0'
+Slack : 1.186
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Minimum Pulse Width 'u_pll|core_pll|tennm_ph2_iopll|ref_clk0'
+Slack : 8.477
+TNS   : 0.000
+Corner: Slow fix6 100C Model
+
+Type  : Minimum Pulse Width 'u_pll|core_pll_refclk'
+Slack : 9.255
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Minimum Pulse Width 'altera_reserved_tck'
+Slack : 17.308
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+------------------------------------------------------------

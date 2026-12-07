@@ -13,6 +13,11 @@ Exact-integer software references for V3 (golden models for the M2 / M3 RTL):
                             executed (halo recomputation) and the per-tile peak region words.
 
 No approximation anywhere: independent tile classification is NOT used; group partial sums are never requantized.
+
+Corrected after the first release (docs/RELEASE_CHANGES.md): the size of the final feature map is computed through
+the layer chain (final_hw) instead of H // 4, W // 4, which dropped the last row / column of the final map when H
+or W is not a multiple of 4 (k = 3, s = 2, p = 1 layers give ceil(H / 2)). All recorded experiments use H and W in
+{16, 32, 64, 128}, where both agree.
 """
 import math
 
@@ -121,13 +126,31 @@ def _slot_fwd(q, name, t, treg, oregs, in_hw, G, stats, group_first_only=True):
     return t, treg, hw
 
 
+def final_hw(q, hw):
+    """size of the final feature map, propagated through conv0 and the conv1 / conv2 chain of every stack; the shortcut
+    chain must give the same size"""
+    hw = tuple(hw)
+    for ln in slot_layers(q, "conv0"):
+        hw = _out_hw(q["layers"][ln], hw)
+    for i in (1, 2, 3):
+        main = hw
+        for ln in slot_layers(q, f"stack{i}.conv1") + slot_layers(q, f"stack{i}.conv2"):
+            main = _out_hw(q["layers"][ln], main)
+        sc = hw
+        for ln in slot_layers(q, f"stack{i}.shortcut"):
+            sc = _out_hw(q["layers"][ln], sc)
+        assert main == sc, (i, main, sc)
+        hw = main
+    return hw
+
+
 def tiled_forward(q, x, T, G=None):
-    """x: int NCHW full image; T: input tile size (multiple of 4); G: conv0 spectral group size.
-    Returns logits, pooled sums, stats."""
+    """x: int NCHW full image (any H, W); T: input tile size, a multiple of 4 (the network stride); tiles are squares of
+    T // 4 final-map positions; G: conv0 spectral group size. Returns logits, pooled sums, stats."""
     N, C, H, W = x.shape
     x = x.long()
     stats = {"macs": 0, "acc_bits_max": 0, "peak_words": 0, "tiles": 0}
-    Hf, Wf = H // 4, W // 4
+    Hf, Wf = final_hw(q, (H, W))
     tf = max(T // 4, 1)
     pooled = None
     for fy0 in range(0, Hf, tf):

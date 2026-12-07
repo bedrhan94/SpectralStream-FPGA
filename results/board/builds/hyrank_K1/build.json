@@ -1,0 +1,686 @@
+{
+ "case": "hyrank_K1",
+ "tag": "r1_250MHz_s1",
+ "rev": "m4g_r1",
+ "harness": "v2",
+ "core_mhz_target": 250.0,
+ "seed": 1,
+ "device": "A3CZ135BB18AE7S",
+ "compile_ok": true,
+ "compile_sec": 301,
+ "sources_sha256": {
+  "src/bv_board_top.sv": "6ec961d96cb0eeca25c0f9d11a646b302c84327bec462a2cedc2a06c3e1ff7fb",
+  "src/bv_cfg.svh": "a532ba3749610b28a59e07fdc08c27e720c45f0b71aa57198ff57de94edeb556",
+  "src/bv_harness.sv": "5ab30e02c3f9765f294d08ea774a2b885f15616a2cd6181fae57f25ba0e40bb1",
+  "src/bv_wiring.svh": "bf623d7a9901ea6a56721c7fac4aaa9a0776539b7192a25a9dedbef5043728f1",
+  "src/de23_lite_pins.qsf": "413ee6628502f4677745455e757107c6d6e9df2d48a2cd10de5b8deb52dba684",
+  "src/m4_head.sv": "fd172aa180b87c235ddeb04ff58e9b026c8979a0bfdad24948657c89bf70349f",
+  "src/m4_pack.sv": "3994f2ef580d143092cb01729f5ff6b1e28df2f37583d3e395b9b024ef6a5681",
+  "src/m4_top.sv": "dfe91f2d476ddcc99ba7c1ccff1b75caa754506fb6195d8cf2a4c6e6bc07b033",
+  "src/net_core_m4.sv": "c8414e5f5af643889c26b37427100f569a0fee666e638775b442f2157b01035f",
+  "src/net_desc.svh": "56404c4a0f694b69d9c5bcc1a7efa69f6f2471c5dd69af929742f3cd1780ac54",
+  "src/pattern/crop.hex": "a2cd5fa8d085f066783ffabc1c30591ff97c67d4daca8fc44aea2c0aee509ea2",
+  "src/pattern/tb.hex": "551011330c7a0099804b1a63e5f0f624df6991537611404440a86621a99e0ad4",
+  "src/pattern/tx.hex": "7c4887d83bc864779e83b75200784d8401fe147503c56a4e8a5f63cc51a33c91",
+  "src/pattern/ty.hex": "8c59fec18c1e9273cca173eab5ca9ff6386c75d2385a9f21ff3bf5b9a270900b",
+  "src/rom/core_bias.hex": "e850f3672c0f2b3433445daf86b0ead7de3205364628e3c348ba9a7ce30859ed",
+  "src/rom/core_mult.hex": "5b2ffccd41477e3146bd4ccc975be07bf781ede8ec834f9f33118202dc1c5d47",
+  "src/rom/core_mult2.hex": "b290eb0154c8b5d1f8ea1935ecbfeaae486c69148cc44dec63ea72867e92b552",
+  "src/rom/core_shift.hex": "674009664b7c8c3d9a12f8678069b0ff50197709477875c32bf5316c091d2ee1",
+  "src/rom/core_shift2.hex": "93366b7a917da8be1212b872a91a471126dfb70cb20e7baaa9fd351f7fbcbb9f",
+  "src/rom/core_weights.hex": "f4a50f0191562694b65f27e6211b2cb0f3beeefc3caafc4c5c443364eefe97e9",
+  "src/rom/desc.hex": "bb52a983b1817ab8d8921f7cda1c5604e841c8260cf3c8649020e8e5fd8592fe",
+  "src/rom/fc_b.hex": "ca875cedf04eb024828ef2341a60bdd3251a42887f02500086e3bc997e35b78d",
+  "src/rom/fc_w.hex": "c00590dd1ace0ad90cfdb27287cb9cc653852b8a6b7cb2a060dd370e97045489",
+  "src/rom/pass.hex": "2c0f05d74396c53f6542dc23089ebe99dc30cf9af8bcb709138d835a2e5a0624",
+  "src/rom/stem_bias.hex": "ee404ba12159480af40f29aad5846048cb17d35e4ec10aff5ede325de39451d9",
+  "src/rom/stem_mult.hex": "aea8966e328e6e203b1e2dd56148a2e3a3776ef4052e16776003c82d1174595c",
+  "src/rom/stem_shift.hex": "8a1738a95f6e3d068c9a8ee096f493f66acda2ce593c1653ef68596cacd2370a",
+  "src/rom/stem_weights.hex": "fe684302ae57959897de053e4a38626391215d89af6e10ff14c7460063d470af",
+  "src/rom/tile.hex": "4f12fa9e685428bcf226169192fb132acdfe38da0785eda1a6bbb137c51d4976",
+  "src/stream_conv_v4.sv": "68aa70ab681bbf33b17e6d7094a623abe352cb81dc1ab74a1335a1935dfd97e7",
+  "board.qsf": "b8199a412ab7328fd4aa9571a71884f37460cac7dd337356bb23af500eb762b2",
+  "board.sdc": "bd9b2b2c6c1728088f69cde05be0c8f797d5eb8d1e49c3a541213c032e59f026"
+ },
+ "frozen_m4g_equal": false,
+ "rev_rtl_equal": true,
+ "pins_file": "ORIG/rtl/harness/de23_lite_pins.qsf",
+ "pins_sha256": "413ee6628502f4677745455e757107c6d6e9df2d48a2cd10de5b8deb52dba684",
+ "build_id": 3401553569,
+ "words_per_frame": 5632,
+ "ibuf_words": 8192,
+ "quartus_version": "26.3.0 Build 114 10/14/2026 SC Pro Edition",
+ "fit": {
+  "alms": 7542,
+  "registers": 18546,
+  "dsps": 86,
+  "m20ks": 123,
+  "block_mem_bits": 1663496,
+  "status": "Successful"
+ },
+ "entities": {
+  "|": {
+   "ALMs needed [=A-B+C]": "7541.3 (3.7)",
+   "[A] ALMs used in final placement": "8547.9 (4.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "1042.0 (0.3)",
+   "[C] Estimate of ALMs unavailable": "35.3 (0.0)",
+   "ALMs used for memory": "10.0 (0.0)",
+   "Combinational ALUTs": "12541 (5)",
+   "Dedicated Logic Registers": "18546 (12)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "1663496",
+   "M20Ks": "123.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "86",
+   "[A] DSP Blocks used in final placement": "147",
+   "[B] Estimate of DSPs recoverable by dense merging": "61",
+   "Pins": "10",
+   "IOPLLs": "1 (0)",
+   "Full Hierarchy Name": "|",
+   "Entity Name": "board_top",
+   "Library Name": "altera_work"
+  },
+  "|auto_fab_0|": {
+   "ALMs needed [=A-B+C]": "61.4 (0.0)",
+   "[A] ALMs used in final placement": "66.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "4.6 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "95 (0)",
+   "Dedicated Logic Registers": "83 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "0",
+   "M20Ks": "0.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "auto_fab_0",
+   "Entity Name": "alt_sld_fab_0",
+   "Library Name": "alt_sld_fab_0"
+  },
+  "|alt_sld_fab_0|": {
+   "ALMs needed [=A-B+C]": "61.4 (0.0)",
+   "[A] ALMs used in final placement": "66.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "4.6 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "95 (0)",
+   "Dedicated Logic Registers": "83 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "0",
+   "M20Ks": "0.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "auto_fab_0|alt_sld_fab_0",
+   "Entity Name": "alt_sld_fab_0_alt_sld_fab_0_10_fkimwiy",
+   "Library Name": "altera_jtag_dc_streaming_191"
+  },
+  "|u_harness|": {
+   "ALMs needed [=A-B+C]": "1853.7 (1788.4)",
+   "[A] ALMs used in final placement": "2123.5 (2057.5)",
+   "[B] Estimate of ALMs recoverable by dense packing": "275.7 (275.0)",
+   "[C] Estimate of ALMs unavailable": "5.9 (5.9)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "2694 (2626)",
+   "Dedicated Logic Registers": "4617 (4355)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "628096",
+   "M20Ks": "37.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_harness",
+   "Entity Name": "bv_harness",
+   "Library Name": "altera_work"
+  },
+  "|ibuf_rtl_0|": {
+   "ALMs needed [=A-B+C]": "65.3 (0.0)",
+   "[A] ALMs used in final placement": "66.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "0.7 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "68 (0)",
+   "Dedicated Logic Registers": "140 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "524288",
+   "M20Ks": "28.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_harness|ibuf_rtl_0",
+   "Entity Name": "altera_syncram",
+   "Library Name": "altera_work"
+  },
+  "|ring_rtl_0|": {
+   "ALMs needed [=A-B+C]": "0.0 (0.0)",
+   "[A] ALMs used in final placement": "0.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "0.0 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "0 (0)",
+   "Dedicated Logic Registers": "70 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "102400",
+   "M20Ks": "5.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_harness|ring_rtl_0",
+   "Entity Name": "altera_syncram",
+   "Library Name": "altera_work"
+  },
+  "|skid_rtl_0|": {
+   "ALMs needed [=A-B+C]": "0.0 (0.0)",
+   "[A] ALMs used in final placement": "0.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "0.0 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "0 (0)",
+   "Dedicated Logic Registers": "0 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "512",
+   "M20Ks": "2.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_harness|skid_rtl_0",
+   "Entity Name": "altera_syncram",
+   "Library Name": "altera_work"
+  },
+  "|snap_rtl_0|": {
+   "ALMs needed [=A-B+C]": "0.0 (0.0)",
+   "[A] ALMs used in final placement": "0.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "0.0 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "0 (0)",
+   "Dedicated Logic Registers": "52 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "896",
+   "M20Ks": "2.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_harness|snap_rtl_0",
+   "Entity Name": "altera_syncram",
+   "Library Name": "altera_work"
+  },
+  "|u_jtag|": {
+   "ALMs needed [=A-B+C]": "394.9 (0.0)",
+   "[A] ALMs used in final placement": "443.6 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "49.2 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.5 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "565 (0)",
+   "Dedicated Logic Registers": "792 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "512",
+   "M20Ks": "1.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_jtag",
+   "Entity Name": "jtag_master",
+   "Library Name": "jtag_master"
+  },
+  "|jtag_master|": {
+   "ALMs needed [=A-B+C]": "394.9 (0.0)",
+   "[A] ALMs used in final placement": "443.6 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "49.2 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.5 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "565 (0)",
+   "Dedicated Logic Registers": "792 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "512",
+   "M20Ks": "1.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_jtag|jtag_master",
+   "Entity Name": "jtag_master_altera_jtag_avalon_master_191_unfwqdy",
+   "Library Name": "altera_jtag_avalon_master_191"
+  },
+  "|u_m4|": {
+   "ALMs needed [=A-B+C]": "5227.6 (161.5)",
+   "[A] ALMs used in final placement": "5910.9 (166.4)",
+   "[B] Estimate of ALMs recoverable by dense packing": "712.1 (5.0)",
+   "[C] Estimate of ALMs unavailable": "28.9 (0.0)",
+   "ALMs used for memory": "10.0 (0.0)",
+   "Combinational ALUTs": "9182 (312)",
+   "Dedicated Logic Registers": "13042 (755)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "1034888",
+   "M20Ks": "85.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "86",
+   "[A] DSP Blocks used in final placement": "147",
+   "[B] Estimate of DSPs recoverable by dense merging": "61",
+   "Pins": "0",
+   "IOPLLs": "0 (0)",
+   "Full Hierarchy Name": "u_m4|u_m4",
+   "Entity Name": "m4_top",
+   "Library Name": "altera_work"
+  },
+  "|u_pll|": {
+   "ALMs needed [=A-B+C]": "0.0 (0.0)",
+   "[A] ALMs used in final placement": "0.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "0.0 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "0 (0)",
+   "Dedicated Logic Registers": "0 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "0",
+   "M20Ks": "0.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "1 (0)",
+   "Full Hierarchy Name": "u_pll",
+   "Entity Name": "core_pll",
+   "Library Name": "core_pll"
+  },
+  "|core_pll|": {
+   "ALMs needed [=A-B+C]": "0.0 (0.0)",
+   "[A] ALMs used in final placement": "0.0 (0.0)",
+   "[B] Estimate of ALMs recoverable by dense packing": "0.0 (0.0)",
+   "[C] Estimate of ALMs unavailable": "0.0 (0.0)",
+   "ALMs used for memory": "0.0 (0.0)",
+   "Combinational ALUTs": "0 (0)",
+   "Dedicated Logic Registers": "0 (0)",
+   "I/O Registers": "0 (0)",
+   "Block Memory Bits": "0",
+   "M20Ks": "0.0 (0.0)",
+   "DSP Blocks needed [=A-B]": "0",
+   "[A] DSP Blocks used in final placement": "0",
+   "[B] Estimate of DSPs recoverable by dense merging": "0",
+   "Pins": "0",
+   "IOPLLs": "1 (1)",
+   "Full Hierarchy Name": "u_pll|core_pll",
+   "Entity Name": "core_pll_altera_iopll_2110_zbjjery",
+   "Library Name": "altera_iopll_2110"
+  }
+ },
+ "timing_all_clocks": {
+  "setup": [
+   {
+    "clock": "u_pll|core_pll_outclk0",
+    "slack_ns": 0.105,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Slow fix6 0C Model"
+   },
+   {
+    "clock": "altera_reserved_tck",
+    "slack_ns": 12.394,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Slow fix6a 0C Model"
+   }
+  ],
+  "setup_models": [
+   "Slow fix6 100C Model",
+   "Slow fix6 0C Model",
+   "Slow fix6a 0C Model",
+   "Fast fix6 0C Model"
+  ],
+  "hold": [
+   {
+    "clock": "u_pll|core_pll_outclk0",
+    "slack_ns": 0.01,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Fast fix6 0C Model"
+   },
+   {
+    "clock": "altera_reserved_tck",
+    "slack_ns": 0.091,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Fast fix6 0C Model"
+   }
+  ],
+  "hold_models": [
+   "Slow fix6 100C Model",
+   "Slow fix6 0C Model",
+   "Slow fix6a 0C Model",
+   "Fast fix6 0C Model"
+  ],
+  "recovery": [
+   {
+    "clock": "u_pll|core_pll_outclk0",
+    "slack_ns": 2.096,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Slow fix6 0C Model"
+   },
+   {
+    "clock": "altera_reserved_tck",
+    "slack_ns": 38.391,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Slow fix6 0C Model"
+   }
+  ],
+  "recovery_models": [
+   "Slow fix6 100C Model",
+   "Slow fix6 0C Model",
+   "Slow fix6a 0C Model",
+   "Fast fix6 0C Model"
+  ],
+  "removal": [
+   {
+    "clock": "altera_reserved_tck",
+    "slack_ns": 0.153,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Fast fix6 0C Model"
+   },
+   {
+    "clock": "u_pll|core_pll_outclk0",
+    "slack_ns": 0.18,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Fast fix6 0C Model"
+   }
+  ],
+  "removal_models": [
+   "Slow fix6 100C Model",
+   "Slow fix6 0C Model",
+   "Slow fix6a 0C Model",
+   "Fast fix6 0C Model"
+  ],
+  "mpw": [
+   {
+    "clock": "u_pll|core_pll_outclk0",
+    "slack_ns": 0.249,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Slow fix6 0C Model"
+   },
+   {
+    "clock": "u_pll|core_pll|tennm_ph2_iopll|ref_clk0",
+    "slack_ns": 8.477,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Slow fix6 100C Model"
+   },
+   {
+    "clock": "u_pll|core_pll_refclk",
+    "slack_ns": 9.255,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Fast fix6 0C Model"
+   },
+   {
+    "clock": "altera_reserved_tck",
+    "slack_ns": 17.308,
+    "tns_ns": 0.0,
+    "failing": 0,
+    "corner": "Slow fix6a 0C Model"
+   }
+  ],
+  "mpw_models": [
+   "Slow fix6 100C Model",
+   "Slow fix6 0C Model",
+   "Slow fix6a 0C Model",
+   "Fast fix6 0C Model"
+  ],
+  "clocks": [
+   {
+    "name": "altera_reserved_tck",
+    "period_ns": 40.0,
+    "type": "Base",
+    "targets": "{ altera_reserved_tck }"
+   },
+   {
+    "name": "internal_clk",
+    "period_ns": 10.0,
+    "type": "Base",
+    "targets": "{ auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|configresetfabric|conf_reset_src|ag.sdm_gpo_out_user_reset~internal_ctrl_clock.reg }"
+   },
+   {
+    "name": "u_pll|core_pll_m_cnt_clk",
+    "period_ns": 20.0,
+    "type": "Generated",
+    "targets": "{ u_pll|core_pll|tennm_ph2_iopll~mcntr_reg }"
+   },
+   {
+    "name": "u_pll|core_pll_n_cnt_clk",
+    "period_ns": 20.0,
+    "type": "Generated",
+    "targets": "{ u_pll|core_pll|tennm_ph2_iopll~ncntr_reg }"
+   },
+   {
+    "name": "u_pll|core_pll_outclk0",
+    "period_ns": 4.0,
+    "type": "Generated",
+    "targets": "{ u_pll|core_pll|tennm_ph2_iopll|out_clk[0] }"
+   },
+   {
+    "name": "u_pll|core_pll_refclk",
+    "period_ns": 20.0,
+    "type": "Base",
+    "targets": "{ CLOCK_50 }"
+   },
+   {
+    "name": "u_pll|core_pll|tennm_ph2_iopll|ref_clk0",
+    "period_ns": 20.0,
+    "type": "Generated",
+    "targets": "{ u_pll|core_pll|tennm_ph2_iopll|ref_clk0 }"
+   }
+  ],
+  "fmax": [
+   {
+    "clock": "altera_reserved_tck",
+    "fmax": "65.74 MHz",
+    "restricted": "65.74 MHz",
+    "note": ""
+   },
+   {
+    "clock": "u_pll|core_pll_outclk0",
+    "fmax": "256.74 MHz",
+    "restricted": "256.74 MHz",
+    "note": ""
+   }
+  ],
+  "unconstrained": {
+   "Illegal Clocks": [
+    "0",
+    "0"
+   ],
+   "Unconstrained Clocks": [
+    "0",
+    "0"
+   ],
+   "Unconstrained Input Ports": [
+    "2",
+    "2"
+   ],
+   "Paths from Unconstrained Input Ports (Pairs-Only)": [
+    "45",
+    "45"
+   ],
+   "Unconstrained Output Ports": [
+    "1",
+    "1"
+   ],
+   "Paths to Unconstrained Output Ports (Pairs-Only)": [
+    "2",
+    "2"
+   ]
+  },
+  "all_slacks_nonnegative": true,
+  "worst_slack_ns": 0.01,
+  "clocks_constrained": true
+ },
+ "core_clock": "u_pll|core_pll_outclk0",
+ "core_timing": {
+  "clock": "u_pll|core_pll_outclk0",
+  "period_ns": 4.0,
+  "fmax_mhz": 256.74,
+  "restricted_fmax_mhz": 256.74,
+  "fmax_note": "",
+  "fmax_corner": "Slow fix6 0C Model",
+  "delay_models": {
+   "setup": [
+    "Slow fix6 100C Model",
+    "Slow fix6 0C Model",
+    "Slow fix6a 0C Model",
+    "Fast fix6 0C Model"
+   ],
+   "hold": [
+    "Slow fix6 100C Model",
+    "Slow fix6 0C Model",
+    "Slow fix6a 0C Model",
+    "Fast fix6 0C Model"
+   ],
+   "recovery": [
+    "Slow fix6 100C Model",
+    "Slow fix6 0C Model",
+    "Slow fix6a 0C Model",
+    "Fast fix6 0C Model"
+   ],
+   "removal": [
+    "Slow fix6 100C Model",
+    "Slow fix6 0C Model",
+    "Slow fix6a 0C Model",
+    "Fast fix6 0C Model"
+   ],
+   "mpw": [
+    "Slow fix6 100C Model",
+    "Slow fix6 0C Model",
+    "Slow fix6a 0C Model",
+    "Fast fix6 0C Model"
+   ]
+  },
+  "setup": {
+   "slack_ns": 0.105,
+   "tns_ns": 0.0,
+   "failing_endpoints": 0,
+   "corner": "Slow fix6 0C Model"
+  },
+  "hold": {
+   "slack_ns": 0.01,
+   "tns_ns": 0.0,
+   "failing_endpoints": 0,
+   "corner": "Fast fix6 0C Model"
+  },
+  "recovery": {
+   "slack_ns": 2.096,
+   "tns_ns": 0.0,
+   "failing_endpoints": 0,
+   "corner": "Slow fix6 0C Model"
+  },
+  "removal": {
+   "slack_ns": 0.18,
+   "tns_ns": 0.0,
+   "failing_endpoints": 0,
+   "corner": "Fast fix6 0C Model"
+  },
+  "mpw": {
+   "slack_ns": 0.249,
+   "tns_ns": 0.0,
+   "failing_endpoints": 0,
+   "corner": "Slow fix6 0C Model",
+   "type": "Min Period"
+  },
+  "unconstrained": {
+   "Illegal Clocks": [
+    0,
+    0
+   ],
+   "Unconstrained Clocks": [
+    0,
+    0
+   ],
+   "Unconstrained Input Ports": [
+    2,
+    2
+   ],
+   "Paths from Unconstrained Input Ports (Pairs-Only)": [
+    45,
+    45
+   ],
+   "Unconstrained Output Ports": [
+    1,
+    1
+   ],
+   "Paths to Unconstrained Output Ports (Pairs-Only)": [
+    2,
+    2
+   ]
+  },
+  "setup_only_fmax_mhz": 256.73940949935815,
+  "fmax_column_minus_slack_mhz": 0.0005905006418629455,
+  "limit": "setup",
+  "recovery_only_fmax_mhz": 525.2100840336135,
+  "reportable_fmax_mhz": 256.73940949935815,
+  "signoff_at_constraint": {
+   "f_mhz": 250.0,
+   "setup_ns": 0.105,
+   "hold_ns": 0.01,
+   "mpw_ns": 0.249,
+   "recovery_ns": 2.096,
+   "removal_ns": 0.18,
+   "clocks_ok": true,
+   "ok": true
+  },
+  "signoff_at_restricted": {
+   "f_mhz": 256.74,
+   "setup_ns": -8.958479395623775e-06,
+   "hold_ns": 0.01,
+   "mpw_ns": 0.14399104152060438,
+   "recovery_ns": 1.9909910415206045,
+   "removal_ns": 0.18,
+   "clocks_ok": true,
+   "ok": true
+  },
+  "signoff_at_reportable": {
+   "f_mhz": 256.73940949935815,
+   "setup_ns": 1.3877787807814457e-17,
+   "hold_ns": 0.01,
+   "mpw_ns": 0.14400000000000002,
+   "recovery_ns": 1.991,
+   "removal_ns": 0.18,
+   "clocks_ok": true,
+   "ok": true
+  }
+ },
+ "restricted_fmax_mhz": 256.74,
+ "reportable_fmax_mhz": 256.73940949935815,
+ "timing_limit": "setup",
+ "core_signoff_at_target": {
+  "f_mhz": 250.0,
+  "setup_ns": 0.105,
+  "hold_ns": 0.01,
+  "mpw_ns": 0.249,
+  "recovery_ns": 2.096,
+  "removal_ns": 0.18,
+  "clocks_ok": true,
+  "ok": true
+ },
+ "signoff_ok": true,
+ "sof": "V3/11_Board_Validation/quartus/hyrank_K1/r1_250MHz_s1/board.sof",
+ "sof_sha256": "086762086edb8c1c74619a87c928220068db13588224ee81e72647d529e85801",
+ "sof_bytes": 1290753
+}

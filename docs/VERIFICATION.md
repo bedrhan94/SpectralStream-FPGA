@@ -7,7 +7,9 @@ Each verification mode checks something different. This page says exactly what.
 `verification/smoke_test.sh`. See the header of the script. It byte-compiles the Python code, rebuilds the `m4g`
 reference RTL, regenerates a synthetic 3-band 32 x 32 network and compares it with the recorded digest, then simulates
 `m4g_r1` in two configurations (and `m4g` in one) against the integer reference, including a restart. Frame cycle
-counts are compared with `results/rtl/m4_matrix_m4g_r1.json`. Runtime is under a minute on a desktop CPU.
+counts are compared with `results/rtl/m4_matrix_m4g_r1.json`. A last step checks the tiled software reference for
+image sizes that are not multiples of 4 (`verification/check_tiled_ref_sizes.py`). Runtime is under a minute on a
+desktop CPU.
 
 ## RTL against the integer reference
 
@@ -54,6 +56,9 @@ which do not need the widening are byte-identical with and without it. Records: 
 
 `spectral/tiled_ref.py` computes a network tile by tile with halos in software; `spectral/test_tiled_ref.py` checks
 that it equals the untiled `int_forward` for many networks and tile sizes. Record: `results/rtl/tiled_ref_tests.json`.
+All those networks have image sizes that are multiples of 4. The first release computed the final map as
+`H // 4, W // 4` and was wrong for other sizes; the corrected version is checked for such sizes by
+`verification/check_tiled_ref_sizes.py` (record on two real exports: `results/rtl/tiled_ref_sizes.json`).
 
 ## Board harness simulation
 
@@ -93,3 +98,6 @@ input.
 `rtl/quartus_timing.py` reads the Quartus timing report strictly. The reportable clock is the minimum of the
 restricted Fmax, the setup-slack Fmax and the recovery-slack Fmax. Hold, removal and clock checks must also pass.
 `hardware/board/scripts/bv_build.py` applies the same parser to every clock of a board build.
+A slack of at least -0.002 ns counts as zero (`SLACK_TOL_NS`): at the reportable clock the binding slack is zero by
+construction and is recomputed from rounded report values. The docstring of `signoff` says `ok = all >= 0`; the
+tolerance applies there too. The most negative slack accepted in the recorded core-only compiles is -0.00012 ns.

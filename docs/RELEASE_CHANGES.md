@@ -3,7 +3,8 @@
 The code in this repository was copied from the research workspace. The only edits are the path settings
 below, which point code locations to the release layout (output locations stay in the work tree, see
 [INSTALLATION.md](INSTALLATION.md)). Every other code file and every RTL file is byte-identical to the copy
-that was run. The scripts added for the release (`env.sh`, `ss`, `scripts/job_command.py`,
+that was run, except `spectral/tiled_ref.py`, which was corrected after the first release (last section).
+The scripts added for the release (`env.sh`, `ss`, `scripts/job_command.py`,
 `scripts/make_m4g_reference.py`, `scripts/make_export_vectors.py`, `hardware/make_qbin.sh`, `verification/`)
 are new files.
 
@@ -303,3 +304,67 @@ are new files.
 
 Paths of the original workspace are shown with the tokens `V3/`, `CD/`, `SATX/` and `ORIG/`
 ([configs/README.md](../configs/README.md)).
+
+## Corrections and additions after the first release
+
+### `spectral/tiled_ref.py` (correction)
+
+The tiled software reference set the size of the final feature map to `H // 4, W // 4`. The network has two stride-2
+layers (k = 3, s = 2, p = 1), which give `ceil(ceil(H / 2) / 2)`. For an image whose height or width is not a multiple
+of 4, the last row or column of the final map was therefore not computed, and the pooled sums and logits were wrong.
+Every recorded experiment uses sizes in {16, 32, 64, 128}, where both values agree, so no recorded result is affected.
+The packer (`rtl/m4g_r1/netgen_m4.py`) takes the size from the exported layer chain and was not affected. The size is
+now propagated through the layer chain by the new function `final_hw`:
+
+```diff
+-    Hf, Wf = H // 4, W // 4
++    Hf, Wf = final_hw(q, (H, W))
+```
+
+The docstrings of the module and of `tiled_forward` were updated accordingly. On two real exports (So2Sat 10 x 32 x 32
+and EuroSAT-MS 13 x 64 x 64), cropped to six sizes and run with three tilings, the earlier version was wrong in all 30
+cases with a size not divisible by 4, and the corrected one was exact in all 36 cases
+(`results/rtl/tiled_ref_sizes.json`). Step 5 of the smoke test runs the same check
+(`verification/check_tiled_ref_sizes.py`).
+
+### Earlier cost model and the new models
+
+`spectral/hw_cost_model.py` is kept as it was run. Its block-memory estimate omits several small tables of the RTL and
+places every memory below `MLAB_BITS` bits in logic. The default in the code is 1,280 bits; the value fitted by
+`scripts/hw_model_validate.py` is 20,480 bits (`results/hardware/hw_model_validation.json`). On the 363 successful
+core-only compiles of the m4g grid and the HyRANK candidates, the default over-predicted every compile, by up to 27
+blocks, and the fitted value under-predicted 237 of them, by up to 20 blocks (`results/analysis/memory_model.json`,
+`r1_1280` and `r1_fit`).
+
+`spectral/hw_memory_model.py` replaces the memory part. It lists every array of the core and has one fitted parameter,
+the depth from which a read-only table is placed in block memory. On the same compiles and on the seven board designs
+it never predicted fewer M20K blocks than the fitter used. `spectral/cycle_model.py` is the analytical cycle model; its
+constants are read off the RTL and none is fitted. It reproduced every recorded cycle count of runs without input gaps
+or output stalls, and the board cycle counter (`results/analysis/cycle_model.json`).
+
+### Added files
+
+| Path | Content |
+|---|---|
+| `spectral/hw_memory_model.py`, `spectral/cycle_model.py` | The two models above |
+| `scripts/hw_model_validate.py` | Calibration of the earlier cost model, as run (path setting below) |
+| `scripts/analysis/memory_model_check.py`, `fitrpt.py`, `cycle_model_check.py` | Checks of the two models against the recorded compiles, simulations and board runs. They read records of the work tree (fitter reports, simulation summaries) that are not in this repository |
+| `scripts/analysis/stats_reproduce.py` | Recomputes the HyRANK test statistics from the stored predictions, then runs post-hoc sensitivity analyses. Needs only this repository and numpy |
+| `results/analysis/` | Outputs of the three analysis scripts |
+| `results/accuracy/hyrank_test_preds/`, `results/accuracy/so2sat_test_preds/` | Stored test predictions |
+| `results/board/builds/<case>/` | Build records of the seven board designs |
+| `results/rtl/tiled_ref_sizes.json` | Check of the tiled reference for sizes not divisible by 4 |
+| `results/freeze/V3_FREEZE_redacted.json` | Record written before the test splits were opened, with one free-text field withheld |
+| `verification/check_tiled_ref_sizes.py` | Step 5 of the smoke test |
+
+Path setting of `scripts/hw_model_validate.py`:
+
+```diff
+- sys.path.insert(0, str(V3 / "02_Software"))
++ sys.path.insert(0, str(Path(os.environ["SS_ROOT"]) / "spectral"))  # release layout
+```
+
+The two models and the analysis scripts were adapted to the release layout: module docstrings, import paths, the
+output location (`$SS_ANALYSIS_OUT`), and, in `cycle_model_check.py`, the source of the board resource split, which is
+now read from `results/board/builds/<case>/build.json`. Their outputs equal those of the scripts as they were run,
+apart from file names, the key `cycles_by_input` and tokenized paths.

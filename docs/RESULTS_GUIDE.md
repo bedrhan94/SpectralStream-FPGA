@@ -41,12 +41,23 @@ Common fields:
 - `within`, `across`, `within_variant`, `across_variants` (So2Sat): comparisons of arms within an input variant and of
   input variants within an arm, with intervals.
 
+Stored test predictions, written by `scripts/hyrank_test_eval.py` and `scripts/so2sat_test_eval.py`:
+
+- `hyrank_test_preds/K<i>_s<k>.npz`: for every eligible Loukia anchor, `pred` (argmax over the 14 HyRANK labels),
+  `correct`, and `seen` (the anchor belongs to one of the 12 classes present in the training scene; OA12 uses
+  these anchors). `anchors_polygon.npy` gives the reference polygon of every anchor, the cluster of the bootstrap.
+- `so2sat_test_preds/<experiment>/<variant>_<arm>_s<seed>.npz`: `pred` for every test patch and `correct_by_city`.
+
+`scripts/analysis/stats_reproduce.py` recomputes the HyRANK statistics from them. The label files are not included,
+but the label of every correctly classified anchor follows from `pred` and `correct`.
+
 ## RTL (`results/rtl/`)
 
 | File | Content |
 |---|---|
 | `m4_matrix_m4g_r1.json` | The 45-case verification matrix on `m4g_r1`: pass flag, cycles per image, words checked, restart, tiles, passes, memory words per case; `rtl_sha256` of the simulated RTL |
 | `tiled_ref_tests.json` | Tiled software reference against untiled `int_forward` |
+| `tiled_ref_sizes.json` | Tiled software reference for image sizes that are not multiples of 4, on two real exports: the version of the first release (`original_*`) and the corrected one (`r2_*`) against `int_forward` |
 | `nout_tests.json`, `nout_equiv_check.json` | Descriptor field widening: field tests and byte-equivalence of unaffected packs |
 | `pack_hashes_m4g.json` | sha256 of every file of the packs used for the hardware grid and the board (read by `bv_pack.py`) |
 
@@ -57,7 +68,7 @@ Common fields:
 | `quartus_m4_compiles.json` | One row per core-only compile (configuration x fitter seed), all RTL revisions: resources (ALMs, registers, DSPs, M20K, block-memory bits), restricted, setup-slack and reportable clock, limiting check, sign-off flag, full timing record, cycles, latency, power-analyzer estimate; failed fits are rows with an `error` field |
 | `m4_feasibility.json` | Per configuration: fit within the device's 353 M20K blocks and a reportable clock of at least 250 MHz on every seed, by RTL revision |
 | `hyrank_hw.json` | The 18 HyRANK hardware candidates (seed-10 models): RTL exactness (gapped, clean, restart), three fitter seeds, cycles, latency, input traffic, estimated energy; execution boundary stated in `boundary` |
-| `hw_model_validation.json` | Calibration and held-out check of the analytical cost model (`spectral/hw_cost_model.py`) against packed and compiled designs |
+| `hw_model_validation.json` | Calibration and held-out check of the earlier cost model (`spectral/hw_cost_model.py`) against packed and compiled designs, written by `scripts/hw_model_validate.py`. The fitted MLAB threshold (`mlab_bits_fitted`, 20,480 bits) differs from the default in the code (1,280 bits). The memory part is superseded by `spectral/hw_memory_model.py` (`results/analysis/memory_model.json`) |
 | `tiling_strategies.json` | Memory, recomputation and input re-reads for tile sizes and stem modes of four networks |
 
 The `qtag` field of a compile row names the RTL revision and campaign (for example `m4g` for the final grid,
@@ -83,6 +94,7 @@ revisions that are not released; the records are kept as negative results.
 | `m4g_harness_v1/BOARD_SUMMARY.json` | First board campaign with revision `m4g` and harness v1: per case pack, simulation, build and every board experiment, including the restart experiments in which the restart defect appeared |
 | `m4g_r1/<case>/` | Revalidation with `m4g_r1` and harness v2 |
 | `m4g_harness_v2/hyrank_K2/` | Revision `m4g` with harness v2 (hardware-timed restarts) for comparison |
+| `builds/<case>/` | The seven `m4g_r1` board designs: `build.json` (source hashes, resources per entity, timing sign-off), the Quartus fitter and timing summaries, and four sections of the fitter report (summary, resource usage, utilization by entity, RAM summary) with the sha256 of the full report |
 
 Board experiment records (`<experiment>.json`) share `case`, `experiment`, `rev`, `utc`, `tag` (build), `rc` and
 `session_seconds`. Main fields per experiment:
@@ -99,6 +111,25 @@ Board experiment records (`<experiment>.json`) share `case`, `experiment`, `rev`
 - `pattern`: PATTERN frames and the stem region compared with the integer reference.
 
 Which comparisons are value-by-value and which use the CRC is described in [VERIFICATION.md](VERIFICATION.md).
+
+## Analyses (`results/analysis/`)
+
+| File | Content | Written by |
+|---|---|---|
+| `memory_model.json`, `.md` | Block-memory model against the 363 successful core-only compiles of the m4g grid and the HyRANK candidates (309 to choose its one parameter, the 54 HyRANK compiles held out) and the seven board designs: where the fitter placed each array, blocks per array, errors of the earlier model (`r1_1280` with its default threshold, `r1_fit` with the fitted one) and of `spectral/hw_memory_model.py` (`r2_point`, and `r2_upper`, a packing-independent upper estimate) | `scripts/analysis/memory_model_check.py` |
+| `cycle_model.json`, `.md` | `spectral/cycle_model.py` against RTL runs with and without input gaps and output stalls and against the board cycle counter; critical path, cycles without double buffering (model only), throughput, multiply-array utilization, source-side storage of tiled schedules, board resource split | `scripts/analysis/cycle_model_check.py` |
+| `stats_sensitivity.json`, `.md` | Reproduction of the HyRANK test statistics from the stored predictions, then post-hoc analyses: coarser spatial clusters, other margins, Holm and Benjamini-Hochberg adjustment of the So2Sat comparisons. The post-hoc results do not replace the pre-specified ones | `scripts/analysis/stats_reproduce.py` |
+
+The first two scripts read records of the work tree that are not in this repository (the fitter report and the
+simulation summary of every compile and run); the third needs only this repository.
+
+## Pre-test record (`results/freeze/`)
+
+`V3_FREEZE_redacted.json` is the record written before the So2Sat and HyRANK test splits were opened
+(`$SATX_V3_ROOT/06_Results/V3_FREEZE.json`, sha256 `1ae390177389810da1bc851fb79bc7fd8cee0ee9dff9344179349c17ac1297a0`): hashes of the
+protocols, the models, the code dependencies and the preflight check. The loaders open the test splits only against
+such a record ([DATASETS.md](DATASETS.md)). One free-text field, an internal approval note, is withheld and replaced by
+its sha256 and length, and workspace paths are tokenized, so the file's own hash differs from the original.
 
 ## Datasets (`results/datasets/`)
 

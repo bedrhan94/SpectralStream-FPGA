@@ -1,0 +1,551 @@
+{
+ "summary": {
+  "cases": 36,
+  "r2_all_exact": true,
+  "original_exact_when_multiple_of_4": true,
+  "original_pooled_wrong_otherwise": 30,
+  "n_other": 30
+ },
+ "rows": [
+  {
+   "case": "so2sat_F_10x32",
+   "H": 32,
+   "W": 32,
+   "T": 8,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": true,
+   "original_pooled_equal": true,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 16
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 32,
+   "W": 32,
+   "T": 16,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": true,
+   "original_pooled_equal": true,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 32,
+   "W": 32,
+   "T": 36,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": true,
+   "original_pooled_equal": true,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 18,
+   "W": 18,
+   "T": 8,
+   "final_hw": [
+    5,
+    5
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 9
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 18,
+   "W": 18,
+   "T": 16,
+   "final_hw": [
+    5,
+    5
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 18,
+   "W": 18,
+   "T": 20,
+   "final_hw": [
+    5,
+    5
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 17,
+   "W": 23,
+   "T": 8,
+   "final_hw": [
+    5,
+    6
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 9
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 17,
+   "W": 23,
+   "T": 16,
+   "final_hw": [
+    5,
+    6
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 17,
+   "W": 23,
+   "T": 24,
+   "final_hw": [
+    5,
+    6
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 30,
+   "W": 30,
+   "T": 8,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 16
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 30,
+   "W": 30,
+   "T": 16,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 30,
+   "W": 30,
+   "T": 32,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 13,
+   "W": 13,
+   "T": 8,
+   "final_hw": [
+    4,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 13,
+   "W": 13,
+   "T": 16,
+   "final_hw": [
+    4,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 13,
+   "W": 13,
+   "T": 16,
+   "final_hw": [
+    4,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 21,
+   "W": 16,
+   "T": 8,
+   "final_hw": [
+    6,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 6
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 21,
+   "W": 16,
+   "T": 16,
+   "final_hw": [
+    6,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 2
+  },
+  {
+   "case": "so2sat_F_10x32",
+   "H": 21,
+   "W": 16,
+   "T": 24,
+   "final_hw": [
+    6,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 32,
+   "W": 32,
+   "T": 8,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": true,
+   "original_pooled_equal": true,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 16
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 32,
+   "W": 32,
+   "T": 16,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": true,
+   "original_pooled_equal": true,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 32,
+   "W": 32,
+   "T": 36,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": true,
+   "original_pooled_equal": true,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 18,
+   "W": 18,
+   "T": 8,
+   "final_hw": [
+    5,
+    5
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 9
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 18,
+   "W": 18,
+   "T": 16,
+   "final_hw": [
+    5,
+    5
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 18,
+   "W": 18,
+   "T": 20,
+   "final_hw": [
+    5,
+    5
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 17,
+   "W": 23,
+   "T": 8,
+   "final_hw": [
+    5,
+    6
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 9
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 17,
+   "W": 23,
+   "T": 16,
+   "final_hw": [
+    5,
+    6
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 17,
+   "W": 23,
+   "T": 24,
+   "final_hw": [
+    5,
+    6
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 30,
+   "W": 30,
+   "T": 8,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 16
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 30,
+   "W": 30,
+   "T": 16,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 30,
+   "W": 30,
+   "T": 32,
+   "final_hw": [
+    8,
+    8
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 13,
+   "W": 13,
+   "T": 8,
+   "final_hw": [
+    4,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 4
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 13,
+   "W": 13,
+   "T": 16,
+   "final_hw": [
+    4,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 13,
+   "W": 13,
+   "T": 16,
+   "final_hw": [
+    4,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 21,
+   "W": 16,
+   "T": 8,
+   "final_hw": [
+    6,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 6
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 21,
+   "W": 16,
+   "T": 16,
+   "final_hw": [
+    6,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 2
+  },
+  {
+   "case": "eurosat_cf1_13x64",
+   "H": 21,
+   "W": 16,
+   "T": 24,
+   "final_hw": [
+    6,
+    4
+   ],
+   "original_logits_equal": false,
+   "original_pooled_equal": false,
+   "r2_logits_equal": true,
+   "r2_pooled_equal": true,
+   "r2_tiles": 1
+  }
+ ]
+}
