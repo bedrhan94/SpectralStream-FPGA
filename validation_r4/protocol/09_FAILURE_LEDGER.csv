@@ -1,0 +1,12 @@
+id,queue,group,state,rc,time_utc,reason,log
+bset-e1,manual,E1,failed,OOM,2026-12-08T18:18:34Z,"E1 export generation: 3 parallel 128^2 synthetic generations; one process (270 bands) reached 62 GB RSS and was OOM-killed inside WSL (Windows unaffected). No result had been produced or observed. Re-run with generation concurrency 1 (deterministic, seed 0).",logs/bset_e1.err
+q.e3_hyK2_C.s1,,,reset from done,,2026-12-08T18:34:28Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e3_hyK2_E.s1,,,reset from done,,2026-12-08T18:34:28Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e3_hyK2_D.s1,,,reset from done,,2026-12-08T18:34:28Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e1_01.s1,,,reset from done,,2026-12-08T18:34:28Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e1_02.s1,,,reset from done,,2026-12-08T18:34:28Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e1_03.s1,,,reset from done,,2026-12-08T18:34:28Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e1_04.s1,,,reset from done,,2026-12-08T18:34:28Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e1_03.s2,,,reset from done,,2026-12-08T18:34:39Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e1_03.s3,,,reset from done,,2026-12-08T18:34:39Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,
+q.e1_04.s2,,,reset from done,,2026-12-08T18:34:40Z,tool failure: V3 Quartus wrapper refused the R4 project directory (quartus_syn not started); fixed by Amendment 1,

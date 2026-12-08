@@ -1,0 +1,65 @@
+[
+ {
+  "id": "e4_r128K2_memmin",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K2",
+  "mode": "tile",
+  "tf": 3,
+  "buffers": 1,
+  "group": "E4",
+  "why": "memory-minimising feasible point"
+ },
+ {
+  "id": "e4_r128K2_latband",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K2",
+  "mode": "tile",
+  "tf": 23,
+  "buffers": 2,
+  "group": "E4",
+  "why": "latency-minimising point, row band allowed"
+ },
+ {
+  "id": "e4_r128K2_latraster",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K2",
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E4",
+  "why": "latency-minimising point, raster source (no re-read)"
+ },
+ {
+  "id": "e4_r128K6_memmin",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K6",
+  "mode": "tile",
+  "tf": 5,
+  "buffers": 1,
+  "group": "E4",
+  "why": "memory-minimising feasible point"
+ },
+ {
+  "id": "e4_r128K6_latband",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K6",
+  "mode": "tile",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E4",
+  "why": "latency-minimising point, row band allowed"
+ },
+ {
+  "id": "e4_syn202d_memmin",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_dense_b8",
+  "mode": "tile",
+  "tf": 4,
+  "buffers": 1,
+  "group": "E4",
+  "why": "memory-minimising feasible point"
+ },
+ {
+  "id": "e4_syn202pw_memmin",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_pw16",
+  "mode": "tile",
+  "tf": 4,
+  "buffers": 1,
+  "group": "E4",
+  "why": "memory-minimising feasible point"
+ }
+]

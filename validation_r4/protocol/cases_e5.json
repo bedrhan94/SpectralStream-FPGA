@@ -1,0 +1,20 @@
+[
+ {
+  "id": "e5_r64K2_E",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x64_K2",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E5",
+  "why": "real 176-band 64x64 windows, trained dense K2"
+ },
+ {
+  "id": "e5_r128K6_E",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K6",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E5",
+  "why": "real 176-band 128x128 windows, trained PW16 K6"
+ }
+]

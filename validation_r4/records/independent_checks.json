@@ -1,0 +1,29 @@
+{
+ "memory_arithmetic": {
+  "cases": 52,
+  "mismatches": []
+ },
+ "fitter_totals": {
+  "compiles": 64,
+  "mismatches": []
+ },
+ "cycles_evlog_vs_counter": {
+  "frames": 428,
+  "inconsistent": [],
+  "n_inconsistent": 0
+ },
+ "ml_accuracy": {
+  "values": 40,
+  "mismatches": [],
+  "selector_confirm_keys": [
+   "protocol",
+   "candidates",
+   "clock_rule",
+   "L_ref_us",
+   "estimators",
+   "truth",
+   "truth_seeds",
+   "predicted"
+  ]
+ }
+}

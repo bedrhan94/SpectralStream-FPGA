@@ -1,0 +1,514 @@
+[
+ {
+  "id": "e1_01",
+  "syn": {
+   "c": 24,
+   "h": 48,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 4,
+  "buffers": 2,
+  "group": "E1",
+  "why": "small band count, new size 48, 9 tiles"
+ },
+ {
+  "id": "e1_02",
+  "syn": {
+   "c": 56,
+   "h": 64,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "stream weight ROM depth 126 (2 below the ROM threshold)"
+ },
+ {
+  "id": "e1_03",
+  "syn": {
+   "c": 64,
+   "h": 64,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "stream weight ROM depth 144 (above the threshold); pair of e1_02"
+ },
+ {
+  "id": "e1_04",
+  "syn": {
+   "c": 112,
+   "h": 64,
+   "body": "f16",
+   "stem": "fsvd8",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "fsvd8 stream ROM depth 126 (below threshold)"
+ },
+ {
+  "id": "e1_05",
+  "syn": {
+   "c": 120,
+   "h": 64,
+   "body": "f16",
+   "stem": "fsvd8",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "fsvd8 stream ROM depth 135 (above threshold); pair of e1_04"
+ },
+ {
+  "id": "e1_06",
+  "syn": {
+   "c": 96,
+   "h": 96,
+   "body": "f24e",
+   "stem": "pw16",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "new size 96, low-rank body, 9 tiles"
+ },
+ {
+  "id": "e1_07",
+  "syn": {
+   "c": 128,
+   "h": 128,
+   "body": "f16",
+   "stem": "pw8",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "new band count 128 at 128x128, 16 tiles"
+ },
+ {
+  "id": "e1_08",
+  "syn": {
+   "c": 144,
+   "h": 96,
+   "body": "f16",
+   "stem": "fsvd8",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "full",
+  "tf": 12,
+  "buffers": 2,
+  "group": "E1",
+  "why": "full stem mode at 96x96 (whole stem map in S), 4 tiles"
+ },
+ {
+  "id": "e1_09",
+  "syn": {
+   "c": 176,
+   "h": 64,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w8a8",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 4,
+  "buffers": 2,
+  "group": "E1",
+  "why": "8-bit weights and activations, 16 tiles"
+ },
+ {
+  "id": "e1_10",
+  "syn": {
+   "c": 176,
+   "h": 128,
+   "body": "f16",
+   "stem": "pw16",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "HyRANK band count at 128x128 with 6-bit input"
+ },
+ {
+  "id": "e1_11",
+  "syn": {
+   "c": 224,
+   "h": 64,
+   "body": "f24e",
+   "stem": "fsvd16",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "new band count 224, rank-16 factorized stem"
+ },
+ {
+  "id": "e1_12",
+  "syn": {
+   "c": 224,
+   "h": 128,
+   "body": "f24e",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E1",
+  "why": "large dense stem, 4 large tiles (near capacity)"
+ },
+ {
+  "id": "e1_13",
+  "syn": {
+   "c": 270,
+   "h": 64,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "WHU-Hi band count 270, dense"
+ },
+ {
+  "id": "e1_14",
+  "syn": {
+   "c": 270,
+   "h": 128,
+   "body": "f24e",
+   "stem": "pw16",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 6,
+  "buffers": 2,
+  "group": "E1",
+  "why": "36 tiles (deep pass / tile / descriptor tables)"
+ },
+ {
+  "id": "e1_15",
+  "syn": {
+   "c": 270,
+   "h": 128,
+   "body": "f24e",
+   "stem": "fsvd8",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E1",
+  "why": "full stem mode at 128x128 (S holds the whole stem map): capacity boundary"
+ },
+ {
+  "id": "e1_16",
+  "syn": {
+   "c": 32,
+   "h": 128,
+   "body": "f32",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "wide body (32 filters, 128 channels in stage 3)"
+ },
+ {
+  "id": "e1_17",
+  "syn": {
+   "c": 48,
+   "h": 96,
+   "body": "f32",
+   "stem": "fsvd4",
+   "config": "w8a8",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 12,
+  "buffers": 2,
+  "group": "E1",
+  "why": "wide body with 8-bit weights, rank-4 stem, 4 tiles"
+ },
+ {
+  "id": "e1_18",
+  "syn": {
+   "c": 202,
+   "h": 96,
+   "body": "f24e",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 12,
+  "buffers": 2,
+  "group": "E1",
+  "why": "202 bands at a new size 96"
+ },
+ {
+  "id": "e1_19",
+  "syn": {
+   "c": 80,
+   "h": 128,
+   "body": "f16",
+   "stem": "fsvd4",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "tile",
+  "tf": 10,
+  "buffers": 2,
+  "group": "E1",
+  "why": "uneven tiles (tf 10 on a 32 map: 4 x 4 tiles, last one 2 wide)"
+ },
+ {
+  "id": "e1_20",
+  "syn": {
+   "c": 13,
+   "h": 128,
+   "body": "f24e",
+   "stem": "fsvd8",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "tile",
+  "tf": 4,
+  "buffers": 2,
+  "group": "E1",
+  "why": "64 tiles: deepest schedule tables"
+ },
+ {
+  "id": "e1_21",
+  "syn": {
+   "c": 10,
+   "h": 32,
+   "body": "f24e",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 3,
+  "buffers": 2,
+  "group": "E1",
+  "why": "small input, 9 uneven tiles"
+ },
+ {
+  "id": "e1_22",
+  "syn": {
+   "c": 200,
+   "h": 128,
+   "body": "f32",
+   "stem": "pw8",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "wide body at 128x128 with many bands"
+ },
+ {
+  "id": "e1_23",
+  "syn": {
+   "c": 270,
+   "h": 128,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E1",
+  "why": "expected beyond capacity (full mode, dense 270-band stem): feasibility classification"
+ },
+ {
+  "id": "e1_24",
+  "syn": {
+   "c": 256,
+   "h": 64,
+   "body": "f24e",
+   "stem": "pw32",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E1",
+  "why": "untiled 64x64 (one tile, full mode), rank-32 pointwise stem"
+ },
+ {
+  "id": "e1_25",
+  "syn": {
+   "c": 248,
+   "h": 64,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "largest band count the packer accepts with 8-bit input (2*ceil(C/8)=62 of the 6-bit channel-group field); replaces e1_13"
+ },
+ {
+  "id": "e1_26",
+  "syn": {
+   "c": 270,
+   "h": 64,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "270 bands with 6-bit input (unsplit, 34 groups)"
+ },
+ {
+  "id": "e1_27",
+  "syn": {
+   "c": 270,
+   "h": 128,
+   "body": "f24e",
+   "stem": "pw16",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "tile",
+  "tf": 6,
+  "buffers": 2,
+  "group": "E1",
+  "why": "36 tiles at 270 bands (6-bit input); replaces e1_14"
+ },
+ {
+  "id": "e1_28",
+  "syn": {
+   "c": 270,
+   "h": 128,
+   "body": "f24e",
+   "stem": "fsvd8",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E1",
+  "why": "full stem mode at 128x128, capacity boundary (6-bit input); replaces e1_15"
+ },
+ {
+  "id": "e1_29",
+  "syn": {
+   "c": 32,
+   "h": 96,
+   "body": "f32",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "wide body (32 filters) at 96x96 (16-bit n_out holds); replaces e1_16"
+ },
+ {
+  "id": "e1_30",
+  "syn": {
+   "c": 200,
+   "h": 96,
+   "body": "f32",
+   "stem": "pw8",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E1",
+  "why": "wide body with many bands at 96x96; replaces e1_22"
+ },
+ {
+  "id": "e1_31",
+  "syn": {
+   "c": 270,
+   "h": 128,
+   "body": "f16",
+   "stem": "dense",
+   "config": "w4a6",
+   "in_bits": 6
+  },
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E1",
+  "why": "expected beyond capacity (full mode, dense 270-band stem, 6-bit input); replaces e1_23"
+ },
+ {
+  "id": "e1_32",
+  "syn": {
+   "c": 248,
+   "h": 64,
+   "body": "f24e",
+   "stem": "pw32",
+   "config": "w4a6",
+   "in_bits": 8
+  },
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E1",
+  "why": "untiled 64x64 (one tile), rank-32 pointwise stem; replaces e1_24"
+ }
+]

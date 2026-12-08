@@ -1,0 +1,356 @@
+{
+ "real176x128_K2": {
+  "n_points": 84,
+  "n_feasible": 70,
+  "n_errors": 9,
+  "untiled": [],
+  "fixed_tf8_tf16": [
+   [
+    "tile",
+    8,
+    2
+   ],
+   [
+    "tile",
+    16,
+    2
+   ]
+  ],
+  "memory_min": [
+   "tile",
+   3,
+   1
+  ],
+  "balanced": [
+   "tile",
+   8,
+   2
+  ],
+  "latency_min_rho1.0_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho1.0_band": [
+   "tile",
+   23,
+   2
+  ],
+  "latency_min_rho0.5_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_band": [
+   "tile",
+   23,
+   2
+  ],
+  "latency_min_rho0.25_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_band": [
+   "tile",
+   23,
+   2
+  ],
+  "n_pareto": 35
+ },
+ "real176x128_K6": {
+  "n_points": 84,
+  "n_feasible": 65,
+  "n_errors": 9,
+  "untiled": [],
+  "fixed_tf8_tf16": [
+   [
+    "tile",
+    8,
+    2
+   ],
+   [
+    "tile",
+    16,
+    2
+   ]
+  ],
+  "memory_min": [
+   "tile",
+   5,
+   1
+  ],
+  "balanced": [
+   "tile",
+   8,
+   2
+  ],
+  "latency_min_rho1.0_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho1.0_band": [
+   "tile",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_band": [
+   "tile",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_band": [
+   "tile",
+   16,
+   2
+  ],
+  "n_pareto": 21
+ },
+ "syn_13x128_fsvd8": {
+  "n_points": 84,
+  "n_feasible": 64,
+  "n_errors": 9,
+  "untiled": [],
+  "fixed_tf8_tf16": [
+   [
+    "tile",
+    8,
+    2
+   ],
+   [
+    "tile",
+    16,
+    2
+   ]
+  ],
+  "memory_min": [
+   "tile",
+   4,
+   1
+  ],
+  "balanced": [
+   "tile",
+   8,
+   2
+  ],
+  "latency_min_rho1.0_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho1.0_band": [
+   "tile",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_band": [
+   "tile",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_band": [
+   "tile",
+   16,
+   2
+  ],
+  "n_pareto": 22
+ },
+ "syn_202x128_dense_b8": {
+  "n_points": 84,
+  "n_feasible": 57,
+  "n_errors": 9,
+  "untiled": [],
+  "fixed_tf8_tf16": [
+   [
+    "tile",
+    8,
+    2
+   ],
+   [
+    "tile",
+    16,
+    2
+   ]
+  ],
+  "memory_min": [
+   "tile",
+   4,
+   1
+  ],
+  "balanced": [
+   "tile",
+   8,
+   1
+  ],
+  "latency_min_rho1.0_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho1.0_band": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_band": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_band": [
+   "full",
+   16,
+   2
+  ],
+  "n_pareto": 18
+ },
+ "syn_202x128_fsvd8_b8": {
+  "n_points": 84,
+  "n_feasible": 57,
+  "n_errors": 9,
+  "untiled": [],
+  "fixed_tf8_tf16": [
+   [
+    "tile",
+    8,
+    2
+   ],
+   [
+    "tile",
+    16,
+    2
+   ]
+  ],
+  "memory_min": [
+   "tile",
+   4,
+   1
+  ],
+  "balanced": [
+   "tile",
+   8,
+   2
+  ],
+  "latency_min_rho1.0_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho1.0_band": [
+   "tile",
+   20,
+   2
+  ],
+  "latency_min_rho0.5_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_band": [
+   "tile",
+   20,
+   2
+  ],
+  "latency_min_rho0.25_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_band": [
+   "tile",
+   20,
+   2
+  ],
+  "n_pareto": 27
+ },
+ "syn_202x128_pw16": {
+  "n_points": 84,
+  "n_feasible": 55,
+  "n_errors": 9,
+  "untiled": [],
+  "fixed_tf8_tf16": [
+   [
+    "tile",
+    8,
+    2
+   ],
+   [
+    "tile",
+    16,
+    2
+   ]
+  ],
+  "memory_min": [
+   "tile",
+   4,
+   1
+  ],
+  "balanced": [
+   "tile",
+   8,
+   2
+  ],
+  "latency_min_rho1.0_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho1.0_band": [
+   "tile",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.5_band": [
+   "tile",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_raster": [
+   "full",
+   16,
+   2
+  ],
+  "latency_min_rho0.25_band": [
+   "tile",
+   16,
+   2
+  ],
+  "n_pareto": 23
+ }
+}

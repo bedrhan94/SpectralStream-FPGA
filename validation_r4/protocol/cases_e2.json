@@ -1,0 +1,29 @@
+[
+ {
+  "id": "e2_hyK6",
+  "export": "$V3/06_Exports/HyRANK/hys_Xp_pw16_f16_s10_e075_w4a6",
+  "mode": "full",
+  "tf": 4,
+  "buffers": 2,
+  "group": "E2",
+  "why": "HyRANK PW16 (board geometry)"
+ },
+ {
+  "id": "e2_so2sat",
+  "export": "$V3/06_Exports/So2Sat_LCZ42/s1_F_f16_s0_w4a6_qat",
+  "mode": "full",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E2",
+  "why": "So2Sat (board geometry)"
+ },
+ {
+  "id": "e2_syn202x64",
+  "export": "$V3/06_Exports/synthetic/syn_202x64_dense_b8",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E2",
+  "why": "synthetic 202-band 64x64, 4 tiles"
+ }
+]

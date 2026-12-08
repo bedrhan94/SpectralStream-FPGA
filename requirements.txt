@@ -5,3 +5,6 @@ numpy==2.2.6
 cocotb==2.1.0
 h5py==3.16.0
 tifffile==2025.10.16
+# validation_r4/ only (statistics, classical baselines):
+scipy==1.15.3
+scikit-learn==1.6.1

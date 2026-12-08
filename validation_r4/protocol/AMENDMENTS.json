@@ -1,0 +1,29 @@
+[
+ {
+  "n": 1,
+  "utc": "2026-12-08T18:34:27Z",
+  "type": "tool fix (no change to cases, predictions, thresholds or statistics)",
+  "reason": "Gate B pilot q.e3_hyK2_C.s1: the V3 Windows-Quartus wrapper (03_RTL/quartus/quartus_wsl_v3.sh) refuses project directories outside V3/03_RTL/quartus/, so every R4 compile stopped at quartus_syn with 'run inside V3/03_RTL/quartus/' (7 compiles, recorded as tool failures). Fix: an R4 copy of the wrapper whose only changes are the root, BIN and the allowed directory (18_/quartus/); quartus_m4_r4.py points BIN to it. campaign.py reset gains --force to reset a 'done' job whose result was a tool failure (logged in the failure ledger).",
+  "files": {
+   "code/qbin/quartus_wsl_r4.sh": "a8dd73d8b2b241f21841faffb7a4180ebe6c60bc74b502a9e4bb4b27dce1c6ea",
+   "code/quartus_m4_r4.py": "fdbb311eccc2971ad68590e1b1f27eab09520394d29f430da8f135bb74451e4a",
+   "code/campaign.py": "26b0c3985d5668728900a4d392d7750cbdf28d33ab5867f2dffc7d06deda6e78"
+  },
+  "frozen_versions": {
+   "code/quartus_m4_r4.py": "991a90d57bade4b9a52bc2dac90a21f0cb01e215e271d20fe3852b156a3bd3a5",
+   "code/campaign.py": "293e8f56dbb3f99cdf7c5b6680715e7791089742ec4d28fdf27a55e4b4b6df18"
+  }
+ },
+ {
+  "n": 2,
+  "utc": "2026-12-08T18:36:52Z",
+  "type": "analysis clarification after observing early clean runs (stated as post hoc)",
+  "reason": "In every E1 clean run finished at that time, image 1 (started from idle) equals the frozen cycle prediction exactly, while image 0, which follows the mid-frame abort of the restart check, is 0.7-17.8 % longer. m4_top.sv documents that an aborted frame's core run finishes in the background; the new frame waits for it. The frozen prediction is for a frame started from idle. eval_cycles.py therefore reports post-restart frames separately (restart latency, with the abort point) and excludes them from the adequacy statistics. No prediction, threshold or run changes; both views are reported.",
+  "files": {
+   "code/eval_cycles.py": "bf4c67a677a243d197c712e2d021bb4e41b6874825f8d9b341eb152382da25af"
+  },
+  "frozen_versions": {
+   "code/eval_cycles.py": "25905268dd4196f17473998756f7c97f559c4725abd773a74d24c1f16f37219f"
+  }
+ }
+]

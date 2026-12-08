@@ -1,0 +1,155 @@
+[
+ {
+  "id": "e3_syn202d_E",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_dense_b8",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm E: streaming, tiling, double buffer"
+ },
+ {
+  "id": "e3_syn202d_D",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_dense_b8",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 1,
+  "group": "E3",
+  "why": "arm D: streaming, tiling, single buffer"
+ },
+ {
+  "id": "e3_syn202d_C",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_dense_b8",
+  "mode": "full",
+  "tf": 32,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm C: streaming, no tiling (one tile, whole stem map)"
+ },
+ {
+  "id": "e3_syn202pw_E",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_pw16",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm E: streaming, tiling, double buffer"
+ },
+ {
+  "id": "e3_syn202pw_D",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_pw16",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 1,
+  "group": "E3",
+  "why": "arm D: streaming, tiling, single buffer"
+ },
+ {
+  "id": "e3_r128K2_E",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K2",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm E: streaming, tiling, double buffer"
+ },
+ {
+  "id": "e3_r128K2_D",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K2",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 1,
+  "group": "E3",
+  "why": "arm D: streaming, tiling, single buffer"
+ },
+ {
+  "id": "e3_r128K2_C",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x128_K2",
+  "mode": "full",
+  "tf": 32,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm C: streaming, no tiling (one tile, whole stem map)"
+ },
+ {
+  "id": "e3_r64K6_E",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x64_K6",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm E: streaming, tiling, double buffer"
+ },
+ {
+  "id": "e3_r64K6_D",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x64_K6",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 1,
+  "group": "E3",
+  "why": "arm D: streaming, tiling, single buffer"
+ },
+ {
+  "id": "e3_r64K6_C",
+  "export": "$V3/18_R4_Final_Scientific_Validation/exports/real/real176x64_K6",
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm C: streaming, no tiling (one tile, whole stem map)"
+ },
+ {
+  "id": "e3_eur_E",
+  "export": "$CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm E: streaming, tiling, double buffer"
+ },
+ {
+  "id": "e3_eur_D",
+  "export": "$CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat",
+  "mode": "tile",
+  "tf": 8,
+  "buffers": 1,
+  "group": "E3",
+  "why": "arm D: streaming, tiling, single buffer"
+ },
+ {
+  "id": "e3_eur_C",
+  "export": "$CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat",
+  "mode": "full",
+  "tf": 16,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm C: streaming, no tiling (one tile, whole stem map)"
+ },
+ {
+  "id": "e3_hyK2_E",
+  "export": "$V3/06_Exports/HyRANK/hys_F_dense_f16_s10_e075_w4a6",
+  "mode": "tile",
+  "tf": 2,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm E: streaming, tiling, double buffer"
+ },
+ {
+  "id": "e3_hyK2_D",
+  "export": "$V3/06_Exports/HyRANK/hys_F_dense_f16_s10_e075_w4a6",
+  "mode": "tile",
+  "tf": 2,
+  "buffers": 1,
+  "group": "E3",
+  "why": "arm D: streaming, tiling, single buffer"
+ },
+ {
+  "id": "e3_hyK2_C",
+  "export": "$V3/06_Exports/HyRANK/hys_F_dense_f16_s10_e075_w4a6",
+  "mode": "full",
+  "tf": 4,
+  "buffers": 2,
+  "group": "E3",
+  "why": "arm C: streaming, no tiling (one tile, whole stem map)"
+ }
+]
