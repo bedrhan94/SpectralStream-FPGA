@@ -1,6 +1,7 @@
 """
 Tolerance-aware comparison of regenerated analysis outputs with their archived reference copies (R5 runner v2;
-comparator revision 2 of 2026-12-09, which corrects four defects of revision 1, listed at the end).
+comparator revision 3 of 2026-12-09). Revision 2 corrected four defects of revision 1 (listed at the end); revision 3
+requires exact byte equality for Markdown reports.
 
 Rules:
 - Structure is compared exactly: the same keys, list lengths, CSV headers and row counts. A missing or additional record
@@ -25,15 +26,13 @@ Rules:
   finite value meets an infinite one. NaN mismatches are counted separately (their difference is undefined).
 - Statistical decisions are checked separately and exactly: for every [lo, hi] interval whose key ends in "ci95", the
   side of zero on which it lies; for every key starting with "p_", whether p < ALPHA (0.05); every boolean exactly.
-- Markdown reports are compared byte by byte. If they differ, the non-numeric text must be identical, and every printed
-  number must be identical, except a last-digit rounding flip that meets all of the following:
-    (a) both numbers have the same number of decimals (at least one) and differ by exactly one unit of the last digit;
-    (b) a value of the companion structured outputs (the JSON / CSV the report is generated from, reference or
-        regenerated), possibly scaled by 100 for percentages, lies within the tolerance of the rounding boundary
-        between the two printed numbers, so that both printed numbers are correct roundings of values that agree within
-        the tolerance;
-    (c) the two numbers do not lie on different sides of the significance threshold ALPHA.
-  Without companion values, every printed-number difference fails.
+- Markdown reports (and any other text output) must be byte-identical to the reference. There is no tolerance and no
+  rounding-flip exception: revision 2 accepted a one-unit last-digit change when any value of the companion
+  structured outputs lay near the rounding boundary, and such a value need not be the one the printed number came
+  from. All three Markdown outputs of the R4 analyses reproduce byte-identically, so the exception is not needed.
+  When a text output differs, its numeric tokens are still compared for the report (max_abs_diff, every difference),
+  but the file fails in every case. The companions argument of compare_file is accepted for interface compatibility
+  and ignored.
 - Reference files are never modified. The caller supplies them read-only.
 
 Defects of revision 1 corrected here: (1) +/-Infinity compared with a finite value passed, because the tolerance
@@ -260,69 +259,23 @@ def cmp_csv(ref_text, new_text, rep, name="x.csv"):
                 rep.failures.append(f"{p}: {x!r} -> {y!r}")
 
 
-def _decimals(tok):
-    if "e" in tok.lower() or "." not in tok:
-        return 0
-    return len(tok.split(".")[1])
-
-
-def cmp_text_numbers(ref_text, new_text, rep, companions=()):
+def cmp_text_exact(ref_text, new_text, rep):
+    """Text outputs must be byte-identical (checked by the caller). This only explains the difference: numeric tokens
+    are compared for the report, and the file fails in every case."""
+    rep.failures.append("text output differs from the reference (exact byte equality required)")
     rt, nt = NUM.split(ref_text), NUM.split(new_text)
     rn, nn = NUM.findall(ref_text), NUM.findall(new_text)
     if rt != nt or len(rn) != len(nn):
         rep.failures.append("non-numeric text differs")
         return
-    comp = [float(v) for v in companions if isinstance(v, (int, float)) and math.isfinite(float(v))]
     for i, (a, b) in enumerate(zip(rn, nn)):
-        if a == b:
-            continue
-        fa, fb = float(a), float(b)
-        rep.record(f"token {i}", fa, fb, "printed number")
-        dec = _decimals(a)
-        if dec == 0 or _decimals(b) != dec:
-            rep.failures.append(f"token {i}: {a} -> {b} (integer or precision change)")
-            continue
-        unit = 10.0 ** -dec
-        if abs(abs(fa - fb) - unit) > unit * 1e-6:
-            rep.failures.append(f"token {i}: {a} -> {b} (more than one unit of the last digit)")
-            continue
-        if (fa < ALPHA) != (fb < ALPHA):
-            rep.failures.append(f"token {i}: {a} -> {b} (crosses the significance threshold {ALPHA})")
-            continue
-        m = (fa + fb) / 2
-        explained = any(abs(v * s - m) <= (ABS_TOL + REL_TOL * abs(v)) * s + 1e-12 * abs(m)
-                        for v in comp for s in (1.0, 100.0))
-        if not explained:
-            rep.failures.append(f"token {i}: {a} -> {b} (not explained by a structured value at the rounding boundary)")
-
-
-def structured_values(name, data):
-    """All finite numbers of a JSON or CSV output (companion values for Markdown rounding flips)."""
-    out = []
-    if name.endswith(".json"):
-        def walk(o):
-            if isinstance(o, bool):
-                return
-            if isinstance(o, (int, float)):
-                out.append(float(o))
-            elif isinstance(o, dict):
-                for v in o.values():
-                    walk(v)
-            elif isinstance(o, list):
-                for v in o:
-                    walk(v)
-        walk(json.loads(data))
-    elif name.endswith(".csv"):
-        text = data.decode() if isinstance(data, bytes) else data
-        for row in list(csv.reader(io.StringIO(text)))[1:]:
-            for c in row:
-                v = _cell(c)
-                if isinstance(v, (int, float)):
-                    out.append(float(v))
-    return [v for v in out if math.isfinite(v)]
+        if a != b:
+            rep.record(f"token {i}", float(a), float(b), "printed number")
+            rep.failures.append(f"token {i}: {a} -> {b}")
 
 
 def compare_file(name, ref_bytes, new_bytes, companions=()):
+    """companions: accepted for interface compatibility and ignored (text outputs require exact bytes)."""
     rep = Report(name)
     if ref_bytes == new_bytes:
         rep.exact_identical = True
@@ -336,5 +289,5 @@ def compare_file(name, ref_bytes, new_bytes, companions=()):
     elif name.endswith(".csv"):
         cmp_csv(ref_bytes.decode(), new_bytes.decode(), rep, name)
     else:
-        cmp_text_numbers(ref_bytes.decode(), new_bytes.decode(), rep, companions)
+        cmp_text_exact(ref_bytes.decode(), new_bytes.decode(), rep)
     return rep

@@ -1,8 +1,8 @@
 """
-Regression self-test of compare_outputs.py (revision 2). Shows that the checker accepts cross-environment
-floating-point noise and genuine last-digit rounding flips, and rejects materially wrong values, non-finite values
-that do not match, integer and type changes, schema violations, missing or extra records, changed decisions and
-unexplained Markdown differences. Every case has an expected outcome (positive cases must pass, negative cases must
+Regression self-test of compare_outputs.py (revision 3). Shows that the checker accepts cross-environment
+floating-point noise in JSON / CSV, and rejects materially wrong values, non-finite values that do not match,
+integer and type changes, schema violations, missing or extra records, changed decisions and every Markdown
+difference, also when companion values (unrelated or exactly at a rounding boundary) are supplied. Every case has an expected outcome (positive cases must pass, negative cases must
 fail); some cases also check the reported max_abs_diff and NaN count. Uses the archived R4 outputs as the base (read
 only); every perturbation is applied to an in-memory copy.
 
@@ -142,21 +142,53 @@ case("CSV without schema: inf vs 1e308", b"a\ninf\n", b"a\n1e308\n", False, "x.c
 case("Markdown identical", md.encode(), md.encode(), True, "x.md")
 case("Markdown number changed by 2 units", md.encode(), md.replace("2.263", "2.265", 1).encode(), False, "x.md")
 case("Markdown text changed", md.encode(), md.replace("bernoulli", "bernoully", 1).encode(), False, "x.md")
-case("Markdown 0.05 -> 0.06 without structured evidence (max_abs = 0.01)", b"p = 0.05\n", b"p = 0.06\n", False, "x.md",
+case("Markdown whitespace-only change", md.encode(), md.replace("\n", " \n", 1).encode(), False, "x.md")
+case("Markdown 0.05 -> 0.06 (max_abs = 0.01 reported)", b"p = 0.05\n", b"p = 0.06\n", False, "x.md",
      check=lambda d: abs(d["max_abs_diff"] - 0.01) < 1e-12)
-case("Markdown 0.05 -> 0.06 with a structured value 0.0551 (not at the boundary)", b"p = 0.05\n", b"p = 0.06\n", False,
-     "x.md", companions=[0.0551])
-case("Markdown 0.05 -> 0.06 with a structured value 0.055 (rounding boundary)", b"p = 0.05\n", b"p = 0.06\n", True,
-     "x.md", companions=[0.055 + 2e-9])
-case("Markdown 0.049 -> 0.050 crossing alpha, even at the boundary", b"p = 0.049\n", b"p = 0.050\n", False, "x.md",
-     companions=[0.0495])
-case("Markdown percentage 12.34 -> 12.35 with value 0.12345 (boundary, scaled)", b"OA 12.34 %\n", b"OA 12.35 %\n",
-     True, "x.md", companions=[0.12345])
+case("Markdown 0.05 -> 0.06 with a companion value exactly at the rounding boundary", b"p = 0.05\n", b"p = 0.06\n",
+     False, "x.md", companions=[0.055])
+case("Markdown percentage 12.34 -> 12.35 with a companion value at the scaled boundary", b"OA 12.34 %\n",
+     b"OA 12.35 %\n", False, "x.md", companions=[0.12345])
+case("Markdown 0.049 -> 0.050 crossing alpha", b"p = 0.049\n", b"p = 0.050\n", False, "x.md", companions=[0.0495])
 case("Markdown 0.12 -> 0.14 (two units)", b"x 0.12\n", b"x 0.14\n", False, "x.md", companions=[0.13])
 case("Markdown precision change 0.120 -> 0.12", b"x 0.120\n", b"x 0.12\n", False, "x.md", companions=[0.12])
 case("Markdown integer 96 -> 97", b"96 frames\n", b"97 frames\n", False, "x.md", companions=[96.5])
 case("Markdown 0,05 -> 0,06 (decimal comma read as two integers)", b"p 0,05\n", b"p 0,06\n", False, "x.md",
      companions=[0.055])
+
+
+def numbers(text_or_obj):
+    """all numbers of the real structured outputs, used as (unrelated) companion values"""
+    out = []
+    if isinstance(text_or_obj, (dict, list)):
+        def walk(o):
+            if isinstance(o, bool):
+                return
+            if isinstance(o, (int, float)):
+                out.append(float(o))
+            elif isinstance(o, dict):
+                [walk(v) for v in o.values()]
+            elif isinstance(o, list):
+                [walk(v) for v in o]
+        walk(text_or_obj)
+    else:
+        out += [float(x) for x in CO.NUM.findall(text_or_obj)]
+    return out
+
+
+ce = json.loads((base / sub / "cycles/cycles_eval.json").read_text())
+comp_cycles = numbers(ce) + numbers(rc) + [2.2635]          # every real value, plus one exactly at the boundary
+case("real cycles/summary.md 2.263 -> 2.264: unrelated companion values (all of cycles_eval.json and runs.csv, plus "
+     "2.2635) cannot authorize the change", md.encode(), md.replace("2.263", "2.264", 1).encode(), False,
+     "results/cycles/summary.md", companions=comp_cycles)
+sm = (base / sub / "ml/stats_r4.md").read_text()
+tok = next(x for x in CO.NUM.findall(sm) if "." in x and len(x.split(".")[1]) == 3 and not x.startswith(("+", "-")))
+bumped = f"{float(tok) + 0.001:.3f}"
+comp_stats = numbers(stats) + [round((float(tok) + float(bumped)) / 2, 6)]
+case(f"real ml/stats_r4.md {tok} -> {bumped}: unrelated companion values (all of stats_r4.json, plus the boundary) "
+     "cannot authorize the change", sm.encode(), sm.replace(tok, bumped, 1).encode(), False, "results/ml/stats_r4.md",
+     companions=comp_stats)
+case("real ml/stats_r4.md identical", sm.encode(), sm.encode(), True, "results/ml/stats_r4.md", companions=comp_stats)
 
 ok = all(c["as_expected"] for c in cases)
 summary = {"all_as_expected": ok, "n_cases": len(cases),

@@ -18,7 +18,7 @@ No test scene was read. Accuracy work used only the HyRANK Dioni training and va
 | `code/` | Scripts as run (packer variant with a single-buffer schedule, testbench with event log and buffer-ownership monitor, simulation runner, Quartus driver, evaluations, tile enumeration, statistics, classical baselines) |
 | `code/frozen_models/` | Aliases to the repository models (`spectral/hw_memory_model.py`, `spectral/cycle_model.py`, `scripts/analysis/cycle_model_check.py`, `scripts/analysis/fitrpt.py`), which are functionally identical to the frozen copies |
 | `records/` | Compact result records: per-compilation and per-array memory evaluation, every simulated frame (`cycles/runs.csv`), tile enumeration, statistics, classical baselines, Chikusei feasibility, independent recomputations |
-| `tools/` | `verify_records.py`, `compare_outputs.py`, `selftest_compare.py`, `run_r4_reproduction_v2.py` |
+| `tools/` | `verify_records.py`, `compare_outputs.py`, `selftest_compare.py`, `selftest_runner.py`, `run_r4_reproduction_v2.py` |
 
 ## Results in brief (numbers in `records/`; sign convention: error = predicted - measured)
 
@@ -69,12 +69,13 @@ No test scene was read. Accuracy work used only the HyRANK Dioni training and va
    It uses the same tolerance rules, reports every non-zero difference, and checks that no statistical decision
    changes.
 
-   The comparator (`tools/compare_outputs.py`, revision 2) compares NaN and infinite values by class, never with the
+   The comparator (`tools/compare_outputs.py`, revision 3) compares NaN and infinite values by class, never with the
    tolerance; checks the integer fields of the record CSV files (M20K blocks, measured cycles, tiles, frames, words)
-   against a declared schema; reports the largest absolute difference of every compared number, including integers
-   and numbers printed in Markdown; and accepts a one-unit change of the last printed digit in a Markdown report only
-   when a value of the structured output lies within the tolerance of the rounding boundary and the change does not
-   cross p = 0.05. `tools/selftest_compare.py` runs 59 positive and negative regression cases.
+   against a declared schema; reports the largest absolute difference of every compared number; and requires Markdown
+   reports to be byte-identical. The runner verifies the extracted copy against its checksums, keeps verified copies of
+   the archived outputs, removes only the designated outputs before running, and fails if any script does not write
+   its outputs; with `--archive` it also checks that the archive is unchanged. `tools/selftest_compare.py` (62 cases)
+   and `tools/selftest_runner.py` (14 cases) are the regression tests.
 3. Re-running simulations or syntheses requires Verilator 5.052, cocotb 2.1.0, Quartus Prime Pro 26.3 for the
    A3CZ135BB18AE7S device, and the research directory layout these scripts expect:
    - an R4 directory containing `code/`, placed inside the V3 work tree;
