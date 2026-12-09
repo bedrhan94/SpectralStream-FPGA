@@ -68,6 +68,13 @@ No test scene was read. Accuracy work used only the HyRANK Dioni training and va
    of it, `tools/run_r4_reproduction_v2.py` re-runs every analysis and compares each output with the archived one.
    It uses the same tolerance rules, reports every non-zero difference, and checks that no statistical decision
    changes.
+
+   The comparator (`tools/compare_outputs.py`, revision 2) compares NaN and infinite values by class, never with the
+   tolerance; checks the integer fields of the record CSV files (M20K blocks, measured cycles, tiles, frames, words)
+   against a declared schema; reports the largest absolute difference of every compared number, including integers
+   and numbers printed in Markdown; and accepts a one-unit change of the last printed digit in a Markdown report only
+   when a value of the structured output lies within the tolerance of the rounding boundary and the change does not
+   cross p = 0.05. `tools/selftest_compare.py` runs 59 positive and negative regression cases.
 3. Re-running simulations or syntheses requires Verilator 5.052, cocotb 2.1.0, Quartus Prime Pro 26.3 for the
    A3CZ135BB18AE7S device, and the research directory layout these scripts expect:
    - an R4 directory containing `code/`, placed inside the V3 work tree;

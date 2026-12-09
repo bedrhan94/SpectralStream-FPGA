@@ -36,6 +36,10 @@ OUTPUTS = ["results/memory/memory_eval.json", "results/memory/per_compile.csv", 
            "results/cycles/cycles_eval.json", "results/cycles/runs.csv", "results/cycles/summary.md",
            "results/ml/stats_r4.json", "results/ml/stats_r4.md", "results/independent_checks.json",
            "results/e6/feasibility_chikusei.json", "results/e4/summary.md", "results/e4/summary.json"]
+# structured outputs from which each Markdown report is generated (companion values for rounding-flip checks)
+COMPANIONS = {"results/cycles/summary.md": ["results/cycles/cycles_eval.json", "results/cycles/runs.csv"],
+              "results/ml/stats_r4.md": ["results/ml/stats_r4.json"],
+              "results/e4/summary.md": ["results/e4/summary.json"]}
 GT = R4 / "data/chikusei_gt/HyperspecVNIR_Chikusei_20140729_Ground_Truth"
 STEPS = [("code/eval_memory.py", []), ("code/eval_cycles.py", []), ("code/summ_cycles.py", []), ("code/stats_r4.py", []),
          ("code/indep_check_r4.py", []), ("code/summ_tiles.py", []),
@@ -80,16 +84,24 @@ def main():
         sys.argv = [str(R4 / script)] + args
         print(f"== {script}", flush=True)
         runpy.run_path(str(R4 / script), run_name="__main__")
-    reps = [CO.compare_file(o, (refdir / o).read_bytes(), (R4 / o).read_bytes()) for o in OUTPUTS]
+    reps = []
+    for o in OUTPUTS:
+        comp = []
+        for c in COMPANIONS.get(o, []):          # structured sources of a Markdown report, reference and regenerated
+            comp += CO.structured_values(c, (refdir / c).read_bytes()) + CO.structured_values(c, (R4 / c).read_bytes())
+        reps.append(CO.compare_file(o, (refdir / o).read_bytes(), (R4 / o).read_bytes(), comp))
     import numpy
     import scipy
     env = {"python": platform.python_version(), "numpy": numpy.__version__, "scipy": scipy.__version__,
            "platform": platform.platform()}
-    res = {"environment": env, "tolerance": {"abs": CO.ABS_TOL, "rel": CO.REL_TOL},
+    res = {"environment": env, "tolerance": {"abs": CO.ABS_TOL, "rel": CO.REL_TOL, "alpha": CO.ALPHA},
+           "comparator": "compare_outputs.py revision 2 (2026-12-09)",
            "files": [r.as_dict() for r in reps],
            "all_pass": all(r.ok() for r in reps) and not outside,
            "byte_identical": sum(r.exact_identical for r in reps), "n_files": len(reps),
-           "max_abs_diff": max(r.max_abs for r in reps), "max_rel_diff": max(r.max_rel for r in reps),
+           "max_abs_diff": CO._jsonable(max(r.max_abs for r in reps)),
+           "max_rel_diff": CO._jsonable(max(r.max_rel for r in reps)),
+           "nan_mismatches": sum(r.nan_mismatches for r in reps),
            "decision_changes": sum(len(r.decision_changes) for r in reps),
            "files_opened_outside_package": sorted(outside)}
     Path(a.report).write_text(json.dumps(res, indent=1, default=str))
