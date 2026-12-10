@@ -1,0 +1,56 @@
+[
+ {
+  "id": "NC1",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_dense_b8",
+  "mode": "tile",
+  "tf": 20,
+  "buffers": 2,
+  "group": "nc",
+  "why": "predicted exactly at the device capacity (margin 0)"
+ },
+ {
+  "id": "NC2",
+  "export": "$V3/06_Exports/synthetic/syn_13x128_fsvd8",
+  "mode": "tile",
+  "tf": 22,
+  "buffers": 2,
+  "group": "nc",
+  "why": "2 blocks below capacity; F-SVD8 stem, 13 bands"
+ },
+ {
+  "id": "NC3",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_pw16",
+  "mode": "tile",
+  "tf": 20,
+  "buffers": 2,
+  "group": "nc",
+  "why": "3 blocks below capacity; PW16 stem"
+ },
+ {
+  "id": "NC5",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_pw16",
+  "mode": "full",
+  "tf": 19,
+  "buffers": 2,
+  "group": "nc",
+  "why": "1 block above capacity; PW16 stem, full stem mode"
+ },
+ {
+  "id": "NC6",
+  "export": "$V3/06_Exports/synthetic/syn_202x128_fsvd8_b8",
+  "mode": "tile",
+  "tf": 21,
+  "buffers": 1,
+  "group": "nc",
+  "why": "5 blocks above capacity; F-SVD8 stem, single buffer"
+ },
+ {
+  "id": "NC8",
+  "export": "$V3/06_Exports/synthetic/syn_13x128_fsvd8",
+  "mode": "full",
+  "tf": 23,
+  "buffers": 2,
+  "group": "nc",
+  "why": "7 blocks above capacity; F-SVD8 stem, full stem mode"
+ }
+]

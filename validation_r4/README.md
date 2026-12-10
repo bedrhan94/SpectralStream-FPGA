@@ -29,7 +29,7 @@ No test scene was read. Accuracy work used only the HyRANK Dioni training and va
   - Over all 48 seed-1 fits of the campaign: 42 exact, 6 over-predicted by 1 to 7 blocks, none under-predicted; MAE
     0.5625 blocks.
   - No compiled configuration was predicted between 328 and 376 blocks, so the behaviour next to the 353-block
-    device limit is untested.
+    device limit was untested here; it was tested later in `final_hardware_validation/` (NC1-NC8).
   - The absence of under-predictions is an observation on these configurations, not a guarantee.
 - **Cycle model.**
   - 60 of 60 frames started from idle were cycle-exact (1 to 121 tiles).

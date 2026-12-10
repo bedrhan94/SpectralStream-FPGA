@@ -1,0 +1,99 @@
+{
+ "case": "eurosat_cf1_E",
+ "experiment": "full8",
+ "rev": "m4g_r1",
+ "utc": "2026-12-09T23:45:28Z",
+ "tag": "r1_250MHz_s1",
+ "source": "REPLAY, 8 permitted validation inputs",
+ "session_seconds": 12.11,
+ "rc": 0,
+ "reps_per_input": 128,
+ "distinct_inputs": 8,
+ "frames": 1024,
+ "full_logit_mismatches": 0,
+ "mismatch_list": [],
+ "cyc_frame_values": [
+  757233
+ ],
+ "per_input": {
+  "0": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  },
+  "1": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  },
+  "2": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  },
+  "3": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  },
+  "4": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  },
+  "5": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  },
+  "6": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  },
+  "7": {
+   "frames": 128,
+   "exact": 128,
+   "cyc_frame_values": [
+    757233
+   ]
+  }
+ },
+ "counters_first_frame": {
+  "run_cyc": 757235,
+  "starve": 0,
+  "cyc_frame": 757233,
+  "cyc_stream": 124920,
+  "cyc_core": 727271,
+  "cyc_overlap": 95935,
+  "cyc_core_wait": 28981,
+  "cyc_stream_wait": 291234,
+  "cyc_fc": 966,
+  "in_words": 14450,
+  "in_stall": 399464,
+  "stem_words": 6889
+ },
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "last_conflict": 0,
+ "pass": true
+}

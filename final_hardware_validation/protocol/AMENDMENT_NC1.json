@@ -1,0 +1,42 @@
+{
+ "amendment": "NC-1",
+ "registration_sha256": "1e05a73ddf36bc87b239755d157a280f2015b689463a6d94a67d0e7b698b5a33",
+ "registration_frozen_utc": "2026-12-09T20:11:14Z",
+ "authority": "owner instruction 'Final Hardware Validation and Scientific Closure' section 4.2 (2026-12-10)",
+ "unchanged": [
+  "configurations NC1-NC8",
+  "exports",
+  "tf",
+  "stem modes",
+  "buffers",
+  "fitter seed 1",
+  "m20k_point",
+  "m20k_upper",
+  "frozen predictor and model files",
+  "compile chain"
+ ],
+ "outcome_classes": [
+  "fit",
+  "memory_infeasible",
+  "other_fitter_failure",
+  "packer_refusal",
+  "prediction_gate_failure",
+  "rtl_failure",
+  "tool_failure"
+ ],
+ "memory_infeasible_regex": "requires (\\d+) M20K RAM blocks, but the selected device can contain only (\\d+) M20K RAM blocks",
+ "interpretable": "fit with fitter-summary M20K and parsable per-array placement; or memory_infeasible with parsed N",
+ "criteria": {
+  "C1": "no predicted-feasible configuration (point <= 353) is memory_infeasible",
+  "C2": "fit: fitter M20K <= point; memory_infeasible: N <= point",
+  "C3": "fit: every M20K array <= its b_max (arrays absent from the inventory: b_max = 0)"
+ },
+ "conclusions": {
+  "NOT SUPPORTED": "any violation of C1, C2 or C3",
+  "SUPPORTED": "all eight interpretable and C1, C2, C3 hold",
+  "INCONCLUSIVE": "no violation, but at least one configuration not interpretable"
+ },
+ "retry": "at most one logged retry, only for tool_failure; fitter decisions, refusals, gate and RTL failures never retried",
+ "sign": "error = predicted point - measured",
+ "upper_total_role": "m20k_upper (design total) reported for information only; C3 is per array"
+}

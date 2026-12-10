@@ -1,0 +1,220 @@
+{
+ "clock_decision": {
+  "rule": "250 MHz for both; if either fails strict sign-off, both at 225 MHz; compare only at a common clock",
+  "attempts": {
+   "250": {
+    "eurosat_cf1_E": {
+     "tag": "r1_250MHz_s1",
+     "compile_ok": true,
+     "compile_sec": 377,
+     "restricted_fmax_mhz": 262.26,
+     "reportable_fmax_mhz": 262.26,
+     "timing_limit": "setup",
+     "signoff_ok": true,
+     "sof_sha256": "265e90ad05747018cdba4480e9d65544b6229e031d93b44676f45858f1bdfe04",
+     "worst_slack_ns": 0.002
+    },
+    "eurosat_cf1_D": {
+     "tag": "r1_250MHz_s1",
+     "compile_ok": true,
+     "compile_sec": 344,
+     "restricted_fmax_mhz": 260.69,
+     "reportable_fmax_mhz": 260.6882168925965,
+     "timing_limit": "setup",
+     "signoff_ok": true,
+     "sof_sha256": "e0ec25ae8a339ee6be17fdaeffbd911cba5d178fe69c81231ee8e43ede95e274",
+     "worst_slack_ns": 0.0
+    }
+   }
+  },
+  "common_clock_mhz": 250.0,
+  "tag": "r1_250MHz_s1",
+  "utc": "2026-12-09T23:44:25Z"
+ },
+ "frequency_verification": {
+  "core_only_restricted_fmax_mhz_raw": {
+   "E (two stem buffers, e3_eur_E)": 315.36,
+   "D (one stem buffer, e3_eur_D)": 323.42,
+   "C (untiled, e3_eur_C)": 277.93
+  },
+  "board_integrated_restricted_fmax_mhz_raw": {
+   "eurosat_cf1 m4g_r1 + harness v2 (pack byte-identical to arm E), 250 MHz target, seed 1": 253.23
+  },
+  "requested_board_clock_mhz": 250.0,
+  "plan_values_checked": {
+   "GATE_E_PLAN.md core-only E 315.36": true,
+   "GATE_E_PLAN.md core-only D 323.42": true,
+   "GATE_E_PLAN.md board-integrated E 253.23": true
+  },
+  "plan_values_matching_another_workload": []
+ },
+ "metrics": {
+  "eurosat_cf1_E": {
+   "clock_measured_mhz": 250.0012878411576,
+   "clock_measured_uncertainty_mhz": 0.08654756785049031,
+   "idle_start_cycles_full8": 757233,
+   "idle_start_cycles_replay": 757233,
+   "idle_start_cycles_pattern": 757233,
+   "idle_start_cycles": 757233,
+   "compute_latency_ms_at_common_clock": 3.028932,
+   "compute_latency_ms_at_measured_clock": 3.0289163969472046,
+   "first_frame_run_cyc": 757235,
+   "first_frame_starve": 0,
+   "first_frame_cyc_frame": 757233,
+   "first_frame_cyc_stream": 124920,
+   "first_frame_cyc_core": 727271,
+   "first_frame_cyc_overlap": 95935,
+   "first_frame_cyc_core_wait": 28981,
+   "first_frame_cyc_stream_wait": 291234,
+   "first_frame_cyc_fc": 966,
+   "first_frame_in_words": 14450,
+   "first_frame_in_stall": 399464,
+   "first_frame_stem_words": 6889,
+   "sustained_pattern_frames_per_s": 330.1095214331873,
+   "sustained_pattern_cycles_per_frame_incl_capture": 757311.5962237479,
+   "sustained_pattern_frames": 10073,
+   "sustained_pattern_clock_mhz": 249.9957686052246,
+   "sustained_replay_frames_per_s": 330.1264462612972,
+   "sustained_replay_cycles_per_frame_incl_capture": 757285.3296314992,
+   "sustained_replay_frames": 10071,
+   "sustained_replay_clock_mhz": 249.99991467706184,
+   "sustain8_cycles_per_frame_mean_incl_start_capture": 757742.6850585938,
+   "sustain8_cycles_per_frame_max_incl_start_capture": 757881.9625,
+   "sustain8_per_frame_cyc_frame_values": [
+    "757233"
+   ],
+   "sustain8_frames": 10240,
+   "post_restart_cyc_frame_mean_rs8": 818268.3984375,
+   "post_restart_cyc_frame_max_rs8": 918346,
+   "post_restart_cyc_frame_min_rs8": 757233.0,
+   "rs_sweep_distinct_post_restart_cycles": 8071,
+   "rs_sweep_clean_cyc_frame": 757233,
+   "host_end_to_end_us_median": 73467.5,
+   "host_end_to_end_us_p95": 75112.05,
+   "host_input_write_us_median": 70174.0,
+   "host_input_write_us_p95": 71725.65,
+   "host_wait_done_us_median": 968.0,
+   "host_wait_done_us_p95": 1109.55,
+   "host_result_read_us_median": 1900.0,
+   "host_result_read_us_p95": 2454.4999999999995,
+   "host_input_write_MBps_median": 1.647333845610517,
+   "host_input_write_MBps_p95": 1.6596616807737938,
+   "inject_gap0.25_stall0.0_cyc_frame_mean": 757287.46875,
+   "inject_gap0.0_stall0.25_cyc_frame_mean": 757233.46875,
+   "inject_gap0.25_stall0.25_cyc_frame_mean": 757289.90625,
+   "inject_gap0.5_stall0.5_cyc_frame_mean": 757403.21875
+  },
+  "eurosat_cf1_D": {
+   "clock_measured_mhz": 250.00183546402252,
+   "clock_measured_uncertainty_mhz": 0.08980051178770175,
+   "idle_start_cycles_full8": 853169,
+   "idle_start_cycles_replay": 853169,
+   "idle_start_cycles_pattern": 853169,
+   "idle_start_cycles": 853169,
+   "compute_latency_ms_at_common_clock": 3.412676,
+   "compute_latency_ms_at_measured_clock": 3.4126509448078775,
+   "first_frame_run_cyc": 853171,
+   "first_frame_starve": 0,
+   "first_frame_cyc_frame": 853169,
+   "first_frame_cyc_stream": 124920,
+   "first_frame_cyc_core": 727271,
+   "first_frame_cyc_overlap": 0,
+   "first_frame_cyc_core_wait": 124917,
+   "first_frame_cyc_stream_wait": 535143,
+   "first_frame_cyc_fc": 966,
+   "first_frame_in_words": 14450,
+   "first_frame_in_stall": 643373,
+   "first_frame_stem_words": 6889,
+   "sustained_pattern_frames_per_s": 292.97946213970397,
+   "sustained_pattern_cycles_per_frame_incl_capture": 853288.6220705347,
+   "sustained_pattern_frames": 8938,
+   "sustained_pattern_clock_mhz": 249.99604154415442,
+   "sustained_replay_frames_per_s": 292.97549748256057,
+   "sustained_replay_cycles_per_frame_incl_capture": 853313.0340159272,
+   "sustained_replay_frames": 8941,
+   "sustained_replay_clock_mhz": 249.99981064916938,
+   "sustain8_cycles_per_frame_mean_incl_start_capture": 853691.9272460938,
+   "sustain8_cycles_per_frame_max_incl_start_capture": 853837.66875,
+   "sustain8_per_frame_cyc_frame_values": [
+    "853169"
+   ],
+   "sustain8_frames": 10240,
+   "post_restart_cyc_frame_mean_rs8": 907449.0625,
+   "post_restart_cyc_frame_max_rs8": 1013385,
+   "post_restart_cyc_frame_min_rs8": 853169.0,
+   "rs_sweep_distinct_post_restart_cycles": 7166,
+   "rs_sweep_clean_cyc_frame": 853169,
+   "host_end_to_end_us_median": 73687.5,
+   "host_end_to_end_us_p95": 75693.85,
+   "host_input_write_us_median": 70365.0,
+   "host_input_write_us_p95": 71969.95,
+   "host_wait_done_us_median": 985.5,
+   "host_wait_done_us_p95": 1174.4499999999998,
+   "host_result_read_us_median": 1929.5,
+   "host_result_read_us_p95": 2807.199999999999,
+   "host_input_write_MBps_median": 1.642862258581312,
+   "host_input_write_MBps_p95": 1.657125532353788,
+   "inject_gap0.25_stall0.0_cyc_frame_mean": 853453.71875,
+   "inject_gap0.0_stall0.25_cyc_frame_mean": 853170.53125,
+   "inject_gap0.25_stall0.25_cyc_frame_mean": 853453.28125,
+   "inject_gap0.5_stall0.5_cyc_frame_mean": 854024.375
+  }
+ },
+ "comparison": {
+  "measured_cycles_E": 757233,
+  "measured_cycles_D": 853169,
+  "measured_D_over_E": 1.126692840908941,
+  "measured_cycle_reduction": 0.11244665476593729,
+  "measured_speedup": 1.126692840908941,
+  "expected_D_over_E": 1.126693,
+  "cycles_equal_RTL_E": true,
+  "cycles_equal_RTL_D": true,
+  "common_clock_mhz": 250.0,
+  "latency_ms_E": 3.028932,
+  "latency_ms_D": 3.412676,
+  "latency_saving_ms": 0.383744
+ },
+ "double_buffer_resource_cost": {
+  "accelerator_E_minus_D": {
+   "m20k": 4.0,
+   "alm": -4.599999999999454,
+   "dsp": 0.0,
+   "registers": 229.0
+  },
+  "board_total_E_minus_D": {
+   "m20k": 4,
+   "alm": 4,
+   "dsp": 0,
+   "registers": 184
+  }
+ },
+ "correctness_overall_pass": true,
+ "expectations": {
+  "frozen_utc": "2026-12-09T23:20:35Z",
+  "status": "frozen before any Gate E build, programming or board run",
+  "rtl_cycles_idle_start": {
+   "eurosat_cf1_E": 757233,
+   "eurosat_cf1_D": 853169
+  },
+  "expected_D_over_E": 1.126693,
+  "expected_cycle_reduction_E_vs_D": 0.112447,
+  "expected_latency_ms_at_250": {
+   "eurosat_cf1_E": 3.028932,
+   "eurosat_cf1_D": 3.412676
+  },
+  "expected_latency_ms_at_225": {
+   "eurosat_cf1_E": 3.36548,
+   "eurosat_cf1_D": 3.791862222222222
+  },
+  "these_are_predictions": true,
+  "correctness_criterion": "every checked frame: complete logits, class and CRC equal to flow.quant.int_forward of the export; LOOP_MISMATCH = 0; ERR_* = 0; no ext_conflict bit",
+  "cycle_criterion": "reported as measured; a difference from the RTL value is a result, not a stop",
+  "clock_rule": "250 MHz for both; if either fails strict sign-off, both at 225 MHz",
+  "minimums_per_arm": {
+   "full_logit_frames": 1000,
+   "sustained_frames": 10000,
+   "controlled_restarts": 100,
+   "gap_stall_injection": "existing procedure (faults) plus 8-input injection"
+  }
+ }
+}

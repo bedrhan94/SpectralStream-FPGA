@@ -61,6 +61,7 @@ Stem variants: dense 3x3, filter-SVD (`fsvd<r>`: 3x3 to `r` channels, then 1x1) 
 | `models/exports/` | Integer exports (weights and layer metadata) of the six board-validated configurations |
 | `results/` | Result records (JSON) of accuracy, RTL, synthesis and board experiments |
 | `validation_r4/` | Separately registered validation of the frozen models (prospective synthesis, schedule ablation, arrival patterns, real-input packs, tile enumeration, Dioni baselines): code as run, protocol, compact records, verification tools |
+| `final_hardware_validation/` | Two registered hardware experiments: physical comparison of the single- and double-buffered stem schedules (EuroSAT-MS, 250 MHz) and a near-capacity test of the frozen memory model (NC1-NC8); protocols, compact records, scripts as run, re-derivation tool |
 | `verification/` | Smoke test |
 | `docs/` | Architecture, installation, datasets, reproduction, hardware, verification, results guide, protocols |
 
@@ -111,7 +112,8 @@ cat "$SATX_V3_ROOT/03_RTL/sim/m4/demo/hys_F_dense_f16_s10_e075_w4a6_full_tf4_ran
   memory, timing and cycles only. Real 176-band HyRANK windows of 64 x 64 and 128 x 128 pixels were executed in RTL
   simulation and synthesis with trained weights (`validation_r4/`), but no accuracy is defined for them.
 - **Timing.** Core-only compiles and board builds were made with Quartus Prime Pro 26.3 for one device. Board builds
-  ran at 250 MHz, except the 202-band synthetic build, which ran at 225 MHz.
+  ran at 250 MHz, except the 202-band synthetic build, which ran at 225 MHz. The near-capacity compiles of
+  `final_hardware_validation/` fit the device but were not timing-closed at a board clock and were not run on the board.
 - **Energy.** Quartus power-analyzer values in `results/hardware/` are estimates. Physical electrical measurements
   are not released: their instrument documentation is incomplete, so they remain provisional.
 - **Board correctness checks.** Most board frames were checked through a CRC-32 over all logits plus the class. A

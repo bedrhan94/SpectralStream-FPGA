@@ -1,0 +1,62 @@
+{
+ "type": "Gate E copy of the board flow; changes listed here only",
+ "copied_files_identical_before_edit": {
+  "rtl/bv_board_top.sv": true,
+  "rtl/bv_harness.sv": true,
+  "rtl/bv_harness_v1.sv": true,
+  "rtl/bv_sim_top.sv": true,
+  "rtl/bv_wiring.svh": true,
+  "scripts/bv_board.py": true,
+  "scripts/bv_build.py": true,
+  "scripts/bv_cifar_ref.py": true,
+  "scripts/bv_common.py": true,
+  "scripts/bv_lib.tcl": true,
+  "scripts/bv_pack.py": true,
+  "scripts/bv_provenance.py": true,
+  "scripts/bv_r1_campaign.py": true,
+  "scripts/bv_r1_report.py": true,
+  "scripts/bv_region_mask.py": true,
+  "scripts/bv_region_mask_r1.py": true,
+  "scripts/bv_report.py": true,
+  "scripts/bv_sim.py": true,
+  "scripts/bv_summary.py": true,
+  "scripts/bv_v1_manifest.py": true,
+  "scripts/bv_vectors.py": true,
+  "scripts/test_bv.py": true,
+  "tools/bv_quartus.sh": true
+ },
+ "files": {
+  "scripts/bv_common.py": {
+   "original_sha256": "dc1f297bad9f7e00ba9b8d6fc25be5ac844e3d95dd93fab02ae63779f18e0b2d",
+   "after_sha256": "8941fbf200000dbe3e95cee9d55de4030f311bae5af18b60ca267eca629e9d4a",
+   "diff": "--- 11_Board_Validation/scripts/bv_common.py\n+++ gate_e/scripts/bv_common.py\n@@ -1,5 +1,7 @@\n \"\"\"\n Shared definitions of the physical board validation (V3/11_Board_Validation).\n+GATE E COPY (V3/20_Final_Hardware_Validation/gate_e): BV points to the copy and CASES holds only the two Gate E\n+arms; everything else is unchanged.\n \n CASES is the representative set, fixed on 2026-12-02 before any board result existed, from configurations that are\n already RTL-verified and compiled with the frozen m4g RTL (owner instruction \u00a75). It was chosen by role, never by test\n@@ -25,7 +27,7 @@\n import numpy as np\n \n V3 = Path(os.environ.get(\"SATX_V3_ROOT\", Path(__file__).resolve().parents[2]))\n-BV = V3 / \"11_Board_Validation\"\n+BV = V3 / \"20_Final_Hardware_Validation/gate_e\"\n PAR = 8\n FROZEN_RTL = V3 / \"00_Freeze_M4G/rtl/m4g\"\n R1_RTL = V3 / \"03_RTL/m4g_r1\"  # maintenance revision (restart fix), owner authorization 2026-12-02\n@@ -34,27 +36,16 @@\n HARNESS_RTL = [\"bv_harness.sv\", \"bv_wiring.svh\"]\n \n CASES = {\n-    \"eurosat_cf1\": {\"pack\": \"03_RTL/sim/m4/m4g/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat_tile_tf8\",\n-                    \"dataset\": \"eurosat_ms_perband_mse6_b6\", \"env\": \"cdx\", \"ibuf_aw\": 14,\n-                    \"role\": \"EuroSAT-MS CF1 (fsvd8 stem, per-band 6-bit input, W4A6 QAT), 4 tiles\"},\n-    \"so2sat_F\": {\"pack\": \"03_RTL/sim/m4/m4g/s1_F_f16_s0_w4a6_qat_full_tf8\", \"dataset\": \"so2sat_global_max_b8\",\n-                 \"env\": \"v3x\", \"ibuf_aw\": 11, \"role\": \"So2Sat S1 F dense W4A6 reference\"},\n-    \"hyrank_K2\": {\"pack\": \"03_RTL/sim/m4/m4g_hyr/hys_F_dense_f16_s10_e075_w4a6_full_tf4\",\n-                  \"dataset\": \"hyrank_global_max_b8\", \"env\": \"v3x\", \"ibuf_aw\": 13,\n-                  \"role\": \"HyRANK 176-band dense W4A6 reference (K2)\"},\n-    \"hyrank_K5\": {\"pack\": \"03_RTL/sim/m4/m4g_hyr/hys_Xp_fsvd8_f16_s10_e075_w4a6_full_tf4\",\n-                  \"dataset\": \"hyrank_perband_mse6_b6\", \"env\": \"v3x\", \"ibuf_aw\": 13,\n-                  \"role\": \"HyRANK filter-SVD rank 8 stem, per-band 6-bit (K5)\"},\n-    \"hyrank_K6\": {\"pack\": \"03_RTL/sim/m4/m4g_hyr/hys_Xp_pw16_f16_s10_e075_w4a6_full_tf4\",\n-                  \"dataset\": \"hyrank_perband_mse6_b6\", \"env\": \"v3x\", \"ibuf_aw\": 13,\n-                  \"role\": \"HyRANK pointwise-first 16 stem, per-band 6-bit (K6)\"},\n-    \"hyrank_K1\": {\"pack\": \"03_RTL/sim/m4/m4g_hyr/hys_F_dense_f16_s10_e075_w8a8_full_tf4\",\n-                  \"dataset\": \"hyrank_global_max_b8\", \"env\": \"v3x\", \"ibuf_aw\": 13,\n-                  \"role\": \"HyRANK dense W8A8 (K1, 8-bit representative)\"},\n-    \"syn202\": {\"pack\": \"03_RTL/sim/m4/m4g/syn_202x128_dense_b8_tile_tf8\", \"dataset\": None, \"env\": \"v3x\",\n-               \"ibuf_aw\": 11, \"role\": \"synthetic 202 x 128 x 128, dense stem, 16 tiles (scalability, no accuracy)\"},\n+    # Gate E (owner authorization 2026-12-10): the R4 E3 EuroSAT-MS CF1 packs, arm E (two stem buffers) and arm D (one\n+    # stem buffer); same export, weights, input, geometry (tile mode, tf 8, 4 tiles) and m4g_r1 RTL\n+    \"eurosat_cf1_E\": {\"pack\": \"18_R4_Final_Scientific_Validation/sims/e3/e3_eur_E\", \"dataset\": \"eurosat_ms_perband_mse6_b6\",\n+                      \"env\": \"cdx\", \"ibuf_aw\": 14, \"r4_m4_json_sha256\": \"8f89740d2b07ee35a623df98743f6f0dd6d000df9e1e4fbceecfa538837b0c4b\",\n+                      \"role\": \"Gate E arm E: EuroSAT-MS CF1 (fsvd8 stem, per-band 6-bit input, W4A6 QAT), 2 stem buffers\"},\n+    \"eurosat_cf1_D\": {\"pack\": \"18_R4_Final_Scientific_Validation/sims/e3/e3_eur_D\", \"dataset\": \"eurosat_ms_perband_mse6_b6\",\n+                      \"env\": \"cdx\", \"ibuf_aw\": 14, \"r4_m4_json_sha256\": \"334deab1acb450005f8ba3f6159b9d056847a9b5c90d4d49acc9df23ca9a678f\",\n+                      \"role\": \"Gate E arm D: EuroSAT-MS CF1 (fsvd8 stem, per-band 6-bit input, W4A6 QAT), 1 stem buffer\"},\n }\n-ORDER = [\"hyrank_K2\", \"hyrank_K5\", \"hyrank_K6\", \"hyrank_K1\", \"so2sat_F\", \"eurosat_cf1\", \"syn202\"]\n+ORDER = [\"eurosat_cf1_E\", \"eurosat_cf1_D\"]\n \n # harness address map (rtl/bv_harness.sv)\n CSR = {\"ID\": 0, \"CTRL\": 1, \"MODE\": 2, \"REPLAY_LEN\": 3, \"KEY_LO\": 4, \"KEY_HI\": 5, \"STATUS\": 6, \"SCRATCH\": 7,\n"
+  },
+  "scripts/bv_sim.py": {
+   "original_sha256": "c97b40a65dec7fff2644c78b6a6b66094f13193e9978bbf1d919dcf92e94c703",
+   "after_sha256": "6902c7f3738cd5f238d3b087603a7963a71cf6a40d4b38b3d8f790ecb978ffe7",
+   "diff": "--- 11_Board_Validation/scripts/bv_sim.py\n+++ gate_e/scripts/bv_sim.py\n@@ -15,7 +15,7 @@\n \n HERE = Path(__file__).resolve().parent\n sys.path.insert(0, str(HERE))\n-from bv_common import BV, CASES, FROZEN_RTL, M4G_RTL, m4_rtl_files, pack_dir, sha  # noqa: E402\n+from bv_common import BV, CASES, FROZEN_RTL, M4G_RTL, REVS, m4_rtl_files, pack_dir, sha  # noqa: E402\n from cocotb_tools.runner import get_results, get_runner  # noqa: E402\n \n ALL = [\"stream\", \"auto_stream\", \"replay\", \"inject\", \"pattern\", \"restart\", \"reset\", \"loop_restart\", \"malformed\", \"rs\"]\n@@ -30,7 +30,7 @@\n     out.mkdir(parents=True)\n     t0 = time.time()\n     for f in M4G_RTL:\n-        assert sha(p / \"src\" / f) == sha(FROZEN_RTL / f), f\"{f} differs from the m4g freeze\"\n+        assert sha(p / \"src\" / f) == sha(REVS[rev] / f), f\"{f} differs from {rev}\"  # Gate E: packs hold m4g_r1\n     srcs = m4_rtl_files(case, rev) + [p / \"m4_pack.sv\", BV / \"rtl/bv_harness.sv\", BV / \"rtl/bv_sim_top.sv\"]\n     hashes = {os.path.relpath(s, BV.parent): sha(s) for s in srcs + [BV / \"rtl/bv_wiring.svh\", p / \"bv_cfg.svh\"]}\n     cfg = {\"case\": case, \"rev\": rev, \"tests\": tests, \"n_stream\": n_stream, \"report\": str(out / \"report.json\"),\n"
+  },
+  "scripts/bv_build.py": {
+   "original_sha256": "eac1f07b3652d860681071cee4aa53f385b4551682e2da09a71dd4a4f857ac54",
+   "after_sha256": "dec9aea34d095950176c235aebd45ac744115a58fab3ceb5ef1540556c2ce39f",
+   "diff": "--- 11_Board_Validation/scripts/bv_build.py\n+++ gate_e/scripts/bv_build.py\n@@ -24,7 +24,7 @@\n \n HERE = Path(__file__).resolve().parent\n sys.path.insert(0, str(HERE))\n-from bv_common import BV, CASES, FROZEN_RTL, M4G_RTL, V3, m4_rtl_files, pack_dir, sha  # noqa: E402\n+from bv_common import BV, CASES, FROZEN_RTL, M4G_RTL, REVS, V3, m4_rtl_files, pack_dir, sha  # noqa: E402\n \n sys.path.insert(0, str(V3 / \"03_RTL\"))\n from quartus_timing import TimingParseError, _table, fit_summary, parse_sta  # noqa: E402\n@@ -114,7 +114,7 @@\n     (src / \"rom\").mkdir(parents=True)\n     (src / \"pattern\").mkdir()\n     for f in M4G_RTL:\n-        assert sha(p / \"src\" / f) == sha(FROZEN_RTL / f), f\"{f} differs from the m4g freeze\"\n+        assert sha(p / \"src\" / f) == sha(REVS[rev] / f), f\"{f} differs from {rev}\"  # Gate E: packs hold m4g_r1\n     for f in m4_rtl_files(case, rev):\n         shutil.copy(f, src / f.name)\n     for f in (p / \"rom\").glob(\"*\"):\n"
+  }
+ },
+ "unchanged": {
+  "rtl/bv_harness.sv": "5ab30e02c3f9765f294d08ea774a2b885f15616a2cd6181fae57f25ba0e40bb1",
+  "rtl/bv_wiring.svh": "bf623d7a9901ea6a56721c7fac4aaa9a0776539b7192a25a9dedbef5043728f1",
+  "rtl/bv_board_top.sv": "6ec961d96cb0eeca25c0f9d11a646b302c84327bec462a2cedc2a06c3e1ff7fb",
+  "rtl/bv_sim_top.sv": "94b370fd8b2119306daafe7c558fb1beaf2e638fb9408f3da40b8e20718f7d66",
+  "scripts/bv_board.py": "a7cdf0cec96e79707e02e467a5cf27ec114924faef98ce7fb97705555f058704",
+  "scripts/test_bv.py": "0d3069c525fcd03950a570ab204ebba13cde41772a0e05d909faffa37f745041",
+  "scripts/bv_lib.tcl": "9aad63322b171b637d10ebf53dd59b4afabaca6b86ffdbf10971e626a9678dca",
+  "tools/bv_quartus.sh": "8566e23ece9ff3a4b441da28f498b540457e4c9423bfc604e908904d84f9f9dc"
+ },
+ "new_scripts": [
+  "scripts/ge_pack.py",
+  "scripts/ge_vectors.py",
+  "scripts/ge_board.py",
+  "scripts/ge_analyze.py"
+ ],
+ "utc": "2026-12-09T23:12:56Z"
+}

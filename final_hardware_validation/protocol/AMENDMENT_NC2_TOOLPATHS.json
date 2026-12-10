@@ -1,0 +1,47 @@
+{
+ "amendment": "NC-2",
+ "type": "tool-path change only (as R4 Amendment 1)",
+ "copy_identical_files": 36,
+ "files": {
+  "code/quartus_m4_r4.py": {
+   "before_sha256": "fdbb311eccc2971ad68590e1b1f27eab09520394d29f430da8f135bb74451e4a",
+   "after_sha256": "0ed1e8e85cbeea9e4f1b580dcc055381fb5a4444d5805ba6cc2c4140cfc9ee90",
+   "r4_original_sha256": "fdbb311eccc2971ad68590e1b1f27eab09520394d29f430da8f135bb74451e4a",
+   "diff": "--- R4/quartus_m4_r4.py\n+++ NC/quartus_m4_r4.py\n@@ -28,12 +28,12 @@\n \n HERE = Path(os.environ[\"SATX_V3_ROOT\"]) / \"03_RTL\" / \"m4g_r1\"\n V3 = HERE.parents[1]\n-BIN = V3 / \"18_R4_Final_Scientific_Validation/code/qbin/quartus/bin\"  # Amendment 1: R4 wrapper copy (allowed directory 18_/quartus)\n+BIN = V3 / \"20_Final_Hardware_Validation/near_capacity/code/qbin/quartus/bin\"  # Amendment 1: R4 wrapper copy (allowed directory 18_/quartus)\n sys.path.insert(0, str(HERE.parent))\n from quartus_timing import TimingParseError, fit_summary, parse_sta  # noqa: E402\n \n DEVICE = \"A3CZ135BB18AE7S\"\n-R4 = V3 / \"18_R4_Final_Scientific_Validation\"\n+R4 = V3 / \"20_Final_Hardware_Validation/near_capacity\"\n DEST = R4 / \"results/quartus_r4.json\"\n RTL = [\"stream_conv_v4.sv\", \"net_core_m4.sv\", \"m4_head.sv\", \"m4_top.sv\"]\n PORTS = [\"rst_n\", \"start_frame\", \"in_valid\", \"in_ready\", \"in_data[*]\", \"dbg_stall\", \"busy\", \"done\", \"cls[*]\",\n"
+  },
+  "code/qbin/quartus_wsl_r4.sh": {
+   "before_sha256": "a8dd73d8b2b241f21841faffb7a4180ebe6c60bc74b502a9e4bb4b27dce1c6ea",
+   "after_sha256": "757e471c73babf3df50b2c4873c85d979fd9d304e89f5f84fb6a593f4887e7a7",
+   "r4_original_sha256": "a8dd73d8b2b241f21841faffb7a4180ebe6c60bc74b502a9e4bb4b27dce1c6ea",
+   "diff": "--- R4/qbin/quartus_wsl_r4.sh\n+++ NC/qbin/quartus_wsl_r4.sh\n@@ -15,7 +15,7 @@\n SATX=$SATX  # R4 copy: fixed root\n BASE=$HOME/.local/opt/quartus_wsl\n LOCK=\"$SATX/.cache/quartus_sync.lock\"\n-BIN=\"$SATX/10_Spectral_CoDesign/V3/18_R4_Final_Scientific_Validation/code/qbin/quartus/bin\"  # R4\n+BIN=\"$SATX/10_Spectral_CoDesign/V3/20_Final_Hardware_Validation/near_capacity/code/qbin/quartus/bin\"  # R4\n \n if [[ $(basename \"$0\") == quartus_wsl_r4.sh ]]; then\n     [[ ${1:-} == install ]] || { sed -n '2,12p' \"$0\"; exit 2; }\n@@ -29,7 +29,7 @@\n tool=$(basename \"$0\")\n exe=\"$(<\"$BASE/win_root\")\\\\quartus\\\\bin64\\\\$tool.exe\"\n [[ -f $(wslpath -u \"$exe\") ]] || { echo \"quartus_wsl_satx: $exe not found\" >&2; exit 127; }\n-[[ $PWD == \"$SATX\"/10_Spectral_CoDesign/V3/18_R4_Final_Scientific_Validation/quartus/* ]] || { echo \"quartus_wsl_r4: run inside 18_R4_Final_Scientific_Validation/quartus/\" >&2; exit 2; }  # R4\n+[[ $PWD == \"$SATX\"/10_Spectral_CoDesign/V3/20_Final_Hardware_Validation/near_capacity/quartus/* ]] || { echo \"quartus_wsl_r4 (NC copy): run inside 20_Final_Hardware_Validation/near_capacity/quartus/\" >&2; exit 2; }  # R4\n mirror=/mnt/c$PWD\n (\n     flock 9\n"
+  },
+  "code/r4_env.sh": {
+   "before_sha256": "06c761d6b12966df9750698a16d74bda0061c05452169077f724157db9d3adef",
+   "after_sha256": "e0c1b029e70787d6952b1f7b66deca51e19606d1fc90de54817c48471f5051df",
+   "r4_original_sha256": "06c761d6b12966df9750698a16d74bda0061c05452169077f724157db9d3adef",
+   "diff": "--- R4/r4_env.sh\n+++ NC/r4_env.sh\n@@ -1,10 +1,10 @@\n # R4 environment: V3 environment plus R4 roots. Everything R4 writes goes under 18_R4_Final_Scientific_Validation.\n source $SATX/scripts/env.sh >/dev/null\n source $V3/scripts/v3_env.sh\n-export R4_ROOT=\"$SATX_V3_ROOT/18_R4_Final_Scientific_Validation\"\n+export R4_ROOT=\"$SATX_V3_ROOT/20_Final_Hardware_Validation/near_capacity\"\n export SATX_EXP_ROOT=\"$R4_ROOT/train/experiments\"\n export SATX_CKPT_ROOT=\"$R4_ROOT/train/checkpoints\"\n export SATX_EXPORT_ROOT=\"$R4_ROOT/exports\"\n export SATX_JOB_LOGS=\"$R4_ROOT/logs\"\n export SATX_UNIT_PREFIX=\"satx-r4-\"\n-export PYTHONPATH=\"$R4_ROOT/code:$R4_ROOT/.pylib:$PYTHONPATH\"\n+export PYTHONPATH=\"$R4_ROOT/code:$SATX_V3_ROOT/18_R4_Final_Scientific_Validation/.pylib:$PYTHONPATH\"  # NC-2: R4 .pylib read-only\n"
+  },
+  "code/r4x": {
+   "before_sha256": "2de79d81db60e3383d873a240c6450318d3c011029e4baf32e9e3cf3092198ba",
+   "after_sha256": "a01d1deb45efeef64e4d7638b7536b6c67790efe2137361db3aed12dbc31065f",
+   "r4_original_sha256": "2de79d81db60e3383d873a240c6450318d3c011029e4baf32e9e3cf3092198ba",
+   "diff": "--- R4/r4x\n+++ NC/r4x\n@@ -1,6 +1,6 @@\n #!/usr/bin/env bash\n # R4 dispatcher:  r4x py <script> [args]  |  r4x sh <script> [args]\n-source $V3/18_R4_Final_Scientific_Validation/code/r4_env.sh\n+source $V3/20_Final_Hardware_Validation/near_capacity/code/r4_env.sh\n cmd=${1:-}; shift || true\n case $cmd in\n   py) exec \"$SATX_PY\" \"$@\" ;;\n"
+  }
+ },
+ "unchanged_chain_files": {
+  "predict_r4.py": "2fc465343905a1e5be46b2a0618bfcc237b9ee321994993b9b89a45eae7cff9b",
+  "frozen_models/analytical_model.py": "af93ff9fb6f4bda1338e279fa98280d9eec6898dee5792b48adc84eb5b58b035",
+  "frozen_models/hw_cost_model_r2.py": "acbd378b02c325f3c19cb681e42c3de65ce5d40e92678bec6345a47b3694523b",
+  "frozen_models/r2_cycle_model.py": "2e4076dfb32c3a8f79ee3294d4c374b7b49e3ad8b754a324d56af91f78b1c49d",
+  "frozen_models/fitrpt.py": "35e91e15f154991da6340d30bccd0a2cf69dbd200b4e86b113844623c25e8925",
+  "build_set.py": "a5c9d93c9a6a554a6644d9f122703e1f1b8ca85478375b0708e60eca59888ac1",
+  "netgen_m4_r4.py": "901a02439e07e4c4d9850d40a842d2674097383ba8c9083b35d9e46629a8a00d",
+  "regeom_r4.py": "0382ca6ba570b5098579d1d15bf65a10f14fd71b0f40599abab4bbb583bb05a4",
+  "run_m4_r4.py": "805c53ab8fdea4de04c6eea4eede14fb2b229fe4057113c1036ee03dedc208c1",
+  "test_m4_r4.py": "8b4cbaaa348a3761f46f93933b5fce09e2ce3025b6eec18b1dcc23fee8ee79b3",
+  "m4_tb_r4.sv": "e6304a2abc993fe3e122c70a120742636e79a367896cafbffa8e2c7e14333626",
+  "eval_memory.py": "137fc1a83d1a499568924effacc15b87c2d72d48b959db8616c6c6da7df59510",
+  "tile_enum_r4.py": "68621d747bf360dc16017e27334d8af124cbe34f8a49d5e08f0be645de3d6940"
+ },
+ "utc": "2026-12-09T23:12:07Z"
+}

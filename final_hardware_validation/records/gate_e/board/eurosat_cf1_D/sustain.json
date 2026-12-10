@@ -1,0 +1,51 @@
+{
+ "case": "eurosat_cf1_D",
+ "experiment": "sustain",
+ "rev": "m4g_r1",
+ "utc": "2026-12-09T23:52:39Z",
+ "tag": "r1_250MHz_s1",
+ "seconds_per_loop": 30,
+ "session_seconds": 72.17,
+ "rc": 0,
+ "loops": [
+  {
+   "source": "PATTERN",
+   "frames_in_window": 8790,
+   "window_s_host": 30.002103,
+   "window_s_fpga": 30.002102999999998,
+   "frames_per_s": 292.97946213970397,
+   "cycles_per_frame_incl_capture": 853288.6220705347,
+   "cyc_frame": 853169,
+   "run_cyc": 853171,
+   "frames_started": 8938,
+   "frames_done": 8938,
+   "restarts": 0,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "clock_mhz_measured": 249.99604154415442,
+   "pass": true
+  },
+  {
+   "source": "REPLAY",
+   "frames_in_window": 8790,
+   "window_s_host": 30.002509,
+   "window_s_fpga": 30.002509,
+   "frames_per_s": 292.97549748256057,
+   "cycles_per_frame_incl_capture": 853313.0340159272,
+   "cyc_frame": 853169,
+   "run_cyc": 853171,
+   "frames_started": 8941,
+   "frames_done": 8941,
+   "restarts": 0,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "clock_mhz_measured": 249.99981064916938,
+   "pass": true
+  }
+ ],
+ "pass": true
+}

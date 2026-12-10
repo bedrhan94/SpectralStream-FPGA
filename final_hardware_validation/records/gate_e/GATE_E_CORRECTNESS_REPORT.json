@@ -1,0 +1,438 @@
+{
+ "eurosat_cf1_E": {
+  "experiments": {
+   "link": {
+    "present": true,
+    "pass": true,
+    "id": "0xb0a20002",
+    "build_id_ok": true
+   },
+   "replay": {
+    "present": true,
+    "pass": true,
+    "frames": 200,
+    "full_logit_frames": 12,
+    "region3_mask": {
+     "case": "eurosat_cf1_E",
+     "s_words": 3698,
+     "written_in_frame": 3569,
+     "never_written": 129,
+     "differ_total": 129,
+     "differ_in_written": 0,
+     "differ_in_never_written": 129,
+     "rule": "as 11_Board_Validation/scripts/bv_region_mask_r1.py: words a frame never writes keep earlier content"
+    },
+    "errors_end": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "full8": {
+    "present": true,
+    "pass": true,
+    "frames": 1024,
+    "mismatches": 0,
+    "distinct_inputs": 8
+   },
+   "e2e8": {
+    "present": true,
+    "pass": true,
+    "frames": 128,
+    "mismatches": 0
+   },
+   "sustain8": {
+    "present": true,
+    "pass": true,
+    "frames": 10240,
+    "mismatches": 0,
+    "conflict_bits": 0
+   },
+   "sustain": {
+    "present": true,
+    "pass": true,
+    "frames": 20144,
+    "loop_mismatch": [
+     0,
+     0
+    ],
+    "note": "free-running CONT loops (PATTERN key 1, REPLAY input 0): first frame checked against the host reference, every later frame on chip against the first (LOOP_MISMATCH)"
+   },
+   "rs8": {
+    "present": true,
+    "pass": true,
+    "events": 128,
+    "interrupted": 128,
+    "mismatches": 0
+   },
+   "rs_sweep": {
+    "present": true,
+    "pass": true,
+    "events": 10000,
+    "mismatches": 0,
+    "interrupted": 10000,
+    "missed": 0
+   },
+   "restart": {
+    "present": true,
+    "pass": true,
+    "loops": [
+     {
+      "source": "PATTERN",
+      "host_starts": 200,
+      "host_resets": 20,
+      "frames_done": 373,
+      "restarts_counted": 200,
+      "loop_mismatch": 0
+     },
+     {
+      "source": "REPLAY",
+      "host_starts": 200,
+      "host_resets": 0,
+      "frames_done": 132,
+      "restarts_counted": 200,
+      "loop_mismatch": 0
+     }
+    ]
+   },
+   "inject8": {
+    "present": true,
+    "pass": true,
+    "frames": 128,
+    "mismatches": 0
+   },
+   "faults": {
+    "present": true,
+    "pass": true,
+    "checks": {
+     "high_word_without_low": true,
+     "low_word_twice": true,
+     "overflow_watchdog": true,
+     "unmapped_and_read_only": true,
+     "busy_region_read_and_mode_write": true,
+     "replay_underrun_detected": true,
+     "gap_stall_injection": true
+    },
+    "gap_stall_frames": 20
+   },
+   "pattern": {
+    "present": true,
+    "pass": true,
+    "frames": 4,
+    "stem_region": {
+     "words": 3569,
+     "mismatches": 0,
+     "rule": "final writer"
+    }
+   }
+  },
+  "totals": {
+   "full_logit_frames": 1444,
+   "crc_class_frames": 20440,
+   "sustained_frames": 30384,
+   "controlled_restarts": 10128,
+   "host_timed_restart_events": 420,
+   "injected_frames": 148,
+   "mismatches": 0
+  },
+  "suite": {
+   "case": "eurosat_cf1_E",
+   "tag": "r1_250MHz_s1",
+   "start_utc": "2026-12-09T23:44:30Z",
+   "steps": [
+    {
+     "step": "program",
+     "pass": true,
+     "seconds": 3.4
+    },
+    {
+     "step": "link",
+     "pass": true,
+     "seconds": 31.3
+    },
+    {
+     "step": "replay",
+     "pass": true,
+     "seconds": 10.6
+    },
+    {
+     "step": "full8",
+     "pass": true,
+     "seconds": 12.1
+    },
+    {
+     "step": "e2e8",
+     "pass": true,
+     "seconds": 19.0
+    },
+    {
+     "step": "sustain8",
+     "pass": true,
+     "seconds": 40.6
+    },
+    {
+     "step": "sustain",
+     "pass": true,
+     "seconds": 69.2
+    },
+    {
+     "step": "rs8",
+     "pass": true,
+     "seconds": 10.5
+    },
+    {
+     "step": "rs_sweep",
+     "pass": true,
+     "seconds": 55.6
+    },
+    {
+     "step": "restart",
+     "pass": true,
+     "seconds": 9.3
+    },
+    {
+     "step": "inject8",
+     "pass": true,
+     "seconds": 12.0
+    },
+    {
+     "step": "faults",
+     "pass": true,
+     "seconds": 10.3
+    },
+    {
+     "step": "pattern",
+     "pass": true,
+     "seconds": 8.9
+    }
+   ],
+   "end_utc": "2026-12-09T23:49:23Z",
+   "completed": true
+  },
+  "all_present_experiments_pass": true,
+  "suite_completed": true,
+  "distinct_reference_inputs": 8,
+  "pattern_diagnostic_images": 4
+ },
+ "eurosat_cf1_D": {
+  "experiments": {
+   "link": {
+    "present": true,
+    "pass": true,
+    "id": "0xb0a20002",
+    "build_id_ok": true
+   },
+   "replay": {
+    "present": true,
+    "pass": true,
+    "frames": 200,
+    "full_logit_frames": 12,
+    "region3_mask": {
+     "case": "eurosat_cf1_D",
+     "s_words": 1849,
+     "written_in_frame": 1849,
+     "never_written": 0,
+     "differ_total": 0,
+     "differ_in_written": 0,
+     "differ_in_never_written": 0,
+     "rule": "as 11_Board_Validation/scripts/bv_region_mask_r1.py: words a frame never writes keep earlier content"
+    },
+    "errors_end": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "full8": {
+    "present": true,
+    "pass": true,
+    "frames": 1024,
+    "mismatches": 0,
+    "distinct_inputs": 8
+   },
+   "e2e8": {
+    "present": true,
+    "pass": true,
+    "frames": 128,
+    "mismatches": 0
+   },
+   "sustain8": {
+    "present": true,
+    "pass": true,
+    "frames": 10240,
+    "mismatches": 0,
+    "conflict_bits": 0
+   },
+   "sustain": {
+    "present": true,
+    "pass": true,
+    "frames": 17879,
+    "loop_mismatch": [
+     0,
+     0
+    ],
+    "note": "free-running CONT loops (PATTERN key 1, REPLAY input 0): first frame checked against the host reference, every later frame on chip against the first (LOOP_MISMATCH)"
+   },
+   "rs8": {
+    "present": true,
+    "pass": true,
+    "events": 128,
+    "interrupted": 128,
+    "mismatches": 0
+   },
+   "rs_sweep": {
+    "present": true,
+    "pass": true,
+    "events": 10000,
+    "mismatches": 0,
+    "interrupted": 10000,
+    "missed": 0
+   },
+   "restart": {
+    "present": true,
+    "pass": true,
+    "loops": [
+     {
+      "source": "PATTERN",
+      "host_starts": 200,
+      "host_resets": 20,
+      "frames_done": 722,
+      "restarts_counted": 200,
+      "loop_mismatch": 0
+     },
+     {
+      "source": "REPLAY",
+      "host_starts": 200,
+      "host_resets": 0,
+      "frames_done": 111,
+      "restarts_counted": 200,
+      "loop_mismatch": 0
+     }
+    ]
+   },
+   "inject8": {
+    "present": true,
+    "pass": true,
+    "frames": 128,
+    "mismatches": 0
+   },
+   "faults": {
+    "present": true,
+    "pass": true,
+    "checks": {
+     "high_word_without_low": true,
+     "low_word_twice": true,
+     "overflow_watchdog": true,
+     "unmapped_and_read_only": true,
+     "busy_region_read_and_mode_write": true,
+     "replay_underrun_detected": true,
+     "gap_stall_injection": true
+    },
+    "gap_stall_frames": 20
+   },
+   "pattern": {
+    "present": true,
+    "pass": true,
+    "frames": 4,
+    "stem_region": {
+     "words": 1849,
+     "mismatches": 0,
+     "rule": "final writer"
+    }
+   }
+  },
+  "totals": {
+   "full_logit_frames": 1444,
+   "crc_class_frames": 20440,
+   "sustained_frames": 28119,
+   "controlled_restarts": 10128,
+   "host_timed_restart_events": 420,
+   "injected_frames": 148,
+   "mismatches": 0
+  },
+  "suite": {
+   "case": "eurosat_cf1_D",
+   "tag": "r1_250MHz_s1",
+   "start_utc": "2026-12-09T23:49:26Z",
+   "steps": [
+    {
+     "step": "program",
+     "pass": true,
+     "seconds": 6.2
+    },
+    {
+     "step": "link",
+     "pass": true,
+     "seconds": 29.4
+    },
+    {
+     "step": "replay",
+     "pass": true,
+     "seconds": 10.6
+    },
+    {
+     "step": "full8",
+     "pass": true,
+     "seconds": 12.7
+    },
+    {
+     "step": "e2e8",
+     "pass": true,
+     "seconds": 19.3
+    },
+    {
+     "step": "sustain8",
+     "pass": true,
+     "seconds": 42.2
+    },
+    {
+     "step": "sustain",
+     "pass": true,
+     "seconds": 72.2
+    },
+    {
+     "step": "rs8",
+     "pass": true,
+     "seconds": 7.8
+    },
+    {
+     "step": "rs_sweep",
+     "pass": true,
+     "seconds": 61.6
+    },
+    {
+     "step": "restart",
+     "pass": true,
+     "seconds": 13.9
+    },
+    {
+     "step": "inject8",
+     "pass": true,
+     "seconds": 12.0
+    },
+    {
+     "step": "faults",
+     "pass": true,
+     "seconds": 7.7
+    },
+    {
+     "step": "pattern",
+     "pass": true,
+     "seconds": 8.6
+    }
+   ],
+   "end_utc": "2026-12-09T23:54:30Z",
+   "completed": true
+  },
+  "all_present_experiments_pass": true,
+  "suite_completed": true,
+  "distinct_reference_inputs": 8,
+  "pattern_diagnostic_images": 4
+ },
+ "overall_pass": true,
+ "note": "Repeated executions of the same 8 validation inputs are hardware executions, not independent classification samples; no test data and no labels were used."
+}

@@ -1,0 +1,32 @@
+{
+ "rule": "250 MHz for both; if either fails strict sign-off, both at 225 MHz; compare only at a common clock",
+ "attempts": {
+  "250": {
+   "eurosat_cf1_E": {
+    "tag": "r1_250MHz_s1",
+    "compile_ok": true,
+    "compile_sec": 377,
+    "restricted_fmax_mhz": 262.26,
+    "reportable_fmax_mhz": 262.26,
+    "timing_limit": "setup",
+    "signoff_ok": true,
+    "sof_sha256": "265e90ad05747018cdba4480e9d65544b6229e031d93b44676f45858f1bdfe04",
+    "worst_slack_ns": 0.002
+   },
+   "eurosat_cf1_D": {
+    "tag": "r1_250MHz_s1",
+    "compile_ok": true,
+    "compile_sec": 344,
+    "restricted_fmax_mhz": 260.69,
+    "reportable_fmax_mhz": 260.6882168925965,
+    "timing_limit": "setup",
+    "signoff_ok": true,
+    "sof_sha256": "e0ec25ae8a339ee6be17fdaeffbd911cba5d178fe69c81231ee8e43ede95e274",
+    "worst_slack_ns": 0.0
+   }
+  }
+ },
+ "common_clock_mhz": 250.0,
+ "tag": "r1_250MHz_s1",
+ "utc": "2026-12-09T23:44:25Z"
+}

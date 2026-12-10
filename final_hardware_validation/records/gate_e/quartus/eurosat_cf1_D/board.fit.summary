@@ -1,0 +1,17 @@
+Fitter Status : Successful - Thu Dec 10 02:43:55 2026
+Quartus Prime Version : 26.3.0 Build 114 10/14/2026 SC Pro Edition
+Revision Name : board
+Top-level Entity Name : board_top
+Family : Agilex 3
+Device : A3CZ135BB18AE7S
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Logic utilization (in ALMs) : 9,365 / 45,800 ( 20 % )
+Total dedicated logic registers : 21188
+Total pins : 3 / 208 ( 1 % )
+Total block memory bits : 2,228,430 / 7,229,440 ( 31 % )
+Total RAM Blocks : 132 / 353 ( 37 % )
+Total DSP Blocks : 18 / 184 ( 10 % )
+Total HSSI HPS : 0 / 1 ( 0 % )
+Total PLLs : 1 / 11 ( 9 % )

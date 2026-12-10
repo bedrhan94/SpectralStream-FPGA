@@ -1,0 +1,81 @@
+{
+ "device_m20k": 353,
+ "predicted_feasible_rule": "point prediction <= 353",
+ "matrix_over_interpretable_outcomes": {
+  "predicted_feasible": {
+   "fit": 4,
+   "memory_infeasible": 0
+  },
+  "predicted_infeasible": {
+   "fit": 1,
+   "memory_infeasible": 3
+  }
+ },
+ "interpretable": [
+  "NC1",
+  "NC2",
+  "NC3",
+  "NC4",
+  "NC5",
+  "NC6",
+  "NC7",
+  "NC8"
+ ],
+ "excluded_not_interpretable": {},
+ "feasibility_correct": 7,
+ "n_interpretable": 8,
+ "conservative_misclassifications": [
+  "NC6"
+ ],
+ "unsafe_misclassifications": [],
+ "per_configuration": {
+  "NC1": {
+   "pred_point": 353,
+   "pred_feasible": true,
+   "outcome": "fit",
+   "measured_or_required": 353
+  },
+  "NC2": {
+   "pred_point": 351,
+   "pred_feasible": true,
+   "outcome": "fit",
+   "measured_or_required": 351
+  },
+  "NC3": {
+   "pred_point": 350,
+   "pred_feasible": true,
+   "outcome": "fit",
+   "measured_or_required": 350
+  },
+  "NC4": {
+   "pred_point": 347,
+   "pred_feasible": true,
+   "outcome": "fit",
+   "measured_or_required": 340
+  },
+  "NC5": {
+   "pred_point": 354,
+   "pred_feasible": false,
+   "outcome": "memory_infeasible",
+   "measured_or_required": 354
+  },
+  "NC6": {
+   "pred_point": 358,
+   "pred_feasible": false,
+   "outcome": "fit",
+   "measured_or_required": 349
+  },
+  "NC7": {
+   "pred_point": 359,
+   "pred_feasible": false,
+   "outcome": "memory_infeasible",
+   "measured_or_required": 359
+  },
+  "NC8": {
+   "pred_point": 360,
+   "pred_feasible": false,
+   "outcome": "memory_infeasible",
+   "measured_or_required": 360
+  }
+ }
+}

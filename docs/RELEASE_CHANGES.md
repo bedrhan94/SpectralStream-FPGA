@@ -1,7 +1,9 @@
 # Changes relative to the code as it was run
 
 The separately registered R4 validation (`validation_r4/`) documents its own path placeholders and literal
-patches in [validation_r4/PROVENANCE.md](../validation_r4/PROVENANCE.md).
+patches in [validation_r4/PROVENANCE.md](../validation_r4/PROVENANCE.md). The final hardware experiments
+(`final_hardware_validation/`) do the same in
+[final_hardware_validation/PROVENANCE.md](../final_hardware_validation/PROVENANCE.md).
 
 The code in this repository was copied from the research workspace. The only edits are the path settings
 below, which point code locations to the release layout (output locations stay in the work tree, see

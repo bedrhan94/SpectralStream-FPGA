@@ -1,0 +1,10 @@
+{
+ "amendment": "NC-1",
+ "frozen_utc": "2026-12-09T23:11:36Z",
+ "files": {
+  "NEAR_CAPACITY_PROTOCOL_AMENDMENT.md": "ec9703b9b17254f917b68bb0833b6f1d81581cf9f3907fbe8880822a25bfb77d",
+  "near_capacity/protocol/AMENDMENT_NC1.json": "bd79aeaded02d5cc7313602fde6bf61d824d7aecfae51e9da554de53bf2e21ad",
+  "near_capacity/protocol/NEAR_CAPACITY_PREREGISTRATION.json (byte copy)": "1e05a73ddf36bc87b239755d157a280f2015b689463a6d94a67d0e7b698b5a33"
+ },
+ "state_at_freeze": "no near-capacity pack, prediction gate, simulation or compile exists (near_capacity/sims, quartus, results absent)"
+}

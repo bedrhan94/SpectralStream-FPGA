@@ -1,0 +1,28 @@
+{
+ "frozen_utc": "2026-12-09T23:20:35Z",
+ "status": "frozen before any Gate E build, programming or board run",
+ "rtl_cycles_idle_start": {
+  "eurosat_cf1_E": 757233,
+  "eurosat_cf1_D": 853169
+ },
+ "expected_D_over_E": 1.126693,
+ "expected_cycle_reduction_E_vs_D": 0.112447,
+ "expected_latency_ms_at_250": {
+  "eurosat_cf1_E": 3.028932,
+  "eurosat_cf1_D": 3.412676
+ },
+ "expected_latency_ms_at_225": {
+  "eurosat_cf1_E": 3.36548,
+  "eurosat_cf1_D": 3.791862222222222
+ },
+ "these_are_predictions": true,
+ "correctness_criterion": "every checked frame: complete logits, class and CRC equal to flow.quant.int_forward of the export; LOOP_MISMATCH = 0; ERR_* = 0; no ext_conflict bit",
+ "cycle_criterion": "reported as measured; a difference from the RTL value is a result, not a stop",
+ "clock_rule": "250 MHz for both; if either fails strict sign-off, both at 225 MHz",
+ "minimums_per_arm": {
+  "full_logit_frames": 1000,
+  "sustained_frames": 10000,
+  "controlled_restarts": 100,
+  "gap_stall_injection": "existing procedure (faults) plus 8-input injection"
+ }
+}

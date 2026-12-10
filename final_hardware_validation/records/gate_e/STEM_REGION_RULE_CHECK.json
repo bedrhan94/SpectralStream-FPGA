@@ -1,0 +1,104 @@
+{
+ "eurosat_cf1_E": {
+  "s_base": [
+   0,
+   1849,
+   0,
+   1849
+  ],
+  "window_words": [
+   1600,
+   1720,
+   1720,
+   1849
+  ],
+  "val0_region3": {
+   "final_writer": {
+    "words": 3569,
+    "mismatches": 0
+   },
+   "original_two_pass_rule": {
+    "words": 3569,
+    "mismatches": 0
+   }
+  },
+  "pat1_region3": {
+   "final_writer": {
+    "words": 3569,
+    "mismatches": 0
+   },
+   "original_two_pass_rule": {
+    "words": 3569,
+    "mismatches": 0
+   }
+  }
+ },
+ "eurosat_cf1_D": {
+  "s_base": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "window_words": [
+   1600,
+   1720,
+   1720,
+   1849
+  ],
+  "val0_region3": {
+   "final_writer": {
+    "words": 1849,
+    "mismatches": 0
+   },
+   "original_two_pass_rule": {
+    "words": 3569,
+    "mismatches": 1701
+   }
+  },
+  "pat1_region3": {
+   "final_writer": {
+    "words": 1849,
+    "mismatches": 0
+   },
+   "original_two_pass_rule": {
+    "words": 3569,
+    "mismatches": 1701
+   }
+  }
+ },
+ "eurosat_cf1 (earlier campaign)": {
+  "s_base": [
+   0,
+   1849,
+   0,
+   1849
+  ],
+  "window_words": [
+   1600,
+   1720,
+   1720,
+   1849
+  ],
+  "val0_region3": {
+   "final_writer": {
+    "words": 3569,
+    "mismatches": 0
+   },
+   "original_two_pass_rule": {
+    "words": 3569,
+    "mismatches": 0
+   }
+  },
+  "pat1_region3": {
+   "final_writer": {
+    "words": 3569,
+    "mismatches": 0
+   },
+   "original_two_pass_rule": {
+    "words": 3569,
+    "mismatches": 0
+   }
+  }
+ }
+}

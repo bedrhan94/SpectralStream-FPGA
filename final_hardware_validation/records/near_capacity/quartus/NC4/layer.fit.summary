@@ -1,0 +1,17 @@
+Fitter Status : Successful - Thu Dec 10 02:54:05 2026
+Quartus Prime Version : 26.3.0 Build 114 10/14/2026 SC Pro Edition
+Revision Name : layer
+Top-level Entity Name : m4_pack
+Family : Agilex 3
+Device : A3CZ135BB18AE7S
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Logic utilization (in ALMs) : 9,803 / 45,800 ( 21 % )
+Total dedicated logic registers : 15495
+Total pins : 1 / 208 ( < 1 % )
+Total block memory bits : 6,343,240 / 7,229,440 ( 88 % )
+Total RAM Blocks : 340 / 353 ( 96 % )
+Total DSP Blocks : 22 / 184 ( 12 % )
+Total HSSI HPS : 0 / 1 ( 0 % )
+Total PLLs : 0 / 11 ( 0 % )

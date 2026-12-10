@@ -1,0 +1,3 @@
+Verbatim fitter error lines from the compile log.
+
+Error (170019): Project requires 360 M20K RAM blocks, but the selected device can contain only 353 M20K RAM blocks

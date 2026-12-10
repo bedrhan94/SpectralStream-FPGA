@@ -1,0 +1,40 @@
+{
+ "case": "eurosat_cf1_D",
+ "experiment": "restart",
+ "rev": "m4g_r1",
+ "utc": "2026-12-09T23:54:02Z",
+ "tag": "r1_250MHz_s1",
+ "session_seconds": 13.91,
+ "rc": 0,
+ "loops": [
+  {
+   "source": "PATTERN",
+   "host_starts": 200,
+   "host_resets": 20,
+   "frames_started": 942,
+   "frames_done": 722,
+   "restarts_counted": 200,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "core_resets_total": 20,
+   "pass": true
+  },
+  {
+   "source": "REPLAY",
+   "host_starts": 200,
+   "host_resets": 0,
+   "frames_started": 311,
+   "frames_done": 111,
+   "restarts_counted": 200,
+   "loop_mismatch": 0,
+   "ref_crc_equal": true,
+   "ref_cls_equal": true,
+   "stopped": true,
+   "core_resets_total": 20,
+   "pass": true
+  }
+ ],
+ "pass": true
+}

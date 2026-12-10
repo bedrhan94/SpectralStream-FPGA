@@ -1,0 +1,107 @@
+{
+ "case": "eurosat_cf1_D",
+ "experiment": "e2e8",
+ "rev": "m4g_r1",
+ "utc": "2026-12-09T23:50:44Z",
+ "tag": "r1_250MHz_s1",
+ "source": "STREAM, 8 permitted validation inputs cycled",
+ "n": 128,
+ "distinct_inputs": 8,
+ "session_seconds": 19.32,
+ "rc": 0,
+ "bytes_per_frame_link": 115600,
+ "words_per_frame": 14450,
+ "frames": 128,
+ "all_exact": true,
+ "mismatching": [],
+ "host_pack_us": {
+  "n": 8,
+  "min": 493.7009944114834,
+  "median": 541.8154978542589,
+  "mean": 560.6067516055191,
+  "std": 75.90780847076815,
+  "p95": 679.8981987230944,
+  "max": 733.4719994105399
+ },
+ "start_cmd_us": {
+  "n": 128,
+  "min": 284.0,
+  "median": 321.0,
+  "mean": 336.6875,
+  "std": 54.64873513603498,
+  "p95": 443.95,
+  "max": 603.0
+ },
+ "input_write_us": {
+  "n": 128,
+  "min": 69578.0,
+  "median": 70365.0,
+  "mean": 70630.7734375,
+  "std": 1037.8542007266933,
+  "p95": 71969.95,
+  "max": 76943.0
+ },
+ "wait_done_us": {
+  "n": 128,
+  "min": 518.0,
+  "median": 985.5,
+  "mean": 998.4765625,
+  "std": 116.97822429054602,
+  "p95": 1174.4499999999998,
+  "max": 1497.0
+ },
+ "result_read_us": {
+  "n": 128,
+  "min": 1659.0,
+  "median": 1929.5,
+  "mean": 2025.0078125,
+  "std": 334.8398958367955,
+  "p95": 2807.199999999999,
+  "max": 3351.0
+ },
+ "end_to_end_us": {
+  "n": 128,
+  "min": 72691.0,
+  "median": 73687.5,
+  "mean": 73990.9453125,
+  "std": 1182.1495722449663,
+  "p95": 75693.85,
+  "max": 80216.0
+ },
+ "input_write_MBps": {
+  "n": 128,
+  "min": 1.502410875583224,
+  "median": 1.642862258581312,
+  "mean": 1.6370144679247907,
+  "std": 0.022933178805737586,
+  "p95": 1.657125532353788,
+  "max": 1.661444709534623
+ },
+ "fpga_run_cycles_stream_mode": {
+  "n": 128,
+  "min": 17576948.0,
+  "median": 17787299.5,
+  "mean": 17854174.3515625,
+  "std": 258318.125247066,
+  "p95": 18193277.2,
+  "max": 19427405.0
+ },
+ "fpga_starve_cycles_stream_mode": {
+  "n": 128,
+  "min": 16829697.0,
+  "median": 17040048.5,
+  "mean": 17106923.3515625,
+  "std": 258318.125247066,
+  "p95": 17446026.2,
+  "max": 18680154.0
+ },
+ "note": "STREAM mode: the FPGA waits for JTAG input words, so its run cycles include starvation; host / JTAG time is NOT accelerator compute latency",
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pass": true
+}

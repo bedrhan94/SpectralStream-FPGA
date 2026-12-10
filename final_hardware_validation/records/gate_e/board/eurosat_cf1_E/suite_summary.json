@@ -1,0 +1,74 @@
+{
+ "case": "eurosat_cf1_E",
+ "tag": "r1_250MHz_s1",
+ "start_utc": "2026-12-09T23:44:30Z",
+ "steps": [
+  {
+   "step": "program",
+   "pass": true,
+   "seconds": 3.4
+  },
+  {
+   "step": "link",
+   "pass": true,
+   "seconds": 31.3
+  },
+  {
+   "step": "replay",
+   "pass": true,
+   "seconds": 10.6
+  },
+  {
+   "step": "full8",
+   "pass": true,
+   "seconds": 12.1
+  },
+  {
+   "step": "e2e8",
+   "pass": true,
+   "seconds": 19.0
+  },
+  {
+   "step": "sustain8",
+   "pass": true,
+   "seconds": 40.6
+  },
+  {
+   "step": "sustain",
+   "pass": true,
+   "seconds": 69.2
+  },
+  {
+   "step": "rs8",
+   "pass": true,
+   "seconds": 10.5
+  },
+  {
+   "step": "rs_sweep",
+   "pass": true,
+   "seconds": 55.6
+  },
+  {
+   "step": "restart",
+   "pass": true,
+   "seconds": 9.3
+  },
+  {
+   "step": "inject8",
+   "pass": true,
+   "seconds": 12.0
+  },
+  {
+   "step": "faults",
+   "pass": true,
+   "seconds": 10.3
+  },
+  {
+   "step": "pattern",
+   "pass": true,
+   "seconds": 8.9
+  }
+ ],
+ "end_utc": "2026-12-09T23:49:23Z",
+ "completed": true
+}

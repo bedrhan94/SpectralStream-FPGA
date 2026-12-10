@@ -1,0 +1,125 @@
+{
+ "utc": "2026-12-09T23:33:08Z",
+ "doc": "Gate E flow change 2 (2026-12-09 ~23:33Z): the region-S (stem) read-back check of the copied test_bv.py and\nbv_board.py compared the LAST TWO passes' stem windows at their s_base; that presumes two stem buffers (disjoint halves)\nand is false for the single-buffered arm D, whose passes all write at s_base 0 (pass 3 overwrites pass 2 by design).\nGE.sim.D therefore failed 2 of 29 checks (stream_stem_region, pattern_stem_region: 1,701 of 3,569 words) while all\nlogits, classes, CRCs, cycle counts, restarts, injection and protocol checks passed.\n\nReplacement (\"final writer\" rule, gate_e/scripts/ge_stem_check.py): every region-S address must hold the stem word of\nthe last pass that wrote it. Evidence before the change (results_r1/STEM_REGION_RULE_CHECK.json, from the existing\nsimulation dumps): D 1,849 / 1,849 words exact under the new rule (val image 0 and PATTERN key 1); E and the earlier\neurosat_cf1 m4g_r1 run: 3,569 words, 0 mismatches under BOTH rules (identical for double-buffered packs).\nThe accelerator RTL, the harness RTL, the packs and the references are unchanged. The failed D simulation is kept as\nsim/eurosat_cf1_D_m4g_r1.attempt1_two_pass_rule; the passed E simulation as sim/eurosat_cf1_E_m4g_r1.attempt1_two_pass_rule;\nboth arms are simulated again with the same corrected test (GE.sim.D retry, new job GE.sim2.E).",
+ "evidence": {
+  "eurosat_cf1_E": {
+   "s_base": [
+    0,
+    1849,
+    0,
+    1849
+   ],
+   "window_words": [
+    1600,
+    1720,
+    1720,
+    1849
+   ],
+   "val0_region3": {
+    "final_writer": {
+     "words": 3569,
+     "mismatches": 0
+    },
+    "original_two_pass_rule": {
+     "words": 3569,
+     "mismatches": 0
+    }
+   },
+   "pat1_region3": {
+    "final_writer": {
+     "words": 3569,
+     "mismatches": 0
+    },
+    "original_two_pass_rule": {
+     "words": 3569,
+     "mismatches": 0
+    }
+   }
+  },
+  "eurosat_cf1_D": {
+   "s_base": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "window_words": [
+    1600,
+    1720,
+    1720,
+    1849
+   ],
+   "val0_region3": {
+    "final_writer": {
+     "words": 1849,
+     "mismatches": 0
+    },
+    "original_two_pass_rule": {
+     "words": 3569,
+     "mismatches": 1701
+    }
+   },
+   "pat1_region3": {
+    "final_writer": {
+     "words": 1849,
+     "mismatches": 0
+    },
+    "original_two_pass_rule": {
+     "words": 3569,
+     "mismatches": 1701
+    }
+   }
+  },
+  "eurosat_cf1 (earlier campaign)": {
+   "s_base": [
+    0,
+    1849,
+    0,
+    1849
+   ],
+   "window_words": [
+    1600,
+    1720,
+    1720,
+    1849
+   ],
+   "val0_region3": {
+    "final_writer": {
+     "words": 3569,
+     "mismatches": 0
+    },
+    "original_two_pass_rule": {
+     "words": 3569,
+     "mismatches": 0
+    }
+   },
+   "pat1_region3": {
+    "final_writer": {
+     "words": 3569,
+     "mismatches": 0
+    },
+    "original_two_pass_rule": {
+     "words": 3569,
+     "mismatches": 0
+    }
+   }
+  }
+ },
+ "files": {
+  "scripts/bv_common.py": {
+   "before_sha256": "8941fbf200000dbe3e95cee9d55de4030f311bae5af18b60ca267eca629e9d4a",
+   "after_sha256": "bc4b96159d1d217476e717f533a15fda3327747882fcf6bb3562f308e5bd19c2",
+   "diff": "--- before/scripts/bv_common.py\n+++ after/scripts/bv_common.py\n@@ -179,3 +179,14 @@\n     for i, v in enumerate(lanes):\n         w |= (int(v) & ((1 << bits) - 1)) << (i * bits)\n     return w\n+\n+\n+def final_writer_expectation(mj, stem, aw):\n+    \"\"\"Gate E copy: {address: expected word} of region S after one frame. Every pass writes its stem window at\n+    s_base.. in region_words order; later passes overwrite earlier ones (valid for one or two stem buffers).\"\"\"\n+    passes = mj[\"passes\"] if mj[\"stem_mode\"] == \"tile\" else mj[\"passes\"][:1]\n+    exp = {}\n+    for p in passes:\n+        for k, w in enumerate(region_words(stem, p[\"window\"])):\n+            exp[p[\"s_base\"] + k] = pack_lanes(w, aw)\n+    return exp\n"
+  },
+  "scripts/test_bv.py": {
+   "before_sha256": "0d3069c525fcd03950a570ab204ebba13cde41772a0e05d909faffa37f745041",
+   "after_sha256": "957bbc05f096561ac2ab433b22fae85468c893d15fe1362c8bd76198d94f350b",
+   "diff": "--- before/scripts/test_bv.py\n+++ after/scripts/test_bv.py\n@@ -31,7 +31,8 @@\n from bv_common import (BAD, CSR, CTR_NAMES, CTRL_CLR, CTRL_CONT, CTRL_FLUSH, CTRL_REF_CLR, CTRL_RST_CORE,  # noqa\n                        CTRL_START, CTRL_STOP, DATA_BASE, HARNESS_ID, IBUF_BASE, MODE_PATTERN, MODE_REPLAY,\n                        MODE_STREAM, PAR, REGION_BASE, REGION_STRIDE, RING_BASE, SNAP_BASE, input_words, load_pack,\n-                       logit_crc, mode_word, pack_dir, pack_lanes, region_words, words_to_u32)\n+                       logit_crc, mode_word, pack_dir, pack_lanes, region_words, words_to_u32,\n+                       final_writer_expectation)\n \n CLK_NS = 4\n \n@@ -188,16 +189,11 @@\n         z = vv if src == \"val\" else vp\n         if i >= len(z[\"stem\"]):\n             return\n-        st = z[\"stem\"][i]\n-        passes = mj[\"passes\"] if mj[\"stem_mode\"] == \"tile\" else mj[\"passes\"][:1]\n-        sel = passes[-2:] if len(passes) > 1 else passes\n-        bad, n = 0, 0\n-        for p in sel:\n-            exp = [pack_lanes(w, h.aw) for w in region_words(st, p[\"window\"])]\n-            got = (await h.region(3, p[\"s_base\"] + len(exp)))[p[\"s_base\"]:]\n-            bad += sum(a != b for a, b in zip(got, exp))\n-            n += len(exp)\n-        check(name, bad == 0 and n > 0, words=n, mismatches=bad, passes=len(sel))\n+        exp = final_writer_expectation(mj, z[\"stem\"][i], h.aw)  # Gate E copy: final-writer rule (1 or 2 buffers)\n+        got = await h.region(3, max(exp) + 1)\n+        bad = sum(1 for a, v in exp.items() if got[a] != v)\n+        n = len(exp)\n+        check(name, bad == 0 and n > 0, words=n, mismatches=bad, rule=\"final writer\")\n \n     async def run_frame(start_bits=CTRL_START, words=None, n_before=None):\n         n0 = await h.csr(\"FRAMES_DONE\") if n_before is None else n_before\n"
+  },
+  "scripts/bv_board.py": {
+   "before_sha256": "a7cdf0cec96e79707e02e467a5cf27ec114924faef98ce7fb97705555f058704",
+   "after_sha256": "688f824248b7a377865ad1c5e1dea671245893f250173764d2cdf198f55e0826",
+   "diff": "--- before/scripts/bv_board.py\n+++ after/scripts/bv_board.py\n@@ -30,7 +30,8 @@\n from bv_common import (BV, CASES, CSR, CTRL_CLR, CTRL_CONT, CTRL_FLUSH, CTRL_REF_CLR, CTRL_RST_CORE,  # noqa\n                        CTRL_START, CTRL_STOP, DATA_BASE, HARNESS_ID, IBUF_BASE, MODE_PATTERN, MODE_REPLAY, MODE_STREAM,\n                        PAR, REGION_BASE, REGION_STRIDE, RING_BASE, SNAP_BASE, BAD, input_words, load_pack, logit_crc,\n-                       mode_word, pack_dir, pack_lanes, region_words, sha, words_to_u32)\n+                       mode_word, pack_dir, pack_lanes, region_words, sha, words_to_u32,\n+                       final_writer_expectation)\n \n QBIN = BV / \"tools/qbin\"\n SESS = BV / \"board\"\n@@ -296,17 +297,10 @@\n         key = f\"val0_region{reg}\"\n         if src == \"val\" and key in dump:\n             e[\"equal_rtl_sim\"] = got == [int(x) for x in dump[key]]\n-        if reg == 3 and \"stem\" in z:\n-            passes = mj[\"passes\"] if mj[\"stem_mode\"] == \"tile\" else mj[\"passes\"][:1]\n-            sel = passes[-2:] if len(passes) > 1 else passes\n-            aw = info[\"params\"][\"AW\"]\n-            bad = n = 0\n-            for p in sel:\n-                exp = [pack_lanes(w_, aw) for w_ in region_words(z[\"stem\"][0], p[\"window\"])]\n-                g = got[p[\"s_base\"]:p[\"s_base\"] + len(exp)]\n-                bad += sum(a != b_ for a, b_ in zip(g, exp)) + abs(len(g) - len(exp))\n-                n += len(exp)\n-            e[\"stem_vs_int_forward\"] = {\"words\": n, \"mismatches\": bad}\n+        if reg == 3 and \"stem\" in z:  # Gate E copy: final-writer rule (one or two stem buffers)\n+            exp = final_writer_expectation(mj, z[\"stem\"][0], info[\"params\"][\"AW\"])\n+            bad = sum(1 for a, v in exp.items() if a >= len(got) or got[a] != v)\n+            e[\"stem_vs_int_forward\"] = {\"words\": len(exp), \"mismatches\": bad, \"rule\": \"final writer\"}\n         regs[reg] = e\n     out[\"regions\"] = regs\n     pr = []\n@@ -845,15 +839,9 @@\n     if \"REG3\" in r:\n         v = list(map(int, r[\"REG3\"][0]))\n         got = [v[2 * i] | (v[2 * i + 1] << 32) for i in range(len(v) // 2)]\n-        passes = mj[\"passes\"] if mj[\"stem_mode\"] == \"tile\" else mj[\"passes\"][:1]\n-        sel = passes[-2:] if len(passes) > 1 else passes\n-        bad = n = 0\n-        for p in sel:\n-            exp = [pack_lanes(w_, info[\"params\"][\"AW\"]) for w_ in region_words(vp[\"stem\"][1], p[\"window\"])]\n-            g = got[p[\"s_base\"]:p[\"s_base\"] + len(exp)]\n-            bad += sum(a != b_ for a, b_ in zip(g, exp)) + abs(len(g) - len(exp))\n-            n += len(exp)\n-        out[\"stem_region_vs_int_forward\"] = {\"words\": n, \"mismatches\": bad}\n+        exp = final_writer_expectation(mj, vp[\"stem\"][1], info[\"params\"][\"AW\"])  # Gate E copy: final-writer rule\n+        bad = sum(1 for a, v in exp.items() if a >= len(got) or got[a] != v)\n+        out[\"stem_region_vs_int_forward\"] = {\"words\": len(exp), \"mismatches\": bad, \"rule\": \"final writer\"}\n     out[\"pass\"] = bool(out[\"frames\"]) and all(f[\"done\"] and f[\"logits_equal\"] and f[\"cls_equal\"] and f[\"crc_equal\"]\n                                               for f in out[\"frames\"]) and \\\n         out.get(\"stem_region_vs_int_forward\", {\"mismatches\": 0})[\"mismatches\"] == 0\n"
+  }
+ }
+}

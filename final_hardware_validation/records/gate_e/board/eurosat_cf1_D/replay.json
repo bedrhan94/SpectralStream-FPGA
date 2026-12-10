@@ -1,0 +1,178 @@
+{
+ "case": "eurosat_cf1_D",
+ "experiment": "replay",
+ "rev": "m4g_r1",
+ "utc": "2026-12-09T23:50:12Z",
+ "tag": "r1_250MHz_s1",
+ "source": "val",
+ "session_seconds": 10.58,
+ "rc": 0,
+ "repeats": 200,
+ "frames": 200,
+ "all_done": true,
+ "cls_crc_equal_all": true,
+ "full_logits_checked": [
+  {
+   "r": 0,
+   "equal": true
+  },
+  {
+   "r": 50,
+   "equal": true
+  },
+  {
+   "r": 100,
+   "equal": true
+  },
+  {
+   "r": 150,
+   "equal": true
+  }
+ ],
+ "cyc_frame": [
+  853169
+ ],
+ "run_cyc": [
+  853171
+ ],
+ "cyc_stream": [
+  124920
+ ],
+ "cyc_core": [
+  727271
+ ],
+ "cyc_fc": [
+  966
+ ],
+ "starve": [
+  0
+ ],
+ "in_words": [
+  14450
+ ],
+ "stem_words": [
+  6889
+ ],
+ "rtl_cycles_clean": [
+  853169
+ ],
+ "sim_replay_cyc_frame": 853169,
+ "host_frame_us": {
+  "n": 200,
+  "min": 3699.0,
+  "median": 3871.0,
+  "mean": 3889.04,
+  "std": 384.65896714495705,
+  "p95": 4016.25,
+  "max": 9138.0
+ },
+ "regions": {
+  "0": {
+   "words": 5547,
+   "equal_rtl_sim": true
+  },
+  "1": {
+   "words": 3444,
+   "equal_rtl_sim": true
+  },
+  "2": {
+   "words": 5292,
+   "equal_rtl_sim": true
+  },
+  "3": {
+   "words": 1849,
+   "equal_rtl_sim": true,
+   "stem_vs_int_forward": {
+    "words": 1849,
+    "mismatches": 0,
+    "rule": "final writer"
+   }
+  }
+ },
+ "patches": [
+  {
+   "i": 0,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  },
+  {
+   "i": 1,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  },
+  {
+   "i": 2,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  },
+  {
+   "i": 3,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  },
+  {
+   "i": 4,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  },
+  {
+   "i": 5,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  },
+  {
+   "i": 6,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  },
+  {
+   "i": 7,
+   "done": true,
+   "logits_equal": true,
+   "cls_equal": true,
+   "crc_equal": true,
+   "cyc_frame": 853169
+  }
+ ],
+ "patches_all_exact": true,
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "pass": true,
+ "pass_region3_masked": true,
+ "region3_mask_check": {
+  "case": "eurosat_cf1_D",
+  "s_words": 1849,
+  "written_in_frame": 1849,
+  "never_written": 0,
+  "differ_total": 0,
+  "differ_in_written": 0,
+  "differ_in_never_written": 0,
+  "rule": "as 11_Board_Validation/scripts/bv_region_mask_r1.py: words a frame never writes keep earlier content"
+ }
+}

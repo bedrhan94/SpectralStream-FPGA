@@ -1,0 +1,567 @@
+{
+ "title": "Near-capacity validation of the frozen block-memory model (prospective; prepared, not executed)",
+ "status": "PREPARED - NOT AUTHORIZED - NOTHING PACKED, SIMULATED OR COMPILED",
+ "device": {
+  "part": "A3CZ135BB18AE7S",
+  "m20k_total": 353
+ },
+ "model": {
+  "implementation": "R4 frozen predictor (predict_r4.memory: hw_cost_model_r2 inventory, placement rule, b_slice point estimate, b_max conditional upper estimate); no refit, no new constant",
+  "sha256": {
+   "code/predict_r4.py": "2fc465343905a1e5be46b2a0618bfcc237b9ee321994993b9b89a45eae7cff9b",
+   "code/frozen_models/analytical_model.py": "af93ff9fb6f4bda1338e279fa98280d9eec6898dee5792b48adc84eb5b58b035",
+   "code/frozen_models/hw_cost_model_r2.py": "acbd378b02c325f3c19cb681e42c3de65ce5d40e92678bec6345a47b3694523b",
+   "code/frozen_models/r2_cycle_model.py": "2e4076dfb32c3a8f79ee3294d4c374b7b49e3ad8b754a324d56af91f78b1c49d",
+   "code/frozen_models/fitrpt.py": "35e91e15f154991da6340d30bccd0a2cf69dbd200b4e86b113844623c25e8925",
+   "code/tile_enum_r4.py": "68621d747bf360dc16017e27334d8af124cbe34f8a49d5e08f0be645de3d6940",
+   "code/build_set.py": "a5c9d93c9a6a554a6644d9f122703e1f1b8ca85478375b0708e60eca59888ac1",
+   "code/netgen_m4_r4.py": "901a02439e07e4c4d9850d40a842d2674097383ba8c9083b35d9e46629a8a00d",
+   "code/regeom_r4.py": "0382ca6ba570b5098579d1d15bf65a10f14fd71b0f40599abab4bbb583bb05a4",
+   "code/run_m4_r4.py": "805c53ab8fdea4de04c6eea4eede14fb2b229fe4057113c1036ee03dedc208c1",
+   "code/test_m4_r4.py": "8b4cbaaa348a3761f46f93933b5fce09e2ce3025b6eec18b1dcc23fee8ee79b3",
+   "code/quartus_m4_r4.py": "fdbb311eccc2971ad68590e1b1f27eab09520394d29f430da8f135bb74451e4a",
+   "code/qbin/quartus_wsl_r4.sh": "a8dd73d8b2b241f21841faffb7a4180ebe6c60bc74b502a9e4bb4b27dce1c6ea",
+   "code/eval_memory.py": "137fc1a83d1a499568924effacc15b87c2d72d48b959db8616c6c6da7df59510",
+   "04_R4_FREEZE.json": "cf46e3bc26b0d94d92113a1a81997417f2cff97678fb435404b03d317382635c"
+  },
+  "prediction_source": {
+   "file": "18_R4_Final_Scientific_Validation/results/e4/tile_enum.json",
+   "sha256": "01664e0b4f63e4ff23b4d24521dc9561cfc920b9948d945a97777f97ff6330d2",
+   "note": "points packed by the real packer and predicted with the frozen models during R4 E4, before any of these points was compiled"
+  }
+ },
+ "configurations": [
+  {
+   "id": "NC1",
+   "export": "syn_202x128_dense_b8",
+   "export_dir": "06_Exports/synthetic/syn_202x128_dense_b8",
+   "export_sha256": {
+    "model.json": "b34807ac17a6f1bcdef708c36b29b52124ac5900793dd74f2002b1f33ef285c7",
+    "model.npz": "c9448094587fd2c93ca615cbffa2559c138a849a922838e03c35c3055dc4a37f"
+   },
+   "stem_mode": "tile",
+   "tf": 20,
+   "buffers": 2,
+   "n_tiles": 4,
+   "m20k_point": 353,
+   "m20k_upper": 536,
+   "predicted_feasible": true,
+   "margin_blocks": 0,
+   "fitter_seed": 1,
+   "selection_reason": "predicted exactly at the device capacity (margin 0)"
+  },
+  {
+   "id": "NC2",
+   "export": "syn_13x128_fsvd8",
+   "export_dir": "06_Exports/synthetic/syn_13x128_fsvd8",
+   "export_sha256": {
+    "model.json": "988b866f8b15164e229a711751170be050f0e8158cd01121b0a7f2bc37234b8d",
+    "model.npz": "55c287ce688b1ea109c81bf078537210a9c2e9c2bf2359e68e453dede3b90ab4"
+   },
+   "stem_mode": "tile",
+   "tf": 22,
+   "buffers": 2,
+   "n_tiles": 4,
+   "m20k_point": 351,
+   "m20k_upper": 539,
+   "predicted_feasible": true,
+   "margin_blocks": 2,
+   "fitter_seed": 1,
+   "selection_reason": "2 blocks below capacity; F-SVD8 stem, 13 bands"
+  },
+  {
+   "id": "NC3",
+   "export": "syn_202x128_pw16",
+   "export_dir": "06_Exports/synthetic/syn_202x128_pw16",
+   "export_sha256": {
+    "model.json": "00e3834852fdde013bb2748a8c9c9908734e9b385ecd46220dd280e86f5cffee",
+    "model.npz": "966ac6378bf15792289274ec76e19aad12b9f9e0b3a97a97e9a241c9c466d982"
+   },
+   "stem_mode": "tile",
+   "tf": 20,
+   "buffers": 2,
+   "n_tiles": 4,
+   "m20k_point": 350,
+   "m20k_upper": 540,
+   "predicted_feasible": true,
+   "margin_blocks": 3,
+   "fitter_seed": 1,
+   "selection_reason": "3 blocks below capacity; PW16 stem"
+  },
+  {
+   "id": "NC4",
+   "export": "real176x128_K2",
+   "export_dir": "18_R4_Final_Scientific_Validation/exports/real/real176x128_K2",
+   "export_sha256": {
+    "model.json": "d04d3087e12f44823d53c599eb7b6d57630a134d30364c607156b16f32e023f2",
+    "model.npz": "2878597f15292b50373ee4a9d546eb2cbd796a1b8ee6e2e56b13f234830b4732"
+   },
+   "stem_mode": "full",
+   "tf": 25,
+   "buffers": 2,
+   "n_tiles": 4,
+   "m20k_point": 347,
+   "m20k_upper": 512,
+   "predicted_feasible": true,
+   "margin_blocks": 6,
+   "fitter_seed": 1,
+   "selection_reason": "6 blocks below capacity; trained dense network, full stem mode"
+  },
+  {
+   "id": "NC5",
+   "export": "syn_202x128_pw16",
+   "export_dir": "06_Exports/synthetic/syn_202x128_pw16",
+   "export_sha256": {
+    "model.json": "00e3834852fdde013bb2748a8c9c9908734e9b385ecd46220dd280e86f5cffee",
+    "model.npz": "966ac6378bf15792289274ec76e19aad12b9f9e0b3a97a97e9a241c9c466d982"
+   },
+   "stem_mode": "full",
+   "tf": 19,
+   "buffers": 2,
+   "n_tiles": 4,
+   "m20k_point": 354,
+   "m20k_upper": 546,
+   "predicted_feasible": false,
+   "margin_blocks": -1,
+   "fitter_seed": 1,
+   "selection_reason": "1 block above capacity; PW16 stem, full stem mode"
+  },
+  {
+   "id": "NC6",
+   "export": "syn_202x128_fsvd8_b8",
+   "export_dir": "06_Exports/synthetic/syn_202x128_fsvd8_b8",
+   "export_sha256": {
+    "model.json": "e212846c252e5b732d11d8cc505ffb121bbefb82a05a06f6b8075519c2bb422a",
+    "model.npz": "b36f2c9e93dd0c99f257c45e9b69a645fa003dc41634abb6a58b19f927d8ee7b"
+   },
+   "stem_mode": "tile",
+   "tf": 21,
+   "buffers": 1,
+   "n_tiles": 4,
+   "m20k_point": 358,
+   "m20k_upper": 549,
+   "predicted_feasible": false,
+   "margin_blocks": -5,
+   "fitter_seed": 1,
+   "selection_reason": "5 blocks above capacity; F-SVD8 stem, single buffer"
+  },
+  {
+   "id": "NC7",
+   "export": "real176x128_K6",
+   "export_dir": "18_R4_Final_Scientific_Validation/exports/real/real176x128_K6",
+   "export_sha256": {
+    "model.json": "27ecf7379a349e3e61b69aeb8991f4190d74fdf78eda1cc144c9398e0b9e0c14",
+    "model.npz": "899a254f887aad295c4a0422bd06bc91d1a437bc6b5f29f582aac7521a6c435a"
+   },
+   "stem_mode": "tile",
+   "tf": 24,
+   "buffers": 1,
+   "n_tiles": 4,
+   "m20k_point": 359,
+   "m20k_upper": 536,
+   "predicted_feasible": false,
+   "margin_blocks": -6,
+   "fitter_seed": 1,
+   "selection_reason": "6 blocks above capacity; trained PW16 network, single buffer"
+  },
+  {
+   "id": "NC8",
+   "export": "syn_13x128_fsvd8",
+   "export_dir": "06_Exports/synthetic/syn_13x128_fsvd8",
+   "export_sha256": {
+    "model.json": "988b866f8b15164e229a711751170be050f0e8158cd01121b0a7f2bc37234b8d",
+    "model.npz": "55c287ce688b1ea109c81bf078537210a9c2e9c2bf2359e68e453dede3b90ab4"
+   },
+   "stem_mode": "full",
+   "tf": 23,
+   "buffers": 2,
+   "n_tiles": 4,
+   "m20k_point": 360,
+   "m20k_upper": 547,
+   "predicted_feasible": false,
+   "margin_blocks": -7,
+   "fitter_seed": 1,
+   "selection_reason": "7 blocks above capacity; F-SVD8 stem, full stem mode"
+  }
+ ],
+ "selection": {
+  "rule": "uncompiled, packable points of the frozen R4 tile enumeration with predicted M20K within 10 blocks of the device capacity, four on each side, covering dense / F-SVD8 / PW16 stems, tile and full stem modes, one and two stem buffers, synthetic and trained exports; at most 8",
+  "all_enumerated_points_within_10_blocks": [
+   [
+    "real176x128_K2",
+    "full",
+    25,
+    2,
+    347
+   ],
+   [
+    "real176x128_K6",
+    "full",
+    23,
+    2,
+    346
+   ],
+   [
+    "real176x128_K6",
+    "tile",
+    23,
+    2,
+    361
+   ],
+   [
+    "real176x128_K6",
+    "tile",
+    24,
+    1,
+    359
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "full",
+    22,
+    2,
+    346
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "full",
+    23,
+    2,
+    360
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "tile",
+    22,
+    2,
+    351
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "tile",
+    23,
+    1,
+    345
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "full",
+    19,
+    2,
+    360
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "tile",
+    19,
+    2,
+    346
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "tile",
+    20,
+    2,
+    353
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "tile",
+    22,
+    1,
+    351
+   ],
+   [
+    "syn_202x128_fsvd8_b8",
+    "tile",
+    21,
+    1,
+    358
+   ],
+   [
+    "syn_202x128_pw16",
+    "full",
+    19,
+    2,
+    354
+   ],
+   [
+    "syn_202x128_pw16",
+    "full",
+    20,
+    2,
+    358
+   ],
+   [
+    "syn_202x128_pw16",
+    "tile",
+    19,
+    2,
+    344
+   ],
+   [
+    "syn_202x128_pw16",
+    "tile",
+    20,
+    2,
+    350
+   ],
+   [
+    "syn_202x128_pw16",
+    "tile",
+    21,
+    1,
+    362
+   ]
+  ],
+  "excluded_as_compiled_before": "real176x128_K2 tile tf23 two buffers (R4 E4v)",
+  "packer_refusals_retained": [
+   [
+    "real176x128_K2",
+    "full",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K2",
+    "full",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K2",
+    "full",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K2",
+    "tile",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K2",
+    "tile",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K2",
+    "tile",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K6",
+    "full",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K6",
+    "full",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K6",
+    "full",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K6",
+    "tile",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K6",
+    "tile",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "real176x128_K6",
+    "tile",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "full",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "full",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "full",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "tile",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "tile",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_13x128_fsvd8",
+    "tile",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "full",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "full",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "full",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "tile",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "tile",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_dense_b8",
+    "tile",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_fsvd8_b8",
+    "full",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_fsvd8_b8",
+    "full",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_fsvd8_b8",
+    "full",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_fsvd8_b8",
+    "tile",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_fsvd8_b8",
+    "tile",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_fsvd8_b8",
+    "tile",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_pw16",
+    "full",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_pw16",
+    "full",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_pw16",
+    "full",
+    32,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_pw16",
+    "tile",
+    30,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_pw16",
+    "tile",
+    31,
+    "AssertionError()"
+   ],
+   [
+    "syn_202x128_pw16",
+    "tile",
+    32,
+    "AssertionError()"
+   ]
+  ]
+ },
+ "execution_chain": {
+  "one_chain_only": "Quartus Prime Pro 26.3.0 Build 114 SC Pro Edition through the R4 wrapper; compiles run one at a time (no parallel compiles); core-only project (m4_pack top), 2.5 ns constraint, as in R4",
+  "steps": [
+   "copy the R4 code byte-identically to a new root outside the R4 records; the wrapper's allowed directory is changed to that root (recorded as amendment, as R4 Amendment 1)",
+   "pack each configuration with the R4 packer (build_set.py / netgen_m4_r4.build_m4)",
+   "GATE: regenerate the prediction with the frozen predictor; it must equal m20k_point and m20k_upper above, otherwise stop and report",
+   "RTL check required by the compile chain: one clean bit-exact simulation per pack (cocotb, as R4)",
+   "compile with fitter seed 1",
+   "evaluate with the criteria below; report every configuration, refusal and failure"
+  ]
+ },
+ "outcome_classes": {
+  "fit": "fitter successful; fitter M20K count from the fit summary",
+  "memory_infeasible": "fitter error whose message reports that the design requires more M20K RAM blocks than the device has (pattern 'requires (\\d+) M20K RAM blocks, but the selected device', as R4 e1_17); the required count is recorded",
+  "other_fitter_failure": "any other fitter or tool failure (placement, routing, congestion, tool error); not memory evidence; a tool failure may be re-run once and is logged",
+  "packer_refusal": "the packer refuses the configuration (recorded; not compiled)"
+ },
+ "criteria": {
+  "sign": "error = predicted - measured (positive = over-prediction)",
+  "C1_no_unsafe_feasibility": "no predicted-feasible configuration (NC1-NC4) is memory_infeasible",
+  "C2_no_under_prediction": "for every fit, fitter M20K <= m20k_point; for every memory_infeasible outcome with a reported required count, required count <= m20k_point",
+  "C3_upper_estimate": "no M20K array of a fitted design exceeds its conditional upper estimate b_max (per-array placement parsed with the frozen fitrpt.py)",
+  "reported_not_decisive": [
+   "exact count, MAE, maximum over-prediction",
+   "feasibility confusion table",
+   "predicted-infeasible configurations that fit (conservative misclassification)",
+   "other fitter failures and refusals"
+  ],
+  "reading": "SUPPORTED if C1, C2 and C3 hold over all memory evidence; NOT SUPPORTED otherwise. No threshold, configuration or prediction may change after this record; changes need a numbered amendment."
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "case": "eurosat_cf1_E",
+ "s_words": 3698,
+ "written_in_frame": 3569,
+ "never_written": 129,
+ "differ_total": 129,
+ "differ_in_written": 0,
+ "differ_in_never_written": 129,
+ "rule": "as 11_Board_Validation/scripts/bv_region_mask_r1.py: words a frame never writes keep earlier content"
+}

@@ -1,0 +1,350 @@
+{
+ "purpose": "Gate E 3.2: EuroSAT D/E frequency values verified against the raw reports",
+ "core_only_restricted_fmax_mhz_raw": {
+  "E (two stem buffers, e3_eur_E)": 315.36,
+  "D (one stem buffer, e3_eur_D)": 323.42,
+  "C (untiled, e3_eur_C)": 277.93
+ },
+ "core_only_note": "core-only project (m4_pack top, virtual pins), 2.5 ns constraint, seed 1, Quartus 26.3.0 Build 114 (R4 E3); minimum Restricted Fmax over the slow-corner Fmax Summary tables of clock clk",
+ "board_integrated_restricted_fmax_mhz_raw": {
+  "eurosat_cf1 m4g_r1 + harness v2 (pack byte-identical to arm E), 250 MHz target, seed 1": 253.23
+ },
+ "board_integrated_rows": [
+  {
+   "corner": "",
+   "fmax": "253.23 MHz",
+   "restricted": "253.23 MHz",
+   "note": ""
+  }
+ ],
+ "board_build_json_restricted_fmax_mhz": 253.23,
+ "board_build": "11_Board_Validation/quartus/eurosat_cf1/r1_250MHz_s1",
+ "board_sta_sha256": "9994a4690836fa26c146424ece8594450e495c1a9952db839d58f816f0c0accb",
+ "board_integrated_D": "no earlier board build exists (arm D was never board-built); measured in this Gate E run",
+ "requested_board_clock_mhz": 250.0,
+ "actual_operating_clock": "measured on the board by the link experiment (harness timebase against host time)",
+ "all_12_arms": [
+  {
+   "case": "e3_eur_C",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_eur_C/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "edc8f9f703d7dfc59d91125b7f91415bbf3d9a5d437698c32a6903afcaea0ebd",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "277.93 MHz",
+     "restricted": "277.93 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 277.93,
+   "json_restricted_fmax_mhz": 277.93,
+   "json_reportable_fmax_mhz": 277.93,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 147,
+   "alm": 7320,
+   "cycles": 580739
+  },
+  {
+   "case": "e3_eur_D",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_eur_D/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "bfb6fc5be6af812788d6a76e0b89497b6bb65e7d315e2b52e3722146542a177e",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "323.42 MHz",
+     "restricted": "323.42 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 323.42,
+   "json_restricted_fmax_mhz": 323.42,
+   "json_reportable_fmax_mhz": 323.41526520051747,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 81,
+   "alm": 7357,
+   "cycles": 853169
+  },
+  {
+   "case": "e3_eur_E",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_eur_E/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "af4267ba58dbff0ebcfec1f336cc8ca1dee980cc0f32c2aee5483f735197f8f4",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "315.36 MHz",
+     "restricted": "315.36 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 315.36,
+   "json_restricted_fmax_mhz": 315.36,
+   "json_reportable_fmax_mhz": 315.35793125197097,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 85,
+   "alm": 7365,
+   "cycles": 757233
+  },
+  {
+   "case": "e3_hyK2_C",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_hyK2_C/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "381887f406504a1b8ccbd70d3b8e01a8e557f4b31e904712fb67b78c418cbc28",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "334.22 MHz",
+     "restricted": "334.22 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 334.22,
+   "json_restricted_fmax_mhz": 334.22,
+   "json_reportable_fmax_mhz": 334.22,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 53,
+   "alm": 6397,
+   "cycles": 150335
+  },
+  {
+   "case": "e3_hyK2_D",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_hyK2_D/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "193e4f68e3f5af3302db9501bb1acb1e48a2a6f8a3150b828de1f486d73943e0",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "328.41 MHz",
+     "restricted": "328.41 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 328.41,
+   "json_restricted_fmax_mhz": 328.41,
+   "json_reportable_fmax_mhz": 328.4072249589491,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 53,
+   "alm": 6493,
+   "cycles": 539186
+  },
+  {
+   "case": "e3_hyK2_E",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_hyK2_E/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "da7266dd935d0e8d10cb98d74c465c0a3983e43731b8c4b94ac9b0d8ca7c5b18",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "330.69 MHz",
+     "restricted": "330.69 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 330.69,
+   "json_restricted_fmax_mhz": 330.69,
+   "json_reportable_fmax_mhz": 330.6878306878307,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 54,
+   "alm": 6494,
+   "cycles": 445043
+  },
+  {
+   "case": "e3_r128K2_D",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_r128K2_D/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "132b2977f8fcef816db0d517cf30b8ef44f727f91c9181db3e813039808dbb1f",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "337.95 MHz",
+     "restricted": "337.95 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 337.95,
+   "json_restricted_fmax_mhz": 337.95,
+   "json_reportable_fmax_mhz": 337.95,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 107,
+   "alm": 6990,
+   "cycles": 18342364
+  },
+  {
+   "case": "e3_r128K2_E",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_r128K2_E/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "323fd8118ba9209d1ad52cf71ff7c13795445e50298c35314a6155145a28be25",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "325.73 MHz",
+     "restricted": "306.94 MHz",
+     "note": "limit due to minimum pulse width restriction"
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 306.94,
+   "json_restricted_fmax_mhz": 306.94,
+   "json_reportable_fmax_mhz": 306.94,
+   "json_timing_limit": "mpw",
+   "json_equals_raw": true,
+   "m20k": 122,
+   "alm": 6969,
+   "cycles": 13870705
+  },
+  {
+   "case": "e3_r64K6_C",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_r64K6_C/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "b44d9b794d476e2e190e9162f53ce627857df701ec40331f1a0ed630891c2d15",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "310.75 MHz",
+     "restricted": "310.75 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 310.75,
+   "json_restricted_fmax_mhz": 310.75,
+   "json_reportable_fmax_mhz": 310.75,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 150,
+   "alm": 6723,
+   "cycles": 1083931
+  },
+  {
+   "case": "e3_r64K6_D",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_r64K6_D/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "15b9552b9ea83b02eb92bd739e3112701992a23ed626d17061e71f8ebd381029",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "337.5 MHz",
+     "restricted": "337.5 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 337.5,
+   "json_restricted_fmax_mhz": 337.5,
+   "json_reportable_fmax_mhz": 337.4957813027337,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 92,
+   "alm": 6692,
+   "cycles": 1599074
+  },
+  {
+   "case": "e3_r64K6_E",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_r64K6_E/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "2de9e67270e4633bca07ef0d711b530cc9a0b38d1cfb23bd81c70a333cc312d4",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "312.7 MHz",
+     "restricted": "312.7 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 312.7,
+   "json_restricted_fmax_mhz": 312.7,
+   "json_reportable_fmax_mhz": 312.6954346466542,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 102,
+   "alm": 6725,
+   "cycles": 1352252
+  },
+  {
+   "case": "e3_syn202d_D",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_syn202d_D/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "b79aad65d02896941fdb0853778c550a9e2840d6e6e338aabc8956ffb7702807",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "284.01 MHz",
+     "restricted": "284.01 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 284.01,
+   "json_restricted_fmax_mhz": 284.01,
+   "json_reportable_fmax_mhz": 284.01,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 128,
+   "alm": 8473,
+   "cycles": 27395150
+  },
+  {
+   "case": "e3_syn202d_E",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_syn202d_E/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "b37fef21621526f5365845a74208cf5028e5bc7303ac8af54600374f4413c8af",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "268.82 MHz",
+     "restricted": "268.82 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 268.82,
+   "json_restricted_fmax_mhz": 268.82,
+   "json_reportable_fmax_mhz": 268.81720430107526,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 148,
+   "alm": 8566,
+   "cycles": 24268415
+  },
+  {
+   "case": "e3_syn202pw_D",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_syn202pw_D/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "412a39b6eca5681897cb91481fc717e3b477da266cee12354e2bbdd1efb79599",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "277.78 MHz",
+     "restricted": "277.78 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 277.78,
+   "json_restricted_fmax_mhz": 277.78,
+   "json_reportable_fmax_mhz": 277.77777777777777,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 124,
+   "alm": 8133,
+   "cycles": 7080048
+  },
+  {
+   "case": "e3_syn202pw_E",
+   "sta_rpt": "18_R4_Final_Scientific_Validation/quartus/e3/e3_syn202pw_E/seed1/layer.sta.rpt",
+   "sta_rpt_sha256": "925e7147c82af81d474d34532858ee368adfc33db16a9811a2ea8f3ed85b852f",
+   "raw_fmax_summary_rows": [
+    {
+     "corner": "",
+     "fmax": "272.48 MHz",
+     "restricted": "272.48 MHz",
+     "note": ""
+    }
+   ],
+   "raw_min_restricted_fmax_mhz": 272.48,
+   "json_restricted_fmax_mhz": 272.48,
+   "json_reportable_fmax_mhz": 272.47956403269757,
+   "json_timing_limit": "setup",
+   "json_equals_raw": true,
+   "m20k": 139,
+   "alm": 8175,
+   "cycles": 5251410
+  }
+ ],
+ "all_json_values_equal_raw": true,
+ "plan_values_checked": {
+  "GATE_E_PLAN.md core-only E 315.36": true,
+  "GATE_E_PLAN.md core-only D 323.42": true,
+  "GATE_E_PLAN.md board-integrated E 253.23": true
+ },
+ "plan_values_matching_another_workload": []
+}

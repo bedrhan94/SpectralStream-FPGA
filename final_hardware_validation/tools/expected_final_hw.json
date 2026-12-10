@@ -1,0 +1,191 @@
+{
+ "gate_e": {
+  "E": {
+   "idle_start_cycles": 757233,
+   "compute_latency_ms_at_250MHz": 3.028932,
+   "sustained_replay_frames_per_s": 330.1264462612972,
+   "host_end_to_end_ms_median": 73.4675,
+   "host_input_write_ms_median": 70.174,
+   "post_restart_cycles_max_of_128": 918346,
+   "overlap_counter_first_frame": 95935,
+   "distinct_validation_inputs": 8,
+   "pattern_images": 4,
+   "full_logit_readbacks": 1444,
+   "crc_class_frames": 20440,
+   "sustained_frames": 30384,
+   "hardware_timed_restarts": 10128,
+   "host_timed_restart_and_reset_events": 420,
+   "gap_stall_injected_frames": 148,
+   "completed_frame_executions": 42538,
+   "mismatches": 0,
+   "board_total": {
+    "alm": 9369,
+    "registers": 21372,
+    "m20k": 136,
+    "dsp": 18
+   },
+   "accelerator_core": {
+    "m20k": 85,
+    "alm": 6999.3,
+    "registers": 15445,
+    "dsp": 18
+   },
+   "timing": {
+    "restricted_fmax_mhz": 262.26,
+    "setup_slack_ns": 0.187,
+    "hold_slack_ns": 0.002,
+    "recovery_slack_ns": 2.029,
+    "removal_slack_ns": 0.215,
+    "minimum_pulse_width_slack_ns": 1.144
+   },
+   "signoff_all_slacks_nonnegative": true
+  },
+  "D": {
+   "idle_start_cycles": 853169,
+   "compute_latency_ms_at_250MHz": 3.412676,
+   "sustained_replay_frames_per_s": 292.97549748256057,
+   "host_end_to_end_ms_median": 73.6875,
+   "host_input_write_ms_median": 70.365,
+   "post_restart_cycles_max_of_128": 1013385,
+   "overlap_counter_first_frame": 0,
+   "distinct_validation_inputs": 8,
+   "pattern_images": 4,
+   "full_logit_readbacks": 1444,
+   "crc_class_frames": 20440,
+   "sustained_frames": 28119,
+   "hardware_timed_restarts": 10128,
+   "host_timed_restart_and_reset_events": 420,
+   "gap_stall_injected_frames": 148,
+   "completed_frame_executions": 40601,
+   "mismatches": 0,
+   "board_total": {
+    "alm": 9365,
+    "registers": 21188,
+    "m20k": 132,
+    "dsp": 18
+   },
+   "accelerator_core": {
+    "m20k": 81,
+    "alm": 7003.9,
+    "registers": 15216,
+    "dsp": 18
+   },
+   "timing": {
+    "restricted_fmax_mhz": 260.69,
+    "setup_slack_ns": 0.164,
+    "hold_slack_ns": 0.0,
+    "recovery_slack_ns": 1.604,
+    "removal_slack_ns": 0.156,
+    "minimum_pulse_width_slack_ns": 1.144
+   },
+   "signoff_all_slacks_nonnegative": true
+  },
+  "comparison": {
+   "D_over_E": 1.126692840908941,
+   "cycle_reduction_pct": 11.24466547659373,
+   "cycle_difference": 95936,
+   "difference_equals_overlap_plus_one": true,
+   "throughput_gain_pct": 12.680565131883782,
+   "extra_m20k_accelerator": 4,
+   "extra_m20k_board": 4,
+   "extra_dsp": 0
+  }
+ },
+ "near_capacity": {
+  "configurations": [
+   {
+    "id": "NC1",
+    "pred_point": 353,
+    "pred_feasible": true,
+    "outcome": "fit",
+    "m20k": 353,
+    "alm": 8780,
+    "restricted_fmax_mhz": 223.51,
+    "error": 0
+   },
+   {
+    "id": "NC2",
+    "pred_point": 351,
+    "pred_feasible": true,
+    "outcome": "fit",
+    "m20k": 351,
+    "alm": 8235,
+    "restricted_fmax_mhz": 227.74,
+    "error": 0
+   },
+   {
+    "id": "NC3",
+    "pred_point": 350,
+    "pred_feasible": true,
+    "outcome": "fit",
+    "m20k": 350,
+    "alm": 8517,
+    "restricted_fmax_mhz": 238.66,
+    "error": 0
+   },
+   {
+    "id": "NC4",
+    "pred_point": 347,
+    "pred_feasible": true,
+    "outcome": "fit",
+    "m20k": 340,
+    "alm": 9803,
+    "restricted_fmax_mhz": 302.66,
+    "error": 7
+   },
+   {
+    "id": "NC5",
+    "pred_point": 354,
+    "pred_feasible": false,
+    "outcome": "memory_infeasible",
+    "m20k": 354,
+    "error": 0
+   },
+   {
+    "id": "NC6",
+    "pred_point": 358,
+    "pred_feasible": false,
+    "outcome": "fit",
+    "m20k": 349,
+    "alm": 22993,
+    "restricted_fmax_mhz": 214.41,
+    "error": 9
+   },
+   {
+    "id": "NC7",
+    "pred_point": 359,
+    "pred_feasible": false,
+    "outcome": "memory_infeasible",
+    "m20k": 359,
+    "error": 0
+   },
+   {
+    "id": "NC8",
+    "pred_point": 360,
+    "pred_feasible": false,
+    "outcome": "memory_infeasible",
+    "m20k": 360,
+    "error": 0
+   }
+  ],
+  "n_fit": 5,
+  "n_memory_infeasible": 3,
+  "exact_all": 6,
+  "exact_fits": 3,
+  "mae_all": 2.0,
+  "mae_fits": 3.2,
+  "max_over": 9,
+  "max_under": 0,
+  "feasibility_correct": 7,
+  "unsafe_misclassifications": 0,
+  "conservative_misclassifications": [
+   "NC6"
+  ],
+  "per_array_rows": 142,
+  "per_array_upper_violations": 0,
+  "fits_above_250_mhz": [
+   "NC4"
+  ],
+  "registered_rule": "SUPPORTED"
+ }
+}

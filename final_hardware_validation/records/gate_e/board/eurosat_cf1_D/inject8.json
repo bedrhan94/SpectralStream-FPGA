@@ -1,0 +1,78 @@
+{
+ "case": "eurosat_cf1_D",
+ "experiment": "inject8",
+ "rev": "m4g_r1",
+ "utc": "2026-12-09T23:54:14Z",
+ "tag": "r1_250MHz_s1",
+ "source": "REPLAY with gap / stall injection, 8 permitted validation inputs",
+ "reps": 4,
+ "distinct_inputs": 8,
+ "session_seconds": 11.94,
+ "rc": 0,
+ "frames": 128,
+ "full_logit_mismatches": 0,
+ "mismatch_list": [],
+ "per_setting": {
+  "gap0.25_stall0.0": {
+   "frames": 32,
+   "exact": 32,
+   "cyc_frame": {
+    "n": 32,
+    "min": 853419.0,
+    "median": 853453.5,
+    "mean": 853453.71875,
+    "std": 16.172925154854212,
+    "p95": 853479.55,
+    "max": 853491.0
+   }
+  },
+  "gap0.0_stall0.25": {
+   "frames": 32,
+   "exact": 32,
+   "cyc_frame": {
+    "n": 32,
+    "min": 853169.0,
+    "median": 853170.0,
+    "mean": 853170.53125,
+    "std": 1.4364915817769797,
+    "p95": 853172.45,
+    "max": 853175.0
+   }
+  },
+  "gap0.25_stall0.25": {
+   "frames": 32,
+   "exact": 32,
+   "cyc_frame": {
+    "n": 32,
+    "min": 853429.0,
+    "median": 853454.0,
+    "mean": 853453.28125,
+    "std": 16.47918408370136,
+    "p95": 853478.5,
+    "max": 853491.0
+   }
+  },
+  "gap0.5_stall0.5": {
+   "frames": 32,
+   "exact": 32,
+   "cyc_frame": {
+    "n": 32,
+    "min": 853948.0,
+    "median": 854024.5,
+    "mean": 854024.375,
+    "std": 39.161164106721195,
+    "p95": 854086.0,
+    "max": 854113.0
+   }
+  }
+ },
+ "errors_end": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "note": "injected gaps / stalls lengthen the frame; these cycle counts are not idle-start line-rate values",
+ "pass": true
+}

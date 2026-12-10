@@ -1,0 +1,348 @@
+{
+ "title": "Gate E configuration manifest: EuroSAT-MS CF1, arm E (two stem buffers) vs arm D (one stem buffer)",
+ "arms": {
+  "eurosat_cf1_E": {
+   "source_pack": "$V3/18_R4_Final_Scientific_Validation/sims/e3/e3_eur_E",
+   "m4_json_sha256": "8f89740d2b07ee35a623df98743f6f0dd6d000df9e1e4fbceecfa538837b0c4b",
+   "buffers": 2
+  },
+  "eurosat_cf1_D": {
+   "source_pack": "$V3/18_R4_Final_Scientific_Validation/sims/e3/e3_eur_D",
+   "m4_json_sha256": "334deab1acb450005f8ba3f6159b9d056847a9b5c90d4d49acc9df23ca9a678f",
+   "buffers": 1
+  }
+ },
+ "export": "$CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat",
+ "same_export": true,
+ "model": "F-SVD8 stem (rank 8), per-band 6-bit input, W4A6 QAT, seed 5; body f24 / s8.s16.s16.s16.f24.s16; 10-class FC",
+ "geometry": {
+  "input_shape": [
+   13,
+   64,
+   64
+  ],
+  "stem_mode": "tile",
+  "tf": 8,
+  "n_tiles": 4,
+  "same": true
+ },
+ "arithmetic_params_identical_except_REG_DEPTH3": true,
+ "REG_DEPTH3": {
+  "eurosat_cf1_E": 3698,
+  "eurosat_cf1_D": 1849,
+  "meaning": "depth of region S (stem output buffer): two halves for E, one for D"
+ },
+ "files": {
+  "core_bias.hex": {
+   "role": "body biases",
+   "E_sha256": "be245f59b99de352c7b8f7b1b6230a8c1dbe7d53a28b4c09b39ec216a1fb3d0f",
+   "D_sha256": "be245f59b99de352c7b8f7b1b6230a8c1dbe7d53a28b4c09b39ec216a1fb3d0f",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "core_mult.hex": {
+   "role": "body requant multipliers",
+   "E_sha256": "43e07bb229876b9e165d0d1b5b50a2ecd6a72db679cc27c7d46db1047da9d170",
+   "D_sha256": "43e07bb229876b9e165d0d1b5b50a2ecd6a72db679cc27c7d46db1047da9d170",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "core_mult2.hex": {
+   "role": "body requant multipliers (2)",
+   "E_sha256": "66ec93c45b34b3b8efba1ebf884451bcb5cb0102cf4f1a177a9a744c5daeb3bc",
+   "D_sha256": "66ec93c45b34b3b8efba1ebf884451bcb5cb0102cf4f1a177a9a744c5daeb3bc",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "core_shift.hex": {
+   "role": "body requant shifts",
+   "E_sha256": "ba3e5d43dd28b42bffcaf88aec49e03ca84f294daee035a08e0cb83bfbd88acd",
+   "D_sha256": "ba3e5d43dd28b42bffcaf88aec49e03ca84f294daee035a08e0cb83bfbd88acd",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "core_shift2.hex": {
+   "role": "body requant shifts (2)",
+   "E_sha256": "47efcd666671d9d10ee66b9fb73f2122db79d43a8a2ded15cf0a3204d5f0f9e5",
+   "D_sha256": "47efcd666671d9d10ee66b9fb73f2122db79d43a8a2ded15cf0a3204d5f0f9e5",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "core_weights.hex": {
+   "role": "body weights",
+   "E_sha256": "1bbd3fcd67924e59111d83cf6109851077c326e1e8ba297e3ac6a56ccbe3c2f2",
+   "D_sha256": "1bbd3fcd67924e59111d83cf6109851077c326e1e8ba297e3ac6a56ccbe3c2f2",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "desc.hex": {
+   "role": "layer / region descriptors",
+   "E_sha256": "66dfdcfdef55010bcf379f7ef361292e0fa7b422979686555f6498c100ea94d4",
+   "D_sha256": "0d0538493d22b5301f55b06c53fdc03a32b8774551b9f74cd2d4e728bd5ab03e",
+   "identical": false,
+   "difference_allowed": true
+  },
+  "fc_b.hex": {
+   "role": "classifier biases",
+   "E_sha256": "0dd644dde8a79361504c3bff389c2ffaf268d68da10465ceaa1b05a044d5880a",
+   "D_sha256": "0dd644dde8a79361504c3bff389c2ffaf268d68da10465ceaa1b05a044d5880a",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "fc_w.hex": {
+   "role": "classifier weights",
+   "E_sha256": "f5d4a94ca843238f7d2d54abde3deff172d4373c40bab06a05f81aa0a8d7ef3e",
+   "D_sha256": "f5d4a94ca843238f7d2d54abde3deff172d4373c40bab06a05f81aa0a8d7ef3e",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "net_desc.svh": {
+   "role": "network descriptor include",
+   "E_sha256": "ad9568d8def8cc907d29d50d96e09e1a2f53b4ab90c3bcdc3a6964230ce0d179",
+   "D_sha256": "ad9568d8def8cc907d29d50d96e09e1a2f53b4ab90c3bcdc3a6964230ce0d179",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "pass.hex": {
+   "role": "pass (schedule) table",
+   "E_sha256": "ba64987c06ce03a9d3b04984f215be362f566e942661c332d8ef8a73bd0e0180",
+   "D_sha256": "aaed26ec65d46296af5352dd25deee34e78b324883d525f64a6be7fbd48d521a",
+   "identical": false,
+   "difference_allowed": true
+  },
+  "stem_bias.hex": {
+   "role": "stem biases",
+   "E_sha256": "8ff73a3f4f4c48adbe7aee27822760ab58fc34e4f6903af680982b43840e6110",
+   "D_sha256": "8ff73a3f4f4c48adbe7aee27822760ab58fc34e4f6903af680982b43840e6110",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "stem_mult.hex": {
+   "role": "stem requant multipliers",
+   "E_sha256": "8c078b2b02c1ce2fbf0ace3f7f1477d54d7f951ecd96427df7bfa06cbc710eb8",
+   "D_sha256": "8c078b2b02c1ce2fbf0ace3f7f1477d54d7f951ecd96427df7bfa06cbc710eb8",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "stem_shift.hex": {
+   "role": "stem requant shifts",
+   "E_sha256": "bcb8a86abf78abeff5b64b7e905ff405f3d17bac5b9c482116b48b8aebe6c3d2",
+   "D_sha256": "bcb8a86abf78abeff5b64b7e905ff405f3d17bac5b9c482116b48b8aebe6c3d2",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "stem_weights.hex": {
+   "role": "stem weights",
+   "E_sha256": "4f79961dd02cddf575661319d8d02daf7f1102d019364e58e272c77664425990",
+   "D_sha256": "4f79961dd02cddf575661319d8d02daf7f1102d019364e58e272c77664425990",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "tile.hex": {
+   "role": "tile geometry table",
+   "E_sha256": "bd2e0c5acd78d817dba30fa4a3a3e38c812cb33f4b1c19d0bb8c6f00cafa6353",
+   "D_sha256": "bd2e0c5acd78d817dba30fa4a3a3e38c812cb33f4b1c19d0bb8c6f00cafa6353",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "src/stream_conv_v4.sv": {
+   "role": "accelerator RTL (m4g_r1)",
+   "E_sha256": "68aa70ab681bbf33b17e6d7094a623abe352cb81dc1ab74a1335a1935dfd97e7",
+   "D_sha256": "68aa70ab681bbf33b17e6d7094a623abe352cb81dc1ab74a1335a1935dfd97e7",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "src/net_core_m4.sv": {
+   "role": "accelerator RTL (m4g_r1)",
+   "E_sha256": "c8414e5f5af643889c26b37427100f569a0fee666e638775b442f2157b01035f",
+   "D_sha256": "c8414e5f5af643889c26b37427100f569a0fee666e638775b442f2157b01035f",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "src/m4_head.sv": {
+   "role": "accelerator RTL (m4g_r1)",
+   "E_sha256": "fd172aa180b87c235ddeb04ff58e9b026c8979a0bfdad24948657c89bf70349f",
+   "D_sha256": "fd172aa180b87c235ddeb04ff58e9b026c8979a0bfdad24948657c89bf70349f",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "src/m4_top.sv": {
+   "role": "accelerator RTL (m4g_r1)",
+   "E_sha256": "dfe91f2d476ddcc99ba7c1ccff1b75caa754506fb6195d8cf2a4c6e6bc07b033",
+   "D_sha256": "dfe91f2d476ddcc99ba7c1ccff1b75caa754506fb6195d8cf2a4c6e6bc07b033",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "rtl/bv_harness.sv": {
+   "role": "board harness / top (shared file)",
+   "sha256": "5ab30e02c3f9765f294d08ea774a2b885f15616a2cd6181fae57f25ba0e40bb1",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "rtl/bv_wiring.svh": {
+   "role": "board harness / top (shared file)",
+   "sha256": "bf623d7a9901ea6a56721c7fac4aaa9a0776539b7192a25a9dedbef5043728f1",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "rtl/bv_board_top.sv": {
+   "role": "board harness / top (shared file)",
+   "sha256": "6ec961d96cb0eeca25c0f9d11a646b302c84327bec462a2cedc2a06c3e1ff7fb",
+   "identical": true,
+   "difference_allowed": false
+  },
+  "rtl/bv_sim_top.sv": {
+   "role": "board harness / top (shared file)",
+   "sha256": "94b370fd8b2119306daafe7c558fb1beaf2e638fb9408f3da40b8e20718f7d66",
+   "identical": true,
+   "difference_allowed": false
+  }
+ },
+ "files_with_disallowed_difference": [],
+ "m4_json_differences": [
+  {
+   "path": "/buffers",
+   "E": 2,
+   "D": 1
+  },
+  {
+   "path": "/params/REG_DEPTH3",
+   "E": 3698,
+   "D": 1849
+  },
+  {
+   "path": "/passes[1]/s_base",
+   "E": 1849,
+   "D": 0
+  },
+  {
+   "path": "/passes[1]/wait_core",
+   "E": 0,
+   "D": 1
+  },
+  {
+   "path": "/passes[2]/wait_core",
+   "E": 1,
+   "D": 2
+  },
+  {
+   "path": "/passes[3]/s_base",
+   "E": 1849,
+   "D": 0
+  },
+  {
+   "path": "/passes[3]/wait_core",
+   "E": 2,
+   "D": 3
+  },
+  {
+   "path": "/region_words[3]",
+   "E": 3698,
+   "D": 1849
+  }
+ ],
+ "m4_json_disallowed_differences": [],
+ "m4_pack_sv_differences": [
+  {
+   "E": ".REG_DEPTH3(3698),",
+   "D": ".REG_DEPTH3(1849),"
+  }
+ ],
+ "m4_pack_sv_only_REG_DEPTH3_differs": true,
+ "input_frames": {
+  "source": "$CD/06_Exports/EuroSAT_Multispectral/f24_Ls8.s16.s16.s16.f24.s16_stfsvd8_mse6b6_s5_w4a6_qat/vectors.npz",
+  "split": "val",
+  "n": 8,
+  "vectors_val_E_sha256": "a11689094146bc84d37f01c0e88de0cb3e183d89cf2c1f4226a75b0cf5748fab",
+  "vectors_val_D_sha256": "a11689094146bc84d37f01c0e88de0cb3e183d89cf2c1f4226a75b0cf5748fab",
+  "identical": true,
+  "words_per_frame": 14450,
+  "same_words_per_frame": true
+ },
+ "harness": {
+  "revision": "v2.1 (bv_harness.sv 5ab30e02..., ID 0xB0A20002)",
+  "mode": "REPLAY",
+  "ibuf_aw": [
+   14,
+   14
+  ],
+  "replay_capacity_words": [
+   16384,
+   16384
+  ],
+  "words_per_frame": [
+   14450,
+   14450
+  ],
+  "replay_possible": [
+   true,
+   true
+  ]
+ },
+ "rtl_cycles_idle_start_R4": {
+  "eurosat_cf1_E": 757233,
+  "eurosat_cf1_D": 853169
+ },
+ "differences_summary": "only the stem buffering: pass.hex (schedule), desc.hex (region S descriptors), REG_DEPTH3 (region S depth) and the corresponding m4.json fields (buffers, region_words[3], passes[*].s_base, passes[*].wait_core)",
+ "correspondence_ok": true,
+ "builds": {
+  "250": {
+   "arms": {
+    "eurosat_cf1_E": {
+     "qsf_norm_sha256": "6d4f572c8dd633481d406814314683272db00ed37f38fad2e5ee4c13d6e6d3df",
+     "sdc_sha256": "bd9b2b2c6c1728088f69cde05be0c8f797d5eb8d1e49c3a541213c032e59f026",
+     "seed": 1,
+     "core_mhz_target": 250.0,
+     "signoff_ok": true,
+     "sof_sha256": "265e90ad05747018cdba4480e9d65544b6229e031d93b44676f45858f1bdfe04",
+     "harness_sha256": "5ab30e02c3f9765f294d08ea774a2b885f15616a2cd6181fae57f25ba0e40bb1",
+     "quartus_version": "26.3.0 Build 114 10/14/2026 SC Pro Edition"
+    },
+    "eurosat_cf1_D": {
+     "qsf_norm_sha256": "6d4f572c8dd633481d406814314683272db00ed37f38fad2e5ee4c13d6e6d3df",
+     "sdc_sha256": "bd9b2b2c6c1728088f69cde05be0c8f797d5eb8d1e49c3a541213c032e59f026",
+     "seed": 1,
+     "core_mhz_target": 250.0,
+     "signoff_ok": true,
+     "sof_sha256": "e0ec25ae8a339ee6be17fdaeffbd911cba5d178fe69c81231ee8e43ede95e274",
+     "harness_sha256": "5ab30e02c3f9765f294d08ea774a2b885f15616a2cd6181fae57f25ba0e40bb1",
+     "quartus_version": "26.3.0 Build 114 10/14/2026 SC Pro Edition"
+    }
+   },
+   "constraints_identical_after_normalization": true
+  }
+ },
+ "clock_decision": {
+  "rule": "250 MHz for both; if either fails strict sign-off, both at 225 MHz; compare only at a common clock",
+  "attempts": {
+   "250": {
+    "eurosat_cf1_E": {
+     "tag": "r1_250MHz_s1",
+     "compile_ok": true,
+     "compile_sec": 377,
+     "restricted_fmax_mhz": 262.26,
+     "reportable_fmax_mhz": 262.26,
+     "timing_limit": "setup",
+     "signoff_ok": true,
+     "sof_sha256": "265e90ad05747018cdba4480e9d65544b6229e031d93b44676f45858f1bdfe04",
+     "worst_slack_ns": 0.002
+    },
+    "eurosat_cf1_D": {
+     "tag": "r1_250MHz_s1",
+     "compile_ok": true,
+     "compile_sec": 344,
+     "restricted_fmax_mhz": 260.69,
+     "reportable_fmax_mhz": 260.6882168925965,
+     "timing_limit": "setup",
+     "signoff_ok": true,
+     "sof_sha256": "e0ec25ae8a339ee6be17fdaeffbd911cba5d178fe69c81231ee8e43ede95e274",
+     "worst_slack_ns": 0.0
+    }
+   }
+  },
+  "common_clock_mhz": 250.0,
+  "tag": "r1_250MHz_s1",
+  "utc": "2026-12-09T23:44:25Z"
+ },
+ "utc": "2026-12-09T23:54:37Z"
+}
